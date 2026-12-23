@@ -1,0 +1,84 @@
+{
+  "components": {
+    "layout-row": {
+      "id": "layout-row",
+      "path": "./projects/alef-ui/row/src/row.stories.ts",
+      "name": "Row",
+      "jsDocTags": {},
+      "argTypes": {
+        "align": {
+          "name": "align",
+          "type": {
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end",
+              "stretch"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefRowAlign"
+            },
+            "defaultValue": {
+              "summary": "stretch"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefRowGap"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        },
+        "justify": {
+          "name": "justify",
+          "type": {
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end",
+              "space-between"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefRowJustify"
+            },
+            "defaultValue": {
+              "summary": "start"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type RowInputs = {\n  /** @default stretch */\n  align?: AlefRowAlign;\n  /** @default md */\n  gap?: AlefRowGap;\n  /** @default start */\n  justify?: AlefRowJustify;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Row",
+        "selector": "alef-row",
+        "standalone": true,
+        "inputs": [
+          "align",
+          "gap",
+          "justify"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

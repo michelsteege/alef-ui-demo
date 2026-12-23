@@ -1,0 +1,173 @@
+{
+  "components": {
+    "atoms-skeleton": {
+      "id": "atoms-skeleton",
+      "name": "Skeleton",
+      "path": "./projects/alef-ui/skeleton/src/skeleton.stories.ts",
+      "stories": {
+        "atoms-skeleton--standard": {
+          "id": "atoms-skeleton--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"shape\" [lines]=\"lines\" [ratio]=\"ratio\" />`,\n})\nexport class DemoComponent {\n  shape = 'text';\n  lines = 3;\n}",
+          "warning": "Incomplete snippet: `ratio` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"shape\" [lines]=\"lines\" [ratio]=\"ratio\" />`,\n})\nexport class DemoComponent {\n  shape = ",
+            {
+              "kind": "field",
+              "arg": "shape",
+              "text": "'text'"
+            },
+            ";\n  lines = ",
+            {
+              "kind": "field",
+              "arg": "lines",
+              "text": "3"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-skeleton--shapes": {
+          "id": "atoms-skeleton--shapes",
+          "name": "Vormen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"'text'\" [lines]=\"3\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoFields( '<alef-skeleton lines=\"1\" />', '<alef-skeleton lines=\"3\" />', '<alef-skeleton shape=\"block\" />', '<alef-skeleton shape=\"block\" ratio=\"16/9\" />', '<alef-skeleton shape=\"circle\" />', ), { inlineSize: '24rem', caption: 'Eén regel, drie regels, vlak, vlak van 16/9, rondje' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-skeleton lines=\"1\" /> <alef-skeleton lines=\"3\" /> <alef-skeleton shape=\"block\" /> <alef-skeleton shape=\"block\" ratio=\"16/9\" /> <alef-skeleton shape=\"circle\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"",
+            {
+              "kind": "bind",
+              "arg": "shape",
+              "text": "'text'"
+            },
+            "\" [lines]=\"",
+            {
+              "kind": "bind",
+              "arg": "lines",
+              "text": "3"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "ratio",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-skeleton--swap": {
+          "id": "atoms-skeleton--swap",
+          "name": "In een vlak, wisselen naar inhoud",
+          "snippet": "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"'text'\" [lines]=\"3\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-stack gap=\"md\"> <article alef-card> <div alef-card-header><h2 alef-heading appearance=\"level-4\">Uw aanslag</h2></div> <div data-region [attr.aria-busy]=\"loading\"> <p alef-paragraph> @if (loading) { <alef-skeleton lines=\"3\" /> } @else { Inkomstenbelasting 2025<br />Te betalen: € 250<br />Betaal vóór 1 juli } </p> </div> </article> <p alef-paragraph role=\"status\">{{ loading ? '' : 'Uw aanslag is geladen.' }}</p> <div><button alef-button type=\"button\" (click)=\"loading = !loading\">Wissel laden en inhoud</button></div> </alef-stack>`, { inlineSize: '24rem', caption: 'Tijdens het laden en erna' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card> <div alef-card-header><h2 alef-heading appearance=\"level-4\">Uw aanslag</h2></div> <div [attr.aria-busy]=\"loading\"> <p alef-paragraph> @if (loading) { <alef-skeleton lines=\"3\" /> } @else { Inkomstenbelasting 2025<br />Te betalen: € 250<br />Betaal vóór 1 juli } </p> </div> </article> <p alef-paragraph role=\"status\">{{ loading ? '' : 'Uw aanslag is geladen.' }}</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"",
+            {
+              "kind": "bind",
+              "arg": "shape",
+              "text": "'text'"
+            },
+            "\" [lines]=\"",
+            {
+              "kind": "bind",
+              "arg": "lines",
+              "text": "3"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "ratio",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-skeleton--practice": {
+          "id": "atoms-skeleton--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"'text'\" [lines]=\"3\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"md\"> <p alef-paragraph role=\"status\">Uw berichten worden geladen.</p> <div aria-busy=\"true\"> <alef-stack gap=\"lg\"> ${[1, 2, 3] .map( () => `<div style=\"display: flex; gap: 1rem; align-items: center\"><alef-skeleton shape=\"circle\" /><alef-skeleton lines=\"2\" /></div>`, ) .join('')} </alef-stack> </div> </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <p alef-paragraph role=\"status\">Uw berichten worden geladen.</p> <ul aria-busy=\"true\" aria-label=\"Berichten\"> <li><alef-skeleton shape=\"circle\" /><alef-skeleton lines=\"2\" /></li> </ul> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"",
+            {
+              "kind": "bind",
+              "arg": "shape",
+              "text": "'text'"
+            },
+            "\" [lines]=\"",
+            {
+              "kind": "bind",
+              "arg": "lines",
+              "text": "3"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "ratio",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-skeleton--narrow": {
+          "id": "atoms-skeleton--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"'text'\" [lines]=\"3\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoFields( '<alef-skeleton shape=\"block\" ratio=\"4/3\" />', '<div style=\"display: flex; gap: 1rem\"><alef-skeleton shape=\"circle\" /><alef-skeleton lines=\"3\" /></div>', ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-skeleton shape=\"block\" ratio=\"4/3\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"",
+            {
+              "kind": "bind",
+              "arg": "shape",
+              "text": "'text'"
+            },
+            "\" [lines]=\"",
+            {
+              "kind": "bind",
+              "arg": "lines",
+              "text": "3"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "ratio",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-skeleton--tokens": {
+          "id": "atoms-skeleton--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"'text'\" [lines]=\"3\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(skeletonCss, { caption: 'Tokens die de CSS van het skeleton gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Skeleton } from './skeleton';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Skeleton, Button, Card, CardHeader, Heading, Paragraph, Stack],\n  template: `<alef-skeleton [shape]=\"",
+            {
+              "kind": "bind",
+              "arg": "shape",
+              "text": "'text'"
+            },
+            "\" [lines]=\"",
+            {
+              "kind": "bind",
+              "arg": "lines",
+              "text": "3"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "ratio",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

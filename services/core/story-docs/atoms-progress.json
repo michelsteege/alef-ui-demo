@@ -1,0 +1,75 @@
+{
+  "components": {
+    "atoms-progress": {
+      "id": "atoms-progress",
+      "name": "Progress",
+      "path": "./projects/alef-ui/progress/src/progress.stories.ts",
+      "stories": {
+        "atoms-progress--standard": {
+          "id": "atoms-progress--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `field('progress-standard', 'Bijlage versturen', '[value]=\"value\" [max]=\"max\"')` could not be resolved statically.\nIncomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"upload\">Bijlage versturen</label> <progress alef-progress id=\"upload\" value=\"60\" max=\"100\"></progress> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-progress--indeterminate": {
+          "id": "atoms-progress--indeterminate",
+          "name": "Onbepaald",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress aria-label=\"Gegevens controleren\"></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage(`<progress alef-progress aria-label=\"Gegevens controleren\"></progress>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress aria-label=\"Gegevens controleren\"></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-progress--with-text": {
+          "id": "atoms-progress--with-text",
+          "name": "Met tekst",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `field( 'progress-text', 'Jaaropgaaf versturen', 'value=\"40\" max=\"100\"', '<p alef-paragraph>40% verstuurd</p>', )` could not be resolved statically.\nIncomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"upload\">Jaaropgaaf versturen</label> <progress alef-progress id=\"upload\" value=\"40\" max=\"100\"></progress> <p alef-paragraph>40% verstuurd</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-progress--practice": {
+          "id": "atoms-progress--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( `<h2 alef-heading appearance=\"level-4\">Uw bijlagen</h2>`, field( 'progress-all', 'Alle bijlagen', 'value=\"2\" max=\"3\"', '<p alef-paragraph>2 van 3 bijlagen verstuurd</p>', ), field( 'progress-check', 'Bijlagen controleren', '', '<p alef-paragraph>Dit kan een minuut duren.</p>', ), )` could not be resolved statically.\nIncomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage(` <h2 alef-heading appearance=\"level-4\">Uw bijlagen</h2> <label alef-form-label for=\"all\">Alle bijlagen</label> <progress alef-progress id=\"all\" value=\"2\" max=\"3\"></progress> <p alef-paragraph>2 van 3 bijlagen verstuurd</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-progress--motion-test": {
+          "id": "atoms-progress--motion-test",
+          "name": "Test: beweging",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `field('progress-standard', 'Bijlage versturen', '[value]=\"value\" [max]=\"max\"')` could not be resolved statically.\nIncomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"upload\">Bijlage versturen</label> <progress alef-progress id=\"upload\" value=\"60\" max=\"100\"></progress> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-progress--narrow": {
+          "id": "atoms-progress--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( field( 'progress-narrow', 'Jaaropgaaf en specificaties van uw voorlopige aanslag versturen', 'value=\"60\" max=\"100\"', ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage( `<progress alef-progress aria-label=\"Bijlage versturen\" value=\"60\" max=\"100\"></progress>`, )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-progress--tokens": {
+          "id": "atoms-progress--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(progressCss, { caption: 'Tokens van Progress' }))` could not be resolved statically.\nIncomplete snippet: `value`, `max` could not be bound, since Progress declares no such input.\nIncomplete snippet: `...usage( `<progress alef-progress aria-label=\"Bijlage versturen\" value=\"60\" max=\"100\"></progress>`, )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Progress } from './progress';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Progress, FormLabel, Heading, Paragraph, Stack],\n  template: `<progress alef-progress></progress>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

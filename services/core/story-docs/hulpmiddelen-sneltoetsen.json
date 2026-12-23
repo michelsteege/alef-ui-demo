@@ -1,0 +1,68 @@
+{
+  "components": {
+    "hulpmiddelen-sneltoetsen": {
+      "id": "hulpmiddelen-sneltoetsen",
+      "name": "Sneltoetsen",
+      "path": "./projects/alef-ui/shortcuts/src/shortcuts.stories.ts",
+      "stories": {
+        "hulpmiddelen-sneltoetsen--standard": {
+          "id": "hulpmiddelen-sneltoetsen--standard",
+          "name": "Op een knop"
+        },
+        "hulpmiddelen-sneltoetsen--with-tooltip": {
+          "id": "hulpmiddelen-sneltoetsen--with-tooltip",
+          "name": "Met tooltip"
+        },
+        "hulpmiddelen-sneltoetsen--in-menu": {
+          "id": "hulpmiddelen-sneltoetsen--in-menu",
+          "name": "In een menu"
+        },
+        "hulpmiddelen-sneltoetsen--without-button": {
+          "id": "hulpmiddelen-sneltoetsen--without-button",
+          "name": "Zonder knop"
+        },
+        "hulpmiddelen-sneltoetsen--in-text": {
+          "id": "hulpmiddelen-sneltoetsen--in-text",
+          "name": "Toetsen tonen in een tekst"
+        },
+        "hulpmiddelen-sneltoetsen--names": {
+          "id": "hulpmiddelen-sneltoetsen--names",
+          "name": "Andere namen"
+        },
+        "hulpmiddelen-sneltoetsen--practice": {
+          "id": "hulpmiddelen-sneltoetsen--practice",
+          "name": "In de praktijk"
+        },
+        "hulpmiddelen-sneltoetsen--narrow": {
+          "id": "hulpmiddelen-sneltoetsen--narrow",
+          "name": "Smal"
+        },
+        "hulpmiddelen-sneltoetsen--click-test": {
+          "id": "hulpmiddelen-sneltoetsen--click-test",
+          "name": "Test: knop, link en herhaling"
+        },
+        "hulpmiddelen-sneltoetsen--unusable-test": {
+          "id": "hulpmiddelen-sneltoetsen--unusable-test",
+          "name": "Test: uit, verborgen, inert en menu"
+        },
+        "hulpmiddelen-sneltoetsen--dialog-test": {
+          "id": "hulpmiddelen-sneltoetsen--dialog-test",
+          "name": "Test: Dialog"
+        },
+        "hulpmiddelen-sneltoetsen--text-field-test": {
+          "id": "hulpmiddelen-sneltoetsen--text-field-test",
+          "name": "Test: typen in een veld"
+        },
+        "hulpmiddelen-sneltoetsen--errors-test": {
+          "id": "hulpmiddelen-sneltoetsen--errors-test",
+          "name": "Test: dubbel, fout en opruimen"
+        },
+        "hulpmiddelen-sneltoetsen--text-test": {
+          "id": "hulpmiddelen-sneltoetsen--text-test",
+          "name": "Test: tekst in ballon en menu"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

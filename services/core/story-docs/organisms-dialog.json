@@ -1,0 +1,377 @@
+{
+  "components": {
+    "organisms-dialog": {
+      "id": "organisms-dialog",
+      "name": "Dialog",
+      "path": "./projects/alef-ui/dialog/src/dialog.stories.ts",
+      "stories": {
+        "organisms-dialog--standard": {
+          "id": "organisms-dialog--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true\"\n        >\n          Uitleg over de aangifte\n        </button>\n      </div>\n      <p alef-paragraph>Het venster is {{ open ? 'open' : 'dicht' }}.</p>\n    </alef-stack>\n    <alef-dialog\n      [(open)]=\"open\"\n      [heading]=\"heading\"\n      [closeLabel]=\"closeLabel\"\n      [placement]=\"placement\"\n      [closeOnBackdrop]=\"closeOnBackdrop\"\n    >\n      <p alef-paragraph>\n        U kunt uw aangifte doen vanaf 1 maart. Doe dit vóór 1 mei.\n      </p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  heading = 'Uitleg over de aangifte';\n  closeLabel = 'Sluiten';\n  placement = 'center';\n  closeOnBackdrop = false;\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button type=\"button\" (click)=\"open = true\">Uitleg over de aangifte</button> <alef-dialog [(open)]=\"open\" heading=\"Uitleg over de aangifte\" closeLabel=\"Sluiten\"> <p alef-paragraph>U kunt uw aangifte doen vanaf 1 maart.</p> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true\"\n        >\n          Uitleg over de aangifte\n        </button>\n      </div>\n      <p alef-paragraph>Het venster is {{ open ? 'open' : 'dicht' }}.</p>\n    </alef-stack>\n    <alef-dialog\n      [(open)]=\"open\"\n      [heading]=\"heading\"\n      [closeLabel]=\"closeLabel\"\n      [placement]=\"placement\"\n      [closeOnBackdrop]=\"closeOnBackdrop\"\n    >\n      <p alef-paragraph>\n        U kunt uw aangifte doen vanaf 1 maart. Doe dit vóór 1 mei.\n      </p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  heading = ",
+            {
+              "kind": "field",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            ";\n  closeLabel = ",
+            {
+              "kind": "field",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            ";\n  placement = ",
+            {
+              "kind": "field",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            ";\n  closeOnBackdrop = ",
+            {
+              "kind": "field",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            ";\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--standard-test": {
+          "id": "organisms-dialog--standard-test",
+          "name": "Test: standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true\"\n        >\n          Uitleg over de aangifte\n        </button>\n      </div>\n      <p alef-paragraph>Het venster is {{ open ? 'open' : 'dicht' }}.</p>\n    </alef-stack>\n    <alef-dialog\n      [(open)]=\"open\"\n      [heading]=\"heading\"\n      [closeLabel]=\"closeLabel\"\n      [placement]=\"placement\"\n      [closeOnBackdrop]=\"closeOnBackdrop\"\n    >\n      <p alef-paragraph>\n        U kunt uw aangifte doen vanaf 1 maart. Doe dit vóór 1 mei.\n      </p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  heading = 'Uitleg over de aangifte';\n  closeLabel = 'Sluiten';\n  placement = 'center';\n  closeOnBackdrop = false;\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button type=\"button\" (click)=\"open = true\">Uitleg over de aangifte</button> <alef-dialog [(open)]=\"open\" heading=\"Uitleg over de aangifte\" closeLabel=\"Sluiten\"> <p alef-paragraph>U kunt uw aangifte doen vanaf 1 maart.</p> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true\"\n        >\n          Uitleg over de aangifte\n        </button>\n      </div>\n      <p alef-paragraph>Het venster is {{ open ? 'open' : 'dicht' }}.</p>\n    </alef-stack>\n    <alef-dialog\n      [(open)]=\"open\"\n      [heading]=\"heading\"\n      [closeLabel]=\"closeLabel\"\n      [placement]=\"placement\"\n      [closeOnBackdrop]=\"closeOnBackdrop\"\n    >\n      <p alef-paragraph>\n        U kunt uw aangifte doen vanaf 1 maart. Doe dit vóór 1 mei.\n      </p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  heading = ",
+            {
+              "kind": "field",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            ";\n  closeLabel = ",
+            {
+              "kind": "field",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            ";\n  placement = ",
+            {
+              "kind": "field",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            ";\n  closeOnBackdrop = ",
+            {
+              "kind": "field",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            ";\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--placement": {
+          "id": "organisms-dialog--placement",
+          "name": "Plaats",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-row gap=\"md\">\n      @for (item of placements; track item.placement) {\n      <button\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open[item.placement] = true\"\n      >\n        {{ item.button }}\n      </button>\n      }\n    </alef-row>\n    @for (item of placements; track item.placement) {\n    <alef-dialog\n      [open]=\"open[item.placement] ?? false\"\n      (openChange)=\"open[item.placement] = $event\"\n      [placement]=\"item.placement\"\n      [heading]=\"item.button\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>\n        Dit venster staat op de plaats\n        <code>{{ item.placement }}</code>\n        .\n      </p>\n    </alef-dialog>\n    }`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `placements`, `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" placement=\"end\" heading=\"Filters\" closeLabel=\"Sluiten\"> … </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-row gap=\"md\">\n      @for (item of placements; track item.placement) {\n      <button\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open[item.placement] = true\"\n      >\n        {{ item.button }}\n      </button>\n      }\n    </alef-row>\n    @for (item of placements; track item.placement) {\n    <alef-dialog\n      [open]=\"open[item.placement] ?? false\"\n      (openChange)=\"open[item.placement] = $event\"\n      [placement]=\"item.placement\"\n      [heading]=\"item.button\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>\n        Dit venster staat op de plaats\n        <code>{{ item.placement }}</code>\n        .\n      </p>\n    </alef-dialog>\n    }`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--placement-test": {
+          "id": "organisms-dialog--placement-test",
+          "name": "Test: plaats",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-row gap=\"md\">\n      @for (item of placements; track item.placement) {\n      <button\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open[item.placement] = true\"\n      >\n        {{ item.button }}\n      </button>\n      }\n    </alef-row>\n    @for (item of placements; track item.placement) {\n    <alef-dialog\n      [open]=\"open[item.placement] ?? false\"\n      (openChange)=\"open[item.placement] = $event\"\n      [placement]=\"item.placement\"\n      [heading]=\"item.button\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>\n        Dit venster staat op de plaats\n        <code>{{ item.placement }}</code>\n        .\n      </p>\n    </alef-dialog>\n    }`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `placements`, `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" placement=\"end\" heading=\"Filters\" closeLabel=\"Sluiten\"> … </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-row gap=\"md\">\n      @for (item of placements; track item.placement) {\n      <button\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open[item.placement] = true\"\n      >\n        {{ item.button }}\n      </button>\n      }\n    </alef-row>\n    @for (item of placements; track item.placement) {\n    <alef-dialog\n      [open]=\"open[item.placement] ?? false\"\n      (openChange)=\"open[item.placement] = $event\"\n      [placement]=\"item.placement\"\n      [heading]=\"item.button\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>\n        Dit venster staat op de plaats\n        <code>{{ item.placement }}</code>\n        .\n      </p>\n    </alef-dialog>\n    }`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--actions": {
+          "id": "organisms-dialog--actions",
+          "name": "Met knoppen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true; sent = false\"\n        >\n          Aangifte versturen\n        </button>\n      </div>\n      @if (sent) {\n      <p alef-paragraph role=\"status\">Uw aangifte is verstuurd.</p>\n      }\n    </alef-stack>\n    <alef-dialog [(open)]=\"open\" heading=\"Aangifte versturen?\" closeLabel=\"Sluiten\">\n      <p alef-paragraph>Na het versturen kunt u de aangifte niet meer wijzigen.</p>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false; sent = true\"\n      >\n        Versturen\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open`, `sent` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Aangifte versturen?\" closeLabel=\"Sluiten\"> <p alef-paragraph>Na het versturen kunt u de aangifte niet meer wijzigen.</p> <button alef-dialog-actions alef-button type=\"button\" (click)=\"send()\">Versturen</button> <button alef-dialog-actions alef-button appearance=\"secondary\" type=\"button\" (click)=\"open = false\"> Annuleren </button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true; sent = false\"\n        >\n          Aangifte versturen\n        </button>\n      </div>\n      @if (sent) {\n      <p alef-paragraph role=\"status\">Uw aangifte is verstuurd.</p>\n      }\n    </alef-stack>\n    <alef-dialog [(open)]=\"open\" heading=\"Aangifte versturen?\" closeLabel=\"Sluiten\">\n      <p alef-paragraph>Na het versturen kunt u de aangifte niet meer wijzigen.</p>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false; sent = true\"\n      >\n        Versturen\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--actions-test": {
+          "id": "organisms-dialog--actions-test",
+          "name": "Test: met knoppen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true; sent = false\"\n        >\n          Aangifte versturen\n        </button>\n      </div>\n      @if (sent) {\n      <p alef-paragraph role=\"status\">Uw aangifte is verstuurd.</p>\n      }\n    </alef-stack>\n    <alef-dialog [(open)]=\"open\" heading=\"Aangifte versturen?\" closeLabel=\"Sluiten\">\n      <p alef-paragraph>Na het versturen kunt u de aangifte niet meer wijzigen.</p>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false; sent = true\"\n      >\n        Versturen\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open`, `sent` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Aangifte versturen?\" closeLabel=\"Sluiten\"> <p alef-paragraph>Na het versturen kunt u de aangifte niet meer wijzigen.</p> <button alef-dialog-actions alef-button type=\"button\" (click)=\"send()\">Versturen</button> <button alef-dialog-actions alef-button appearance=\"secondary\" type=\"button\" (click)=\"open = false\"> Annuleren </button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          (click)=\"open = true; sent = false\"\n        >\n          Aangifte versturen\n        </button>\n      </div>\n      @if (sent) {\n      <p alef-paragraph role=\"status\">Uw aangifte is verstuurd.</p>\n      }\n    </alef-stack>\n    <alef-dialog [(open)]=\"open\" heading=\"Aangifte versturen?\" closeLabel=\"Sluiten\">\n      <p alef-paragraph>Na het versturen kunt u de aangifte niet meer wijzigen.</p>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false; sent = true\"\n      >\n        Versturen\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--form": {
+          "id": "organisms-dialog--form",
+          "name": "Formulier erin",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Rekeningnummer wijzigen\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      heading=\"Rekeningnummer wijzigen\"\n      closeLabel=\"Sluiten\"\n    >\n      <form id=\"dialog-account\" (submit)=\"$event.preventDefault(); open = false\">\n        <alef-form-field label=\"IBAN\" hint=\"Het nummer begint met NL.\">\n          <input alef-textbox name=\"iban\" autocomplete=\"off\" />\n        </alef-form-field>\n      </form>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"submit\"\n        form=\"dialog-account\"\n      >\n        Opslaan\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Rekeningnummer wijzigen\" closeLabel=\"Sluiten\"> <form id=\"account\" (submit)=\"save($event)\"> <alef-form-field label=\"IBAN\"> <input alef-textbox name=\"iban\" autocomplete=\"off\" /> </alef-form-field> </form> <button alef-dialog-actions alef-button type=\"submit\" form=\"account\">Opslaan</button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Rekeningnummer wijzigen\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      heading=\"Rekeningnummer wijzigen\"\n      closeLabel=\"Sluiten\"\n    >\n      <form id=\"dialog-account\" (submit)=\"$event.preventDefault(); open = false\">\n        <alef-form-field label=\"IBAN\" hint=\"Het nummer begint met NL.\">\n          <input alef-textbox name=\"iban\" autocomplete=\"off\" />\n        </alef-form-field>\n      </form>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"submit\"\n        form=\"dialog-account\"\n      >\n        Opslaan\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--form-test": {
+          "id": "organisms-dialog--form-test",
+          "name": "Test: formulier erin",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Rekeningnummer wijzigen\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      heading=\"Rekeningnummer wijzigen\"\n      closeLabel=\"Sluiten\"\n    >\n      <form id=\"dialog-account\" (submit)=\"$event.preventDefault(); open = false\">\n        <alef-form-field label=\"IBAN\" hint=\"Het nummer begint met NL.\">\n          <input alef-textbox name=\"iban\" autocomplete=\"off\" />\n        </alef-form-field>\n      </form>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"submit\"\n        form=\"dialog-account\"\n      >\n        Opslaan\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Rekeningnummer wijzigen\" closeLabel=\"Sluiten\"> <form id=\"account\" (submit)=\"save($event)\"> <alef-form-field label=\"IBAN\"> <input alef-textbox name=\"iban\" autocomplete=\"off\" /> </alef-form-field> </form> <button alef-dialog-actions alef-button type=\"submit\" form=\"account\">Opslaan</button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Rekeningnummer wijzigen\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      heading=\"Rekeningnummer wijzigen\"\n      closeLabel=\"Sluiten\"\n    >\n      <form id=\"dialog-account\" (submit)=\"$event.preventDefault(); open = false\">\n        <alef-form-field label=\"IBAN\" hint=\"Het nummer begint met NL.\">\n          <input alef-textbox name=\"iban\" autocomplete=\"off\" />\n        </alef-form-field>\n      </form>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"submit\"\n        form=\"dialog-account\"\n      >\n        Opslaan\n      </button>\n      <button\n        alef-dialog-actions\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Annuleren\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--backdrop-close": {
+          "id": "organisms-dialog--backdrop-close",
+          "name": "Sluit via achtergrond",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button alef-button type=\"button\" (click)=\"open = true\">Openingstijden</button>\n    <alef-dialog\n      [(open)]=\"open\"\n      closeOnBackdrop\n      heading=\"Openingstijden\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>De balie is op werkdagen open van 9.00 tot 17.00 uur.</p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" closeOnBackdrop heading=\"Openingstijden\" closeLabel=\"Sluiten\"> <p alef-paragraph>De balie is op werkdagen open van 9.00 tot 17.00 uur.</p> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button alef-button type=\"button\" (click)=\"open = true\">Openingstijden</button>\n    <alef-dialog\n      [(open)]=\"open\"\n      closeOnBackdrop\n      heading=\"Openingstijden\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>De balie is op werkdagen open van 9.00 tot 17.00 uur.</p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--backdrop-close-test": {
+          "id": "organisms-dialog--backdrop-close-test",
+          "name": "Test: sluit via achtergrond",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button alef-button type=\"button\" (click)=\"open = true\">Openingstijden</button>\n    <alef-dialog\n      [(open)]=\"open\"\n      closeOnBackdrop\n      heading=\"Openingstijden\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>De balie is op werkdagen open van 9.00 tot 17.00 uur.</p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" closeOnBackdrop heading=\"Openingstijden\" closeLabel=\"Sluiten\"> <p alef-paragraph>De balie is op werkdagen open van 9.00 tot 17.00 uur.</p> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button alef-button type=\"button\" (click)=\"open = true\">Openingstijden</button>\n    <alef-dialog\n      [(open)]=\"open\"\n      closeOnBackdrop\n      heading=\"Openingstijden\"\n      closeLabel=\"Sluiten\"\n    >\n      <p alef-paragraph>De balie is op werkdagen open van 9.00 tot 17.00 uur.</p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--long-content": {
+          "id": "organisms-dialog--long-content",
+          "name": "Lange inhoud",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"'Uitleg over de aangifte'\"\n      [closeLabel]=\"'Sluiten'\"\n      [placement]=\"'center'\"\n      [closeOnBackdrop]=\"false\"\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <button alef-button type=\"button\" (click)=\"open = true\">Voorwaarden lezen</button> <alef-dialog [(open)]=\"open\" heading=\"Voorwaarden\" closeLabel=\"Sluiten\"> ${longText} <button alef-dialog-actions alef-button type=\"button\" (click)=\"open = false\">Akkoord</button> </alef-dialog> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Voorwaarden\" closeLabel=\"Sluiten\"> <p alef-paragraph>…</p> <button alef-dialog-actions alef-button type=\"button\" (click)=\"open = false\">Akkoord</button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"",
+            {
+              "kind": "bind",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            "\"\n      [closeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            "\"\n      [placement]=\"",
+            {
+              "kind": "bind",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            "\"\n      [closeOnBackdrop]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "open",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--long-content-test": {
+          "id": "organisms-dialog--long-content-test",
+          "name": "Test: lange inhoud",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"'Uitleg over de aangifte'\"\n      [closeLabel]=\"'Sluiten'\"\n      [placement]=\"'center'\"\n      [closeOnBackdrop]=\"false\"\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <button alef-button type=\"button\" (click)=\"open = true\">Voorwaarden lezen</button> <alef-dialog [(open)]=\"open\" heading=\"Voorwaarden\" closeLabel=\"Sluiten\"> ${longText} <button alef-dialog-actions alef-button type=\"button\" (click)=\"open = false\">Akkoord</button> </alef-dialog> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Voorwaarden\" closeLabel=\"Sluiten\"> <p alef-paragraph>…</p> <button alef-dialog-actions alef-button type=\"button\" (click)=\"open = false\">Akkoord</button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"",
+            {
+              "kind": "bind",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            "\"\n      [closeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            "\"\n      [placement]=\"",
+            {
+              "kind": "bind",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            "\"\n      [closeOnBackdrop]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "open",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--behaviour": {
+          "id": "organisms-dialog--behaviour",
+          "name": "Test: venster in venster en verwijderen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      type=\"button\"\n      (click)=\"first = true; present = true\"\n    >\n      Eerste venster\n    </button>\n    @if (present) {\n    <alef-dialog [(open)]=\"first\" heading=\"Eerste\" closeLabel=\"Sluiten\">\n      <button\n        alef-button\n        type=\"button\"\n        (click)=\"second = true\"\n      >\n        Tweede venster\n      </button>\n      <button\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"present = false\"\n      >\n        Verwijder\n      </button>\n    </alef-dialog>\n    }\n    <alef-dialog [(open)]=\"second\" heading=\"Tweede\" closeLabel=\"Sluiten tweede\">\n      <p alef-paragraph>Inhoud.</p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `first`, `present`, `second` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(`<alef-dialog [(open)]=\"open\" heading=\"Venster\" closeLabel=\"Sluiten\">…</alef-dialog>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      type=\"button\"\n      (click)=\"first = true; present = true\"\n    >\n      Eerste venster\n    </button>\n    @if (present) {\n    <alef-dialog [(open)]=\"first\" heading=\"Eerste\" closeLabel=\"Sluiten\">\n      <button\n        alef-button\n        type=\"button\"\n        (click)=\"second = true\"\n      >\n        Tweede venster\n      </button>\n      <button\n        alef-button\n        appearance=\"secondary\"\n        type=\"button\"\n        (click)=\"present = false\"\n      >\n        Verwijder\n      </button>\n    </alef-dialog>\n    }\n    <alef-dialog [(open)]=\"second\" heading=\"Tweede\" closeLabel=\"Sluiten tweede\">\n      <p alef-paragraph>Inhoud.</p>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--practice": {
+          "id": "organisms-dialog--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Filters\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      placement=\"end\"\n      heading=\"Filters\"\n      closeLabel=\"Filters sluiten\"\n    >\n      <alef-fieldset legend=\"Belastingjaar\">\n        @for (year of years; track year) {\n        <div style=\"display: flex; align-items: center\">\n          <input type=\"checkbox\" alef-checkbox id=\"dialog-year-{{ year }}\" />\n          <label\n            alef-form-label\n            type=\"checkbox\"\n            for=\"dialog-year-{{ year }}\"\n          >\n            {{ year }}\n          </label>\n        </div>\n        }\n      </alef-fieldset>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Toon resultaten\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open`, `years` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" (click)=\"open = true\">Filters</button> <alef-dialog [(open)]=\"open\" placement=\"end\" heading=\"Filters\" closeLabel=\"Filters sluiten\"> <alef-fieldset legend=\"Belastingjaar\">…</alef-fieldset> <button alef-dialog-actions alef-button type=\"button\" (click)=\"apply()\">Toon resultaten</button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Filters\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      placement=\"end\"\n      heading=\"Filters\"\n      closeLabel=\"Filters sluiten\"\n    >\n      <alef-fieldset legend=\"Belastingjaar\">\n        @for (year of years; track year) {\n        <div style=\"display: flex; align-items: center\">\n          <input type=\"checkbox\" alef-checkbox id=\"dialog-year-{{ year }}\" />\n          <label\n            alef-form-label\n            type=\"checkbox\"\n            for=\"dialog-year-{{ year }}\"\n          >\n            {{ year }}\n          </label>\n        </div>\n        }\n      </alef-fieldset>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Toon resultaten\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--practice-test": {
+          "id": "organisms-dialog--practice-test",
+          "name": "Test: in de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Filters\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      placement=\"end\"\n      heading=\"Filters\"\n      closeLabel=\"Filters sluiten\"\n    >\n      <alef-fieldset legend=\"Belastingjaar\">\n        @for (year of years; track year) {\n        <div style=\"display: flex; align-items: center\">\n          <input type=\"checkbox\" alef-checkbox id=\"dialog-year-{{ year }}\" />\n          <label\n            alef-form-label\n            type=\"checkbox\"\n            for=\"dialog-year-{{ year }}\"\n          >\n            {{ year }}\n          </label>\n        </div>\n        }\n      </alef-fieldset>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Toon resultaten\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `open`, `years` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" (click)=\"open = true\">Filters</button> <alef-dialog [(open)]=\"open\" placement=\"end\" heading=\"Filters\" closeLabel=\"Filters sluiten\"> <alef-fieldset legend=\"Belastingjaar\">…</alef-fieldset> <button alef-dialog-actions alef-button type=\"button\" (click)=\"apply()\">Toon resultaten</button> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      type=\"button\"\n      (click)=\"open = true\"\n    >\n      Filters\n    </button>\n    <alef-dialog\n      [(open)]=\"open\"\n      placement=\"end\"\n      heading=\"Filters\"\n      closeLabel=\"Filters sluiten\"\n    >\n      <alef-fieldset legend=\"Belastingjaar\">\n        @for (year of years; track year) {\n        <div style=\"display: flex; align-items: center\">\n          <input type=\"checkbox\" alef-checkbox id=\"dialog-year-{{ year }}\" />\n          <label\n            alef-form-label\n            type=\"checkbox\"\n            for=\"dialog-year-{{ year }}\"\n          >\n            {{ year }}\n          </label>\n        </div>\n        }\n      </alef-fieldset>\n      <button\n        alef-dialog-actions\n        alef-button\n        type=\"button\"\n        (click)=\"open = false\"\n      >\n        Toon resultaten\n      </button>\n    </alef-dialog>`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--narrow": {
+          "id": "organisms-dialog--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"'Uitleg over de aangifte'\"\n      [closeLabel]=\"'Sluiten'\"\n      [placement]=\"'center'\"\n      [closeOnBackdrop]=\"false\"\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <button alef-button type=\"button\" (click)=\"open = true\">Aanslag wijzigen</button> <alef-dialog [(open)]=\"open\" heading=\"Voorlopigeaanslaginkomstenbelasting wijzigen\" closeLabel=\"Sluiten\"> <p alef-paragraph>Controleer het kenmerk ${longWord}.</p> ${longText} <button alef-dialog-actions alef-button type=\"button\">Wijziging versturen</button> <button alef-dialog-actions alef-button appearance=\"secondary\" type=\"button\" (click)=\"open = false\">Niets wijzigen</button> </alef-dialog> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Voorlopigeaanslag\" closeLabel=\"Sluiten\"> … </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"",
+            {
+              "kind": "bind",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            "\"\n      [closeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            "\"\n      [placement]=\"",
+            {
+              "kind": "bind",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            "\"\n      [closeOnBackdrop]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "open",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--narrow-test": {
+          "id": "organisms-dialog--narrow-test",
+          "name": "Test: smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"'Uitleg over de aangifte'\"\n      [closeLabel]=\"'Sluiten'\"\n      [placement]=\"'center'\"\n      [closeOnBackdrop]=\"false\"\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <button alef-button type=\"button\" (click)=\"open = true\">Aanslag wijzigen</button> <alef-dialog [(open)]=\"open\" heading=\"Voorlopigeaanslaginkomstenbelasting wijzigen\" closeLabel=\"Sluiten\"> <p alef-paragraph>Controleer het kenmerk ${longWord}.</p> ${longText} <button alef-dialog-actions alef-button type=\"button\">Wijziging versturen</button> <button alef-dialog-actions alef-button appearance=\"secondary\" type=\"button\" (click)=\"open = false\">Niets wijzigen</button> </alef-dialog> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Voorlopigeaanslag\" closeLabel=\"Sluiten\"> … </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"",
+            {
+              "kind": "bind",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            "\"\n      [closeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            "\"\n      [placement]=\"",
+            {
+              "kind": "bind",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            "\"\n      [closeOnBackdrop]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "open",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        },
+        "organisms-dialog--tokens": {
+          "id": "organisms-dialog--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"'Uitleg over de aangifte'\"\n      [closeLabel]=\"'Sluiten'\"\n      [placement]=\"'center'\"\n      [closeOnBackdrop]=\"false\"\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(dialogCss, { caption: 'Tokens die de CSS van de dialog gebruikt', tokenPrefix, referencedSummary: 'Andere tokens die de dialog gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button type=\"button\" (click)=\"open = true\">Uitleg over de aangifte</button> <alef-dialog [(open)]=\"open\" heading=\"Uitleg over de aangifte\" closeLabel=\"Sluiten\"> <p alef-paragraph>U kunt uw aangifte doen vanaf 1 maart.</p> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Dialog } from './dialog';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Dialog, Button, Checkbox, Fieldset, FormField, FormLabel, Paragraph, Row, Stack, Textbox],\n  template: `\n    <alef-dialog\n      [heading]=\"",
+            {
+              "kind": "bind",
+              "arg": "heading",
+              "text": "'Uitleg over de aangifte'"
+            },
+            "\"\n      [closeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            "\"\n      [placement]=\"",
+            {
+              "kind": "bind",
+              "arg": "placement",
+              "text": "'center'"
+            },
+            "\"\n      [closeOnBackdrop]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeOnBackdrop",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "open",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (openChange)=\"openChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  openChange(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

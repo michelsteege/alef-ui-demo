@@ -1,0 +1,516 @@
+{
+  "components": {
+    "molecules-combobox": {
+      "id": "molecules-combobox",
+      "name": "Combobox",
+      "path": "./projects/alef-ui/combobox/src/combobox.stories.ts",
+      "stories": {
+        "molecules-combobox--standard": {
+          "id": "molecules-combobox--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [options]=\"towns\"\n      [emptyText]=\"emptyText\"\n      [resultText]=\"townCount\"\n      [toggleLabel]=\"toggleLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Gemeente';\n  hint = 'Typ de eerste letters';\n  error = '';\n  emptyText = 'Geen gemeente gevonden';\n  toggleLabel = 'Toon gemeenten';\n  disabled = false;\n  required = false;\n}",
+          "warning": "Incomplete snippet: `towns`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(townUsage)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [options]=\"towns\"\n      [emptyText]=\"emptyText\"\n      [resultText]=\"townCount\"\n      [toggleLabel]=\"toggleLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Gemeente'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'Typ de eerste letters'"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "''"
+            },
+            ";\n  emptyText = ",
+            {
+              "kind": "field",
+              "arg": "emptyText",
+              "text": "'Geen gemeente gevonden'"
+            },
+            ";\n  toggleLabel = ",
+            {
+              "kind": "field",
+              "arg": "toggleLabel",
+              "text": "'Toon gemeenten'"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-combobox--with-description": {
+          "id": "molecules-combobox--with-description",
+          "name": "Met omschrijving",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Hoe wilt u contact?\"\n      [options]=\"contacts\"\n      toggleLabel=\"Toon keuzes\"\n      emptyText=\"Niets gevonden\"\n      [resultText]=\"resultCount\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `contacts`, `resultCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-combobox label=\"Contact\" [options]=\"[ { value: 'phone', label: 'Bellen', description: 'Op werkdagen van 8.00 tot 20.00 uur' }, { value: 'chat', label: 'Chatten', description: 'Nu niet beschikbaar', disabled: true }, ]\" … /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Hoe wilt u contact?\"\n      [options]=\"contacts\"\n      toggleLabel=\"Toon keuzes\"\n      emptyText=\"Niets gevonden\"\n      [resultText]=\"resultCount\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-combobox--server-search": {
+          "id": "molecules-combobox--server-search",
+          "name": "Zoeken op een server",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Gemeente\"\n      filter=\"none\"\n      [options]=\"server.options()\"\n      [loading]=\"server.loading()\"\n      loadingText=\"Zoeken…\"\n      (queryChange)=\"server.search($event)\"\n      toggleLabel=\"Toon gemeenten\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `server`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-combobox label=\"Gemeente\" filter=\"none\" [options]=\"options()\" [loading]=\"loading()\" loadingText=\"Zoeken…\" (queryChange)=\"search($event)\" [(value)]=\"town\" emptyText=\"Geen gemeente gevonden\" [resultText]=\"townCount\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Gemeente\"\n      filter=\"none\"\n      [options]=\"server.options()\"\n      [loading]=\"server.loading()\"\n      loadingText=\"Zoeken…\"\n      (queryChange)=\"server.search($event)\"\n      toggleLabel=\"Toon gemeenten\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-combobox--with-error": {
+          "id": "molecules-combobox--with-error",
+          "name": "Fout",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [options]=\"towns\"\n      query=\"Utreg\"\n      toggleLabel=\"Toon gemeenten\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Gemeente';\n  hint = 'Typ de eerste letters';\n  error = 'Kies een gemeente uit de lijst.';\n}",
+          "warning": "Incomplete snippet: `towns`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-combobox label=\"Gemeente\" [error]=\"town() === null ? 'Kies een gemeente uit de lijst.' : ''\" [(value)]=\"town\" … /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [options]=\"towns\"\n      query=\"Utreg\"\n      toggleLabel=\"Toon gemeenten\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Gemeente'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'Typ de eerste letters'"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "'Kies een gemeente uit de lijst.'"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-combobox--disabled": {
+          "id": "molecules-combobox--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [options]=\"towns\"\n      value=\"utrecht\"\n      [disabled]=\"disabled\"\n      toggleLabel=\"Toon gemeenten\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Gemeente';\n  hint = 'Typ de eerste letters';\n  disabled = true;\n}",
+          "warning": "Incomplete snippet: `towns`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-combobox label=\"Gemeente\" [options]=\"towns\" value=\"utrecht\" disabled … /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [options]=\"towns\"\n      value=\"utrecht\"\n      [disabled]=\"disabled\"\n      toggleLabel=\"Toon gemeenten\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Gemeente'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'Typ de eerste letters'"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "true"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-combobox--long-list": {
+          "id": "molecules-combobox--long-list",
+          "name": "Lange lijst",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Aanslag\"\n      hint=\"Typ het nummer. De lijst toont er hoogstens 50.\"\n      [options]=\"assessments\"\n      moreText=\"Typ verder voor meer aanslagen\"\n      toggleLabel=\"Toon aanslagen\"\n      emptyText=\"Geen aanslag gevonden\"\n      [resultText]=\"resultCount\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `assessments`, `resultCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-combobox label=\"Aanslag\" moreText=\"Typ verder voor meer aanslagen\" hint=\"Typ het nummer. De lijst toont er hoogstens 50.\" [options]=\"assessments\" … /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Aanslag\"\n      hint=\"Typ het nummer. De lijst toont er hoogstens 50.\"\n      [options]=\"assessments\"\n      moreText=\"Typ verder voor meer aanslagen\"\n      toggleLabel=\"Toon aanslagen\"\n      emptyText=\"Geen aanslag gevonden\"\n      [resultText]=\"resultCount\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-combobox--narrow": {
+          "id": "molecules-combobox--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"'Gemeente'\"\n      [hint]=\"'Typ de eerste letters'\"\n      [error]=\"''\"\n      [emptyText]=\"'Geen gemeente gevonden'\"\n      [toggleLabel]=\"'Toon gemeenten'\"\n      [disabled]=\"false\"\n      [required]=\"false\"\n      (queryChange)=\"queryChange($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-combobox label=\"Op welke manier wilt u het liefst contact met ons?\" hint=\"U kunt dit later nog wijzigen in Mijn omgeving.\" error=\"Kies een manier uit de lijst.\" [options]=\"contacts\" toggleLabel=\"Toon keuzes\" emptyText=\"Niets gevonden\" [resultText]=\"resultCount\" />`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-combobox label=\"In welke gemeente woont u nu?\" … /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gemeente'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Typ de eerste letters'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "''"
+            },
+            "\"\n      [emptyText]=\"",
+            {
+              "kind": "bind",
+              "arg": "emptyText",
+              "text": "'Geen gemeente gevonden'"
+            },
+            "\"\n      [toggleLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "toggleLabel",
+              "text": "'Toon gemeenten'"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "filter",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "inputId",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "loading",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "loadingText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "maxOptions",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "moreText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "options",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "query",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "resultText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (queryChange)=\"queryChange($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-combobox--in-dialog": {
+          "id": "molecules-combobox--in-dialog",
+          "name": "In een Dialog",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      (click)=\"dialogOpen.set(true)\"\n    >\n      Gemeente wijzigen\n    </button>\n    <alef-dialog\n      heading=\"Gemeente wijzigen\"\n      closeLabel=\"Sluiten\"\n      [(open)]=\"dialogOpen\"\n    >\n      <alef-combobox\n        label=\"Nieuwe gemeente\"\n        [options]=\"towns\"\n        toggleLabel=\"Toon gemeenten\"\n        emptyText=\"Geen gemeente gevonden\"\n        [resultText]=\"townCount\"\n      />\n    </alef-dialog>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `dialogOpen`, `towns`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button (click)=\"dialogOpen.set(true)\">Gemeente wijzigen</button> <alef-dialog heading=\"Gemeente wijzigen\" closeLabel=\"Sluiten\" [(open)]=\"dialogOpen\"> <alef-combobox label=\"Nieuwe gemeente\" … /> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      (click)=\"dialogOpen.set(true)\"\n    >\n      Gemeente wijzigen\n    </button>\n    <alef-dialog\n      heading=\"Gemeente wijzigen\"\n      closeLabel=\"Sluiten\"\n      [(open)]=\"dialogOpen\"\n    >\n      <alef-combobox\n        label=\"Nieuwe gemeente\"\n        [options]=\"towns\"\n        toggleLabel=\"Toon gemeenten\"\n        emptyText=\"Geen gemeente gevonden\"\n        [resultText]=\"townCount\"\n      />\n    </alef-dialog>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-combobox--in-dialog-behaviour": {
+          "id": "molecules-combobox--in-dialog-behaviour",
+          "name": "In een Dialog (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      (click)=\"dialogOpen.set(true)\"\n    >\n      Gemeente wijzigen\n    </button>\n    <alef-dialog\n      heading=\"Gemeente wijzigen\"\n      closeLabel=\"Sluiten\"\n      [(open)]=\"dialogOpen\"\n    >\n      <alef-combobox\n        label=\"Nieuwe gemeente\"\n        [options]=\"towns\"\n        toggleLabel=\"Toon gemeenten\"\n        emptyText=\"Geen gemeente gevonden\"\n        [resultText]=\"townCount\"\n      />\n    </alef-dialog>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `dialogOpen`, `towns`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button (click)=\"dialogOpen.set(true)\">Gemeente wijzigen</button> <alef-dialog heading=\"Gemeente wijzigen\" closeLabel=\"Sluiten\" [(open)]=\"dialogOpen\"> <alef-combobox label=\"Nieuwe gemeente\" … /> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      (click)=\"dialogOpen.set(true)\"\n    >\n      Gemeente wijzigen\n    </button>\n    <alef-dialog\n      heading=\"Gemeente wijzigen\"\n      closeLabel=\"Sluiten\"\n      [(open)]=\"dialogOpen\"\n    >\n      <alef-combobox\n        label=\"Nieuwe gemeente\"\n        [options]=\"towns\"\n        toggleLabel=\"Toon gemeenten\"\n        emptyText=\"Geen gemeente gevonden\"\n        [resultText]=\"townCount\"\n      />\n    </alef-dialog>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-combobox--practice": {
+          "id": "molecules-combobox--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"'Gemeente'\"\n      [hint]=\"'Typ de eerste letters'\"\n      [error]=\"''\"\n      [emptyText]=\"'Geen gemeente gevonden'\"\n      [toggleLabel]=\"'Toon gemeenten'\"\n      [disabled]=\"false\"\n      [required]=\"false\"\n      (queryChange)=\"queryChange($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <form novalidate style=\"margin: 0\" (submit)=\"$event.preventDefault(); form.sent.set(true); submitted()\"> ${demoFields( `<alef-error-summary [errors]=\"form.errors()\"><h2 alef-heading appearance=\"level-4\">Controleer uw antwoorden</h2></alef-error-summary>`, `<alef-combobox inputId=\"contact-gemeente\" label=\"Gemeente\" hint=\"Typ de eerste letters\" [options]=\"towns\" [(value)]=\"form.town\" [(query)]=\"form.query\" [error]=\"form.error()\" ${townTexts} />`, `<div><button alef-button type=\"submit\">Versturen</button></div>`, )} </form> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <form novalidate (submit)=\"submit($event)\"> <alef-error-summary [errors]=\"errors()\"> <h2 alef-heading appearance=\"level-4\">Controleer uw antwoorden</h2> </alef-error-summary> <alef-combobox inputId=\"town\" label=\"Gemeente\" [(value)]=\"town\" [(query)]=\"query\" [error]=\"error()\" … /> <button alef-button type=\"submit\">Versturen</button> </form> // error = town() === null ? (query() ? 'Kies een gemeente uit de lijst.' : 'Vul uw gemeente in.') : '' `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gemeente'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Typ de eerste letters'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "''"
+            },
+            "\"\n      [emptyText]=\"",
+            {
+              "kind": "bind",
+              "arg": "emptyText",
+              "text": "'Geen gemeente gevonden'"
+            },
+            "\"\n      [toggleLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "toggleLabel",
+              "text": "'Toon gemeenten'"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "filter",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "inputId",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "loading",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "loadingText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "maxOptions",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "moreText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "options",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "query",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "resultText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (queryChange)=\"queryChange($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-combobox--behaviour": {
+          "id": "molecules-combobox--behaviour",
+          "name": "Waarde, toetsen en formulier",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <form (submit)=\"$event.preventDefault(); host.submit()\">\n      <alef-combobox\n        label=\"Gemeente\"\n        [options]=\"host.options()\"\n        [(value)]=\"host.town\"\n        [(query)]=\"host.query\"\n        toggleLabel=\"Toon gemeenten\"\n        emptyText=\"Geen gemeente gevonden\"\n        [resultText]=\"townCount\"\n      />\n      <button alef-button type=\"submit\">Versturen</button>\n    </form>`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `host`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(townUsage)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <form (submit)=\"$event.preventDefault(); host.submit()\">\n      <alef-combobox\n        label=\"Gemeente\"\n        [options]=\"host.options()\"\n        [(value)]=\"host.town\"\n        [(query)]=\"host.query\"\n        toggleLabel=\"Toon gemeenten\"\n        emptyText=\"Geen gemeente gevonden\"\n        [resultText]=\"townCount\"\n      />\n      <button alef-button type=\"submit\">Versturen</button>\n    </form>`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-combobox--tokens": {
+          "id": "molecules-combobox--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"'Gemeente'\"\n      [hint]=\"'Typ de eerste letters'\"\n      [error]=\"''\"\n      [emptyText]=\"'Geen gemeente gevonden'\"\n      [toggleLabel]=\"'Toon gemeenten'\"\n      [disabled]=\"false\"\n      [required]=\"false\"\n      (queryChange)=\"queryChange($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(comboboxCss, { caption: 'Tokens die de CSS van de combobox gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(townUsage)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gemeente'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Typ de eerste letters'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "''"
+            },
+            "\"\n      [emptyText]=\"",
+            {
+              "kind": "bind",
+              "arg": "emptyText",
+              "text": "'Geen gemeente gevonden'"
+            },
+            "\"\n      [toggleLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "toggleLabel",
+              "text": "'Toon gemeenten'"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "filter",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "inputId",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "loading",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "loadingText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "maxOptions",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "moreText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "options",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "query",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "resultText",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (queryChange)=\"queryChange($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  queryChange(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-combobox--follows-field": {
+          "id": "molecules-combobox--follows-field",
+          "name": "Test: lijst volgt het veld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Gemeente\"\n      [options]=\"towns\"\n      [error]=\"problem\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n      (keydown.f9)=\"problem = 'Kies een gemeente uit de lijst'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `towns`, `problem`, `townCount` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(townUsage)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Combobox } from './combobox';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Combobox, Button, Dialog, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-combobox\n      label=\"Gemeente\"\n      [options]=\"towns\"\n      [error]=\"problem\"\n      emptyText=\"Geen gemeente gevonden\"\n      [resultText]=\"townCount\"\n      (keydown.f9)=\"problem = 'Kies een gemeente uit de lijst'\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

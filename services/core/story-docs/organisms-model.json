@@ -1,0 +1,72 @@
+{
+  "components": {
+    "organisms-model": {
+      "id": "organisms-model",
+      "name": "DemoModel",
+      "path": "./projects/alef-ui/src/model.stories.ts",
+      "stories": {
+        "organisms-model--service": {
+          "id": "organisms-model--service",
+          "name": "Beschrijving",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"'service'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "DemoModel is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(` <details alef-section open> <summary><h3 alef-heading appearance=\"level-4\">Ingangen</h3></summary> <dl alef-data-summary density=\"compact\"> <div alef-data-summary-item> <dt>Operatie</dt> <dd><code alef-code>berekenBoete</code></dd> </div> </dl> </details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"",
+            {
+              "kind": "bind",
+              "arg": "screen",
+              "text": "'service'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-model--mapping": {
+          "id": "organisms-model--mapping",
+          "name": "Koppeling",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"'mapping'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "DemoModel is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(` <td> <a alef-link [href]=\"field.url\"> <span alef-term [kind]=\"field.kind\" [color]=\"colors[field.kind]\" [showKind]=\"kinds()\">{{ field.term }}</span> </a> </td> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"",
+            {
+              "kind": "bind",
+              "arg": "screen",
+              "text": "'mapping'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-model--object-type": {
+          "id": "organisms-model--object-type",
+          "name": "Begrip",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"'object'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "DemoModel is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(` <table alef-table density=\"compact\"> <caption>Onderdelen van uitleen</caption> <tbody> <tr><th colspan=\"3\" scope=\"rowgroup\">Attributen</th></tr> <tr> <th scope=\"row\"><span alef-term kind=\"Attribuut\" color=\"2\">inleverdatum</span></th> <td>de</td> <td>Datum in dagen</td> </tr> </tbody> </table> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"",
+            {
+              "kind": "bind",
+              "arg": "screen",
+              "text": "'object'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-model--kinds-test": {
+          "id": "organisms-model--kinds-test",
+          "name": "Test: soorten tonen",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"'mapping'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "DemoModel is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(` <td> <a alef-link [href]=\"field.url\"> <span alef-term [kind]=\"field.kind\" [color]=\"colors[field.kind]\" [showKind]=\"kinds()\">{{ field.term }}</span> </a> </td> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoModel],\n  template: `<alef-demo-model [screen]=\"",
+            {
+              "kind": "bind",
+              "arg": "screen",
+              "text": "'mapping'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

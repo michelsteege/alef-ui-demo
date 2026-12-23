@@ -1,0 +1,114 @@
+{
+  "components": {
+    "molecules-alert": {
+      "id": "molecules-alert",
+      "name": "Alert",
+      "path": "./projects/alef-ui/alert/src/alert.stories.ts",
+      "stories": {
+        "molecules-alert--standard": {
+          "id": "molecules-alert--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"'informative'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-alert [status]=\"status\"> <h2 alef-heading appearance=\"level-4\">${messages.informative.heading}</h2> <p alef-paragraph>${messages.informative.text}</p> <a alef-link href=\"#meer\">${messages.informative.link}</a> </alef-alert> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-alert status=\"informative\"> <h2 alef-heading appearance=\"level-4\">Informatie over uw aangifte</h2> <p alef-paragraph>U kunt uw aangifte doen vanaf 1 maart.</p> <a alef-link href=\"/aangifte\">Lees meer over de aangifte</a> </alef-alert> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'informative'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--variants": {
+          "id": "molecules-alert--variants",
+          "name": "Varianten",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"'informative'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields(...statuses.map(alert))` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-alert status=\"informative\">…</alef-alert> <alef-alert status=\"positive\">…</alef-alert> <alef-alert status=\"warning\">…</alef-alert> <alef-alert status=\"negative\">…</alef-alert> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'informative'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--text-only": {
+          "id": "molecules-alert--text-only",
+          "name": "Alleen tekst",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-alert>\n      <p alef-paragraph>Deze pagina is van 22.00 tot 23.00 uur niet bereikbaar.</p>\n    </alef-alert>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-alert> <p alef-paragraph>Deze pagina is van 22.00 tot 23.00 uur niet bereikbaar.</p> </alef-alert> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-alert>\n      <p alef-paragraph>Deze pagina is van 22.00 tot 23.00 uur niet bereikbaar.</p>\n    </alef-alert>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--after-action": {
+          "id": "molecules-alert--after-action",
+          "name": "Verschijnt na een actie",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button alef-button type=\"button\" (click)=\"saved = true\">Opslaan</button>\n      </div>\n      @if (saved) {\n      <alef-alert status=\"positive\" role=\"status\">\n        <p alef-paragraph>Uw gegevens zijn opgeslagen.</p>\n      </alef-alert>\n      }\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `saved` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button type=\"button\" (click)=\"save()\">Opslaan</button> @if (saved) { <alef-alert status=\"positive\" role=\"status\"> <p alef-paragraph>Uw gegevens zijn opgeslagen.</p> </alef-alert> } `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-stack gap=\"md\">\n      <div>\n        <button alef-button type=\"button\" (click)=\"saved = true\">Opslaan</button>\n      </div>\n      @if (saved) {\n      <alef-alert status=\"positive\" role=\"status\">\n        <p alef-paragraph>Uw gegevens zijn opgeslagen.</p>\n      </alef-alert>\n      }\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--contrast": {
+          "id": "molecules-alert--contrast",
+          "name": "Contrast",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"'informative'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `['light', 'dark'] .map( (scheme) => `<div class=\"rhc-theme--${scheme}\" data-scheme=\"${scheme}\">${demoFields(...statuses.map(alert))}</div>`, ) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-alert status=\"warning\">…</alef-alert>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'informative'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--practice": {
+          "id": "molecules-alert--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-stack gap=\"lg\">\n      <h1 alef-heading>Uw gegevens</h1>\n      <alef-alert status=\"warning\">\n        <h2 alef-heading appearance=\"level-4\">Controleer uw rekeningnummer</h2>\n        <p alef-paragraph>\n          Wij betalen uw teruggaaf op het rekeningnummer dat bij ons bekend is. Klopt het niet, geef dan het juiste nummer door vóór 1 april.\n        </p>\n        <a alef-link href=\"#rekeningnummer\">Rekeningnummer wijzigen</a>\n      </alef-alert>\n      <p alef-paragraph>Hieronder ziet u de gegevens die wij van u hebben.</p>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <h1 alef-heading>Uw gegevens</h1> <alef-alert status=\"warning\"> <h2 alef-heading appearance=\"level-4\">Controleer uw rekeningnummer</h2> <p alef-paragraph> Wij betalen uw teruggaaf op het rekeningnummer dat bij ons bekend is. Klopt het niet, geef dan het juiste nummer door vóór 1 april. </p> <a alef-link href=\"/rekeningnummer\">Rekeningnummer wijzigen</a> </alef-alert> <p alef-paragraph>Hieronder ziet u de gegevens die wij van u hebben.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-stack gap=\"lg\">\n      <h1 alef-heading>Uw gegevens</h1>\n      <alef-alert status=\"warning\">\n        <h2 alef-heading appearance=\"level-4\">Controleer uw rekeningnummer</h2>\n        <p alef-paragraph>\n          Wij betalen uw teruggaaf op het rekeningnummer dat bij ons bekend is. Klopt het niet, geef dan het juiste nummer door vóór 1 april.\n        </p>\n        <a alef-link href=\"#rekeningnummer\">Rekeningnummer wijzigen</a>\n      </alef-alert>\n      <p alef-paragraph>Hieronder ziet u de gegevens die wij van u hebben.</p>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--narrow": {
+          "id": "molecules-alert--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"'informative'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-alert status=\"warning\"> <h2 alef-heading appearance=\"level-4\">Voorlopigeaanslaginkomstenbelasting</h2> <p alef-paragraph>Controleer het kenmerk ${longWord} voordat u betaalt.</p> <a alef-link href=\"#aanslag\">https://www.example.org/${longWord}</a> </alef-alert>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-alert status=\"warning\"> <h2 alef-heading appearance=\"level-4\">Voorlopigeaanslaginkomstenbelasting</h2> <p alef-paragraph>…</p> <a alef-link href=\"/aanslag\">Bekijk uw voorlopige aanslag</a> </alef-alert> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'informative'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-alert--tokens": {
+          "id": "molecules-alert--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"'informative'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(alertCss, { caption: 'Tokens die de CSS van de alert gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de alert gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-alert status=\"informative\"> <h2 alef-heading appearance=\"level-4\">Informatie over uw aangifte</h2> <p alef-paragraph>U kunt uw aangifte doen vanaf 1 maart.</p> <a alef-link href=\"/aangifte\">Lees meer over de aangifte</a> </alef-alert> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Alert } from './alert';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Alert, Button, Heading, Link, Paragraph, Stack],\n  template: `<alef-alert [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'informative'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

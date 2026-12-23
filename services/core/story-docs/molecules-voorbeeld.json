@@ -1,0 +1,16 @@
+{
+  "components": {
+    "molecules-voorbeeld": {
+      "id": "molecules-voorbeeld",
+      "name": "Voorbeeld",
+      "path": "./projects/alef-ui/src/molecules.stories.ts",
+      "stories": {
+        "molecules-voorbeeld--form": {
+          "id": "molecules-voorbeeld--form",
+          "name": "Formulier"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

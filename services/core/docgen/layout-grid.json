@@ -1,0 +1,74 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "path": "./projects/alef-ui/grid/src/grid.stories.ts",
+      "name": "Grid",
+      "jsDocTags": {},
+      "argTypes": {
+        "columns": {
+          "name": "columns",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefGridColumnsInput"
+            },
+            "defaultValue": {
+              "summary": "auto"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefGridGap"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        },
+        "minColumn": {
+          "name": "minColumn",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefGridMin"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type GridInputs = {\n  /** @default auto */\n  columns?: AlefGridColumnsInput;\n  /** @default md */\n  gap?: AlefGridGap;\n  /** @default md */\n  minColumn?: AlefGridMin;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Grid",
+        "selector": "alef-grid",
+        "standalone": true,
+        "inputs": [
+          "columns",
+          "gap",
+          "minColumn"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

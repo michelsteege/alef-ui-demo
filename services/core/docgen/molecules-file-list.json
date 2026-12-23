@@ -1,0 +1,151 @@
+{
+  "components": {
+    "molecules-file-list": {
+      "id": "molecules-file-list",
+      "path": "./projects/alef-ui/file-list/src/file-list.stories.ts",
+      "name": "FileList",
+      "description": "The chosen or sent files under a File input. The app keeps the list, this component shows it.",
+      "jsDocTags": {},
+      "argTypes": {
+        "files": {
+          "name": "files",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly T[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the list.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "removeLabel": {
+          "name": "removeLabel",
+          "description": "The verb of the remove button, followed by the file name. Empty means no button.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "allRemoved": {
+          "name": "allRemoved",
+          "description": "The last file is gone and the focus has no place in the list. Move it, such as to the File input.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "allRemoved",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "remove": {
+          "name": "remove",
+          "description": "The visitor asks to remove this file. The app takes it out of `files`.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "remove",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "T"
+            },
+            "defaultValue": {}
+          }
+        },
+        "formatSize": {
+          "name": "formatSize",
+          "description": "1 kB is 1000 bytes, as the units of Intl say.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(bytes: number) => string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "ngOnChanges": {
+          "name": "ngOnChanges",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(changes: SimpleChanges) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "onRemove": {
+          "name": "onRemove",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(file: T) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type FileListInputs = {\n  files: readonly T[];\n  /** The accessible name of the list. */\n  label: string;\n  /**\n   * The verb of the remove button, followed by the file name. Empty means no button.\n   *\n   * @default ''\n   */\n  removeLabel?: string;\n}\n```\n\n## Outputs\n\n```\nexport type FileListOutputs = {\n  /** The last file is gone and the focus has no place in the list. Move it, such as to the File input. */\n  allRemoved: void;\n  /** The visitor asks to remove this file. The app takes it out of `files`. */\n  remove: T;\n}\n```",
+      "angularComponentMeta": {
+        "name": "FileList",
+        "selector": "alef-file-list",
+        "standalone": true,
+        "inputs": [
+          "files",
+          "label",
+          "removeLabel"
+        ],
+        "outputs": [
+          "allRemoved",
+          "remove"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "components": {
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "Stack",
+      "path": "./projects/alef-ui/stack/src/stack.stories.ts",
+      "stories": {
+        "layout-stack--standard": {
+          "id": "layout-stack--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"'md'\" [align]=\"'stretch'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface(`<alef-stack [gap]=\"gap\" [align]=\"align\">${stackItems}</alef-stack>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-stack gap=\"md\"> <p>Eerste blok</p> <p>Tweede blok</p> <p>Derde blok</p> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-stack--gap": {
+          "id": "layout-stack--gap",
+          "name": "Afstand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"'md'\" [align]=\"'stretch'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( alefSpaceSteps, (gap) => demoSurface(`<alef-stack gap=\"${gap}\">${demoItems(3)}</alef-stack>`), (gap) => `gap=\"${gap}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-stack gap=\"lg\"> <p>Eerste blok</p> <p>Tweede blok</p> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-stack--align": {
+          "id": "layout-stack--align",
+          "name": "Uitlijning",
+          "snippet": "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"'md'\" [align]=\"'stretch'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( aligns, (align) => demoSurface(`<alef-stack align=\"${align}\">${stackItems}</alef-stack>`), (align) => `align=\"${align}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-stack align=\"start\"> <p>Eerste blok</p> <p>Tweede blok</p> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-stack--practice": {
+          "id": "layout-stack--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `\n    <form style=\"max-inline-size: 28rem\" (submit)=\"$event.preventDefault()\">\n      <alef-stack gap=\"lg\">\n        <alef-stack gap=\"2xs\">\n          <label for=\"stack-naam\">Naam</label>\n          <input id=\"stack-naam\" type=\"text\" autocomplete=\"name\" />\n        </alef-stack>\n        <alef-stack gap=\"2xs\">\n          <label for=\"stack-email\">E-mailadres</label>\n          <input id=\"stack-email\" type=\"email\" autocomplete=\"email\" />\n        </alef-stack>\n        <div>\n          <button alef-button type=\"submit\">Verstuur</button>\n        </div>\n      </alef-stack>\n    </form>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <form> <alef-stack gap=\"lg\"> <alef-stack gap=\"2xs\"> <label for=\"naam\">Naam</label> <input id=\"naam\" type=\"text\" autocomplete=\"name\" /> </alef-stack> <alef-stack gap=\"2xs\"> <label for=\"email\">E-mailadres</label> <input id=\"email\" type=\"email\" autocomplete=\"email\" /> </alef-stack> <div><button alef-button type=\"submit\">Verstuur</button></div> </alef-stack> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `\n    <form style=\"max-inline-size: 28rem\" (submit)=\"$event.preventDefault()\">\n      <alef-stack gap=\"lg\">\n        <alef-stack gap=\"2xs\">\n          <label for=\"stack-naam\">Naam</label>\n          <input id=\"stack-naam\" type=\"text\" autocomplete=\"name\" />\n        </alef-stack>\n        <alef-stack gap=\"2xs\">\n          <label for=\"stack-email\">E-mailadres</label>\n          <input id=\"stack-email\" type=\"email\" autocomplete=\"email\" />\n        </alef-stack>\n        <div>\n          <button alef-button type=\"submit\">Verstuur</button>\n        </div>\n      </alef-stack>\n    </form>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-stack--narrow": {
+          "id": "layout-stack--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"'md'\" [align]=\"'stretch'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoSurface( `<alef-stack>${demoItems(2, { label: (index) => index === 0 ? 'Een langere zin die in een smal vlak moet kunnen wikkelen zonder opzij te schuiven.' : 'Tweede blok', })}</alef-stack>`, ), { inlineSize: '320px', caption: 'Vlak van 320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-stack> <p>Een langere zin die in een smal vlak kan wikkelen.</p> <p>Tweede blok</p> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Stack } from './stack';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Stack, Button],\n  template: `<alef-stack [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

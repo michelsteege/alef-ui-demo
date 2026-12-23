@@ -1,0 +1,201 @@
+{
+  "components": {
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "Grid",
+      "path": "./projects/alef-ui/grid/src/grid.stories.ts",
+      "stories": {
+        "layout-grid--standard": {
+          "id": "layout-grid--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `inFrame( `<alef-grid [gap]=\"gap\" [columns]=\"columns\" [minColumn]=\"minColumn\">${gridItems}</alef-grid>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid columns=\"3\" minColumn=\"md\"> <p>Eerste</p> <p>Tweede</p> <p>Derde</p> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-grid--gap": {
+          "id": "layout-grid--gap",
+          "name": "Afstand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( alefSpaceSteps, (gap) => inFrame(`<alef-grid gap=\"${gap}\" columns=\"3\">${demoItems(6)}</alef-grid>`), (gap) => `gap=\"${gap}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid gap=\"lg\"> <p>Eerste</p> <p>Tweede</p> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-grid--columns": {
+          "id": "layout-grid--columns",
+          "name": "Kolommen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( columnCounts, (columns) => inFrame(`<alef-grid columns=\"${columns}\" minColumn=\"sm\">${gridItems}</alef-grid>`), (columns) => columns === 6 ? `columns=\"6\" minColumn=\"sm\" (in dit vlak passen er vijf, net als bij 5)` : `columns=\"${columns}\" minColumn=\"sm\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid columns=\"3\"> <p>Eerste</p> <p>Tweede</p> <p>Derde</p> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-grid--min-column": {
+          "id": "layout-grid--min-column",
+          "name": "Minimale kolom",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( minColumns, (minColumn) => inFrame(`<alef-grid minColumn=\"${minColumn}\">${gridItems}</alef-grid>`), (minColumn) => minColumn === 'xl' ? `minColumn=\"${minColumn}\" (in dit vlak twee kolommen, net als lg)` : `minColumn=\"${minColumn}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid minColumn=\"lg\"> <p>Eerste</p> <p>Tweede</p> <p>Derde</p> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-grid--practice": {
+          "id": "layout-grid--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-grid columns=\"3\" minColumn=\"md\">${[ ['Aangifte doen', 'Doe uw aangifte inkomstenbelasting online.'], ['Toeslagen', 'Bekijk en wijzig uw toeslagen.'], ['Post', 'Lees uw berichten van de Belastingdienst.'], ['Betalen', 'Betaal een aanslag of regel een betalingsregeling.'], ['Bezwaar', 'Maak bezwaar tegen een beslissing.'], ['Contact', 'Neem contact op met de Belastingdienst.'], ] .map(([title, text]) => demoCard(title, text)) .join('')}</alef-grid>`, { inlineSize: frameWidth, caption: `Vlak van ${frameWidth}` }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid columns=\"3\" minColumn=\"md\"> <article> <h3>Aangifte doen</h3> <p>Doe uw aangifte inkomstenbelasting online.</p> </article> <article> <h3>Toeslagen</h3> <p>Bekijk en wijzig uw toeslagen.</p> </article> <article> <h3>Post</h3> <p>Lees uw berichten van de Belastingdienst.</p> </article> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-grid--narrow": {
+          "id": "layout-grid--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(demoSurface(`<alef-grid minColumn=\"2xl\">${demoItems(4)}</alef-grid>`), { inlineSize: '320px', caption: 'Vlak van 320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid minColumn=\"2xl\"> <p>Eerste</p> <p>Tweede</p> <p>Derde</p> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-grid--item-span-full": {
+          "id": "layout-grid--item-span-full",
+          "name": "Hele breedte",
+          "snippet": "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"'md'\" [columns]=\"'auto'\" [minColumn]=\"'md'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `[frameWidth, '320px'] .map((inlineSize) => inFrame( `<alef-grid><h2 alef-grid-item span=\"full\" class=\"alef-demo__item\">Overzicht</h2>` + [ ['Toeslagen', 'Wat u kunt krijgen.'], ['Aangifte', 'Doe uw aangifte.'], ['Betalen', 'Betaal veilig.'], ] .map(([title, text]) => demoCard(title, text)) .join('') + `</alef-grid>`, inlineSize, ), ) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid> <h2 alef-grid-item span=\"full\">Overzicht</h2> <article>Eerste</article> <article>Tweede</article> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Grid } from './grid';\nimport { GridItem } from './grid-item';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Grid, GridItem],\n  template: `<alef-grid [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [columns]=\"",
+            {
+              "kind": "bind",
+              "arg": "columns",
+              "text": "'auto'"
+            },
+            "\" [minColumn]=\"",
+            {
+              "kind": "bind",
+              "arg": "minColumn",
+              "text": "'md'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

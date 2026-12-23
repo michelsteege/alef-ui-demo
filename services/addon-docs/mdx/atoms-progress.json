@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-progress": {
+      "id": "atoms-progress",
+      "name": "atoms-progress",
+      "docs": {
+        "atoms-progress--docs": {
+          "id": "atoms-progress--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/progress/src/progress.mdx",
+          "title": "Atoms/Progress",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as ProgressStories from './progress.stories';\n\n<Meta of={ProgressStories} />\n\n<Title />\n\n## Wat het doet\n\nEen balk die laat zien hoever iets is. Het is de native `<progress>`, met in elke browser hetzelfde uiterlijk. Naam, waarde en tekst komen van de app.\n\n## Gebruik\n\n```ts\nimport { Progress } from 'alef-ui/progress';\n```\n\n```html\n<label alef-form-label for=\"upload\">Bijlage versturen</label>\n<progress alef-progress id=\"upload\" value=\"60\" max=\"100\"></progress>\n```\n\n`value` en `max` zijn de gewone attributen van `<progress>`. Is de waarde soms onbekend, bind dan `[attr.value]=\"value\"`: met `null` verdwijnt het attribuut. De property `[value]=\"null\"` maakt de waarde 0.\n\n## Wanneer gebruik je het\n\n- Als bekend is hoever een actie is, zoals bij het versturen van een bestand.\n- Zonder `value`, als een actie bezig is en er toch een balk past, bijvoorbeeld voordat de eerste waarde binnen is.\n\n## Wanneer niet\n\n- Is de duur onbekend en is er geen balk nodig: gebruik de Loading indicator.\n- Gaat het om de stappen van een formulier: schrijf in de tekst bij welke stap de bezoeker is, bijvoorbeeld in een kop.\n\n## Voorbeeld\n\n<Canvas of={ProgressStories.Standard} />\n<Controls of={ProgressStories.Standard} />\n\n## Opties\n\n### Onbepaald\n\nZonder `value` beweegt een stuk van de balk heen.\n\n<Canvas of={ProgressStories.Indeterminate} />\n\n### Met tekst\n\nEen percentage of aantal als zichtbare tekst schrijft de app zelf.\n\n<Canvas of={ProgressStories.WithText} />\n\n## In de praktijk\n\nBijlagen versturen: een balk met een waarde en een balk zonder waarde.\n\n<Canvas of={ProgressStories.Practice} />\n\n## Toegankelijkheid\n\n- De app geeft de naam, met een `<label for>` of met `aria-label`. Zonder naam weet een schermlezer niet waar de balk over gaat.\n- Een schermlezer kan de waarde van een `<progress>` zelf noemen. Een verandering wordt niet overal voorgelezen. Meld een belangrijk moment, zoals \"Versturen is gelukt\", in een vaste statusregel.\n- De rand van de baan haalt 3:1 tegen de pagina, en de waarde haalt 3:1 tegen de baan, in licht en in donker.\n- Bij `prefers-reduced-motion` beweegt een onbepaalde balk niet: een stil stuk in het midden wisselt rustig in helderheid.\n- Bij een nieuwe waarde loopt de vulling er in 150 ms naartoe. Bij verminderde beweging (`prefers-reduced-motion`) springt hij.\n- In Windows Hoog contrast krijgt de baan een rand in de tekstkleur en de waarde de selectiekleur van het systeem.\n\n## Smal en zoom\n\nDe balk vult zijn container. Bij 320 px en bij 200% zoom loopt er niets over.\n\n<Canvas of={ProgressStories.Narrow} />\n\n## Tokens\n\nDe balk gebruikt deze tokens. De lijst komt uit de CSS van het component. Hij heeft geen marge: de ruimte eromheen geeft de layout.\n\n<Canvas of={ProgressStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een balk die laat zien hoever iets is. Het is de native ``, met in elke br..."
+        }
+      }
+    }
+  }
+}

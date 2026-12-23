@@ -1,0 +1,189 @@
+{
+  "components": {
+    "molecules-steps": {
+      "id": "molecules-steps",
+      "name": "Steps",
+      "path": "./projects/alef-ui/steps/src/steps.stories.ts",
+      "stories": {
+        "molecules-steps--standard": {
+          "id": "molecules-steps--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"label\"\n      [steps]=\"steps\"\n      [current]=\"current\"\n      [completedLabel]=\"completedLabel\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Voortgang';\n  current = 'inkomen';\n  completedLabel = 'Klaar';\n}",
+          "warning": "Incomplete snippet: `stepsAt('inkomen')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"label\"\n      [steps]=\"steps\"\n      [current]=\"current\"\n      [completedLabel]=\"completedLabel\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Voortgang'"
+            },
+            ";\n  current = ",
+            {
+              "kind": "field",
+              "arg": "current",
+              "text": "'inkomen'"
+            },
+            ";\n  completedLabel = ",
+            {
+              "kind": "field",
+              "arg": "completedLabel",
+              "text": "'Klaar'"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-steps--with-links": {
+          "id": "molecules-steps--with-links",
+          "name": "Met links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      label=\"Voortgang met links\"\n      [steps]=\"steps\"\n      current=\"inkomen\"\n      completedLabel=\"Klaar\"\n      (stepSelect)=\"select($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `stepsAt('inkomen')` could not be resolved statically.\nIncomplete snippet: `select` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <!-- steps: [{ id: 'gegevens', label: 'Uw gegevens', href: '/aangifte/gegevens', completed: true }, …] --> <alef-steps label=\"Voortgang\" [steps]=\"steps\" current=\"inkomen\" completedLabel=\"Klaar\" (stepSelect)=\"open($event)\" /> <!-- open({ step, event }) { event.preventDefault(); router.navigateByUrl(step.href); } --> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      label=\"Voortgang met links\"\n      [steps]=\"steps\"\n      current=\"inkomen\"\n      completedLabel=\"Klaar\"\n      (stepSelect)=\"select($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-steps--long-labels": {
+          "id": "molecules-steps--long-labels",
+          "name": "Lange labels",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"'Voortgang'\"\n      [steps]=\"stepsAt('inkomen')\"\n      [current]=\"'inkomen'\"\n      [completedLabel]=\"'Klaar'\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-steps label=\"Voortgang met lange labels\" [steps]=\"steps\" current=\"b\" completedLabel=\"Klaar\" />`, { inlineSize: '48rem', caption: '48rem' }, )`, `stepsAt`, `stepsAt('inkomen')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Voortgang'"
+            },
+            "\"\n      [steps]=\"",
+            {
+              "kind": "bind",
+              "arg": "steps",
+              "text": "stepsAt('inkomen')"
+            },
+            "\"\n      [current]=\"",
+            {
+              "kind": "bind",
+              "arg": "current",
+              "text": "'inkomen'"
+            },
+            "\"\n      [completedLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "completedLabel",
+              "text": "'Klaar'"
+            },
+            "\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-steps--right-to-left": {
+          "id": "molecules-steps--right-to-left",
+          "name": "Rechts naar links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"'Voortgang'\"\n      [steps]=\"stepsAt('inkomen')\"\n      [current]=\"'inkomen'\"\n      [completedLabel]=\"'Klaar'\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``<div dir=\"rtl\" lang=\"ar\">${demoFrame( `<alef-steps label=\"التقدم\" [steps]=\"steps\" current=\"b\" completedLabel=\"تم\" />`, { inlineSize: '48rem', caption: '48rem' }, )}</div>``, `stepsAt`, `stepsAt('inkomen')` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-steps dir=\"rtl\" label=\"…\" [steps]=\"steps\" current=\"b\" completedLabel=\"…\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Voortgang'"
+            },
+            "\"\n      [steps]=\"",
+            {
+              "kind": "bind",
+              "arg": "steps",
+              "text": "stepsAt('inkomen')"
+            },
+            "\"\n      [current]=\"",
+            {
+              "kind": "bind",
+              "arg": "current",
+              "text": "'inkomen'"
+            },
+            "\"\n      [completedLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "completedLabel",
+              "text": "'Klaar'"
+            },
+            "\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-steps--practice": {
+          "id": "molecules-steps--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `<alef-demo-steps-form />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-steps label=\"Voortgang van uw aangifte\" [steps]=\"steps\" [current]=\"current\" completedLabel=\"Klaar\" (stepSelect)=\"open($event)\" /> <h2 alef-heading>Stap 2 van 4: Inkomen</h2> <!-- de vragen van deze stap --> <button alef-button type=\"button\" appearance=\"secondary\">Vorige</button> <button alef-button type=\"button\">Volgende</button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `<alef-demo-steps-form />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-steps--narrow": {
+          "id": "molecules-steps--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"'Voortgang'\"\n      [steps]=\"stepsAt('inkomen')\"\n      [current]=\"'inkomen'\"\n      [completedLabel]=\"'Klaar'\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-steps label=\"Smalle voortgang\" [steps]=\"steps\" current=\"b\" completedLabel=\"Klaar\" />`, { inlineSize: '320px', caption: '320 px' }, )`, `stepsAt`, `stepsAt('inkomen')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Voortgang'"
+            },
+            "\"\n      [steps]=\"",
+            {
+              "kind": "bind",
+              "arg": "steps",
+              "text": "stepsAt('inkomen')"
+            },
+            "\"\n      [current]=\"",
+            {
+              "kind": "bind",
+              "arg": "current",
+              "text": "'inkomen'"
+            },
+            "\"\n      [completedLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "completedLabel",
+              "text": "'Klaar'"
+            },
+            "\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-steps--tokens": {
+          "id": "molecules-steps--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"'Voortgang'\"\n      [steps]=\"stepsAt('inkomen')\"\n      [current]=\"'inkomen'\"\n      [completedLabel]=\"'Klaar'\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(stepsCss, { caption: 'Tokens die de CSS van de steps gebruikt', }), )`, `stepsAt`, `stepsAt('inkomen')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Steps } from './steps';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Steps],\n  template: `\n    <alef-steps\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Voortgang'"
+            },
+            "\"\n      [steps]=\"",
+            {
+              "kind": "bind",
+              "arg": "steps",
+              "text": "stepsAt('inkomen')"
+            },
+            "\"\n      [current]=\"",
+            {
+              "kind": "bind",
+              "arg": "current",
+              "text": "'inkomen'"
+            },
+            "\"\n      [completedLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "completedLabel",
+              "text": "'Klaar'"
+            },
+            "\"\n      (stepSelect)=\"stepSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  stepSelect(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

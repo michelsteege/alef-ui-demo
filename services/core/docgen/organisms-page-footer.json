@@ -1,0 +1,21 @@
+{
+  "components": {
+    "organisms-page-footer": {
+      "id": "organisms-page-footer",
+      "path": "./projects/alef-ui/page-footer/src/page-footer.stories.ts",
+      "name": "PageFooter",
+      "description": "Enhances a real `<footer>`. The app gives the columns (`[alef-page-footer-column]`) and the bottom\nline (`[alef-page-footer-bottom]`). `alef-page-footer-column=\"end\"` puts the last\ncolumn at the end of the row. Lists of links get `alef-page-footer-links`.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "PageFooter",
+        "selector": "footer[alef-page-footer]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

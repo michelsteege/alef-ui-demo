@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-popover": {
+      "id": "molecules-popover",
+      "name": "molecules-popover",
+      "docs": {
+        "molecules-popover--docs": {
+          "id": "molecules-popover--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/popover/src/popover.mdx",
+          "title": "Molecules/Popover",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as PopoverStories from './popover.stories';\n\n<Meta of={PopoverStories} />\n\n<Title />\n\n## Wat het doet\n\nEen popover is een klein paneel bij een knop, met vrije inhoud zoals uitleg of een lijst met links. De rest van de pagina blijft bruikbaar.\n\n## Gebruik\n\n```ts\nimport { Popover, PopoverTrigger } from 'alef-ui/popover';\n```\n\n```html\n<button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">\n  Uitleg\n</button>\n<alef-popover #uitleg label=\"Uitleg\">\n  <p alef-paragraph>U kunt een boek twee keer verlengen.</p>\n</alef-popover>\n```\n\nZet het paneel direct na de knop. Dan gaat Tab na de inhoud verder met wat na de knop komt. `close()` op het paneel sluit het vanuit de app.\n\n## Wanneer gebruik je het\n\n- Voor extra informatie bij één onderdeel, die niet altijd in beeld hoeft.\n\n## Wanneer niet\n\n- Voor een lijst acties: gebruik [Menu](?path=/docs/molecules-menu--docs).\n- Voor een paar woorden bij een knop: gebruik [Tooltip](?path=/docs/atoms-tooltip--docs).\n- Voor een taak die iemand moet afmaken: gebruik [Dialog](?path=/docs/organisms-dialog--docs).\n- Voor informatie die iedereen nodig heeft: zet die gewoon op de pagina.\n\n## Voorbeeld\n\n<Canvas of={PopoverStories.Standard} />\n\n## In de praktijk\n\nEen knop met de bronnen bij een tekst.\n\n<Canvas of={PopoverStories.Practice} />\n\n## Toegankelijkheid\n\n- Het paneel heeft `role=\"dialog\"` met de naam uit `label`. De knop meldt met `aria-expanded` of het open is.\n- Bij openen gaat de focus naar het paneel, zodat een schermlezer het voorleest.\n- Escape en de knop sluiten het paneel. De focus gaat dan terug naar de knop. In een Dialog sluit Escape alleen het paneel.\n- Het paneel sluit ook als iemand ernaast klikt of met Tab verder gaat.\n- Heeft de knop alleen een icoon, geef hem dan een naam die zegt waarvan het de uitleg is, zoals \"Bronnen van lezer\".\n\n## Smal en zoom\n\nHet paneel blijft binnen het venster en gaat naar de andere kant van de knop als daar meer ruimte is. Past de inhoud niet, dan schuift het paneel zelf. Schuift de pagina, dan gaat het paneel mee met de knop.\n\n<Canvas of={PopoverStories.Narrow} />\n\n## Tokens\n\n<Canvas of={PopoverStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een popover is een klein paneel bij een knop, met vrije inhoud zoals uitle..."
+        }
+      }
+    }
+  }
+}

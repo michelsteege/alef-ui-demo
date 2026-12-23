@@ -1,0 +1,56 @@
+{
+  "components": {
+    "organisms-toast": {
+      "id": "organisms-toast",
+      "path": "./projects/alef-ui/toast/src/toast.stories.ts",
+      "name": "ToastRegion",
+      "description": "Shows the toasts of `Toasts`. Put it once in the app. It never takes the focus: it only moves the\nfocus on when the toast that has it disappears.",
+      "jsDocTags": {},
+      "argTypes": {
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "The name of the close buttons, such as \"Sluiten\". The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The name of the region, such as \"Meldingen\". The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ToastRegionInputs = {\n  /** The name of the close buttons, such as \"Sluiten\". The text comes from the app. */\n  closeLabel: string;\n  /** The name of the region, such as \"Meldingen\". The text comes from the app. */\n  label: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "ToastRegion",
+        "selector": "alef-toast-region",
+        "standalone": true,
+        "inputs": [
+          "closeLabel",
+          "label"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

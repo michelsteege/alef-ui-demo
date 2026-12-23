@@ -1,0 +1,40 @@
+{
+  "components": {
+    "tokens-kleur": {
+      "id": "tokens-kleur",
+      "name": "Kleur",
+      "path": "./projects/alef-ui/tokens/src/color.stories.ts",
+      "stories": {
+        "tokens-kleur--main-colors": {
+          "id": "tokens-kleur--main-colors",
+          "name": "Hoofdkleuren"
+        },
+        "tokens-kleur--roles": {
+          "id": "tokens-kleur--roles",
+          "name": "Rollen"
+        },
+        "tokens-kleur--inverse": {
+          "id": "tokens-kleur--inverse",
+          "name": "Rollen op donkere vlakken"
+        },
+        "tokens-kleur--contrast": {
+          "id": "tokens-kleur--contrast",
+          "name": "Contrast"
+        },
+        "tokens-kleur--focus": {
+          "id": "tokens-kleur--focus",
+          "name": "Focus"
+        },
+        "tokens-kleur--scheme": {
+          "id": "tokens-kleur--scheme",
+          "name": "Licht en donker"
+        },
+        "tokens-kleur--palette": {
+          "id": "tokens-kleur--palette",
+          "name": "Palet"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

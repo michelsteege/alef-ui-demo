@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-radio-button": {
+      "id": "atoms-radio-button",
+      "path": "./projects/alef-ui/radio-button/src/radio-button.stories.ts",
+      "name": "RadioButton",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "RadioButton",
+        "selector": "input[type=radio][alef-radio-button]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

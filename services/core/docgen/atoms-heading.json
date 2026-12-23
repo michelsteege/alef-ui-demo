@@ -1,0 +1,46 @@
+{
+  "components": {
+    "atoms-heading": {
+      "id": "atoms-heading",
+      "path": "./projects/alef-ui/heading/src/heading.stories.ts",
+      "name": "Heading",
+      "jsDocTags": {},
+      "argTypes": {
+        "appearance": {
+          "name": "appearance",
+          "description": "Only the look. The level in the page structure is the tag (`h1` to `h6`).\nWithout a value the look follows the tag.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "level-1",
+              "level-2",
+              "level-3",
+              "level-4",
+              "level-5",
+              "level-6"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefHeadingAppearance"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type HeadingInputs = {\n  /**\n   * Only the look. The level in the page structure is the tag (`h1` to `h6`).\n   * Without a value the look follows the tag.\n   */\n  appearance?: AlefHeadingAppearance;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Heading",
+        "selector": "h1[alef-heading], h2[alef-heading], h3[alef-heading], h4[alef-heading], h5[alef-heading], h6[alef-heading]",
+        "standalone": true,
+        "inputs": [
+          "appearance"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

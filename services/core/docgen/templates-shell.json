@@ -1,0 +1,40 @@
+{
+  "components": {
+    "templates-shell": {
+      "id": "templates-shell",
+      "path": "./projects/alef-ui/shell/src/shell.stories.ts",
+      "name": "Shell",
+      "jsDocTags": {},
+      "argTypes": {
+        "gap": {
+          "name": "gap",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefShellGap"
+            },
+            "defaultValue": {
+              "summary": "lg"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ShellInputs = {\n  /** @default lg */\n  gap?: AlefShellGap;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Shell",
+        "selector": "alef-shell",
+        "standalone": true,
+        "inputs": [
+          "gap"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

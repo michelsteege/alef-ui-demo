@@ -1,0 +1,237 @@
+{
+  "components": {
+    "molecules-form-field": {
+      "id": "molecules-form-field",
+      "name": "FormField",
+      "path": "./projects/alef-ui/form-field/src/form-field.stories.ts",
+      "stories": {
+        "molecules-form-field--standard": {
+          "id": "molecules-form-field--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = 'E-mailadres';\n  hint = undefined;\n  error = undefined;\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\"> <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'E-mailadres'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "undefined"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-form-field--with-hint": {
+          "id": "molecules-form-field--with-hint",
+          "name": "Met hint",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = 'E-mailadres';\n  hint = 'We sturen de bevestiging naar dit adres.';\n  error = undefined;\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\" hint=\"We sturen de bevestiging naar dit adres.\"> <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'E-mailadres'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'We sturen de bevestiging naar dit adres.'"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "undefined"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-form-field--with-error": {
+          "id": "molecules-form-field--with-error",
+          "name": "Met foutmelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = 'E-mailadres';\n  hint = undefined;\n  error = 'Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.';\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\" error=\"Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.\"> <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'E-mailadres'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "'Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.'"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-form-field--with-hint-and-error": {
+          "id": "molecules-form-field--with-hint-and-error",
+          "name": "Hint en foutmelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = 'E-mailadres';\n  hint = 'We sturen de bevestiging naar dit adres.';\n  error = 'Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.';\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\" hint=\"We sturen de bevestiging naar dit adres.\" error=\"Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.\" > <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field [label]=\"label\" [hint]=\"hint\" [error]=\"error\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'E-mailadres'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'We sturen de bevestiging naar dit adres.'"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "'Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.'"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-form-field--error-contrast": {
+          "id": "molecules-form-field--error-contrast",
+          "name": "Contrast van de foutmelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field label=\"E-mailadres\" error=\"Vul een geldig e-mailadres in.\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\" error=\"Vul een geldig e-mailadres in.\"> <input alef-textbox type=\"email\" name=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field label=\"E-mailadres\" error=\"Vul een geldig e-mailadres in.\">\n      <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--own-id-and-description": {
+          "id": "molecules-form-field--own-id-and-description",
+          "name": "Eigen id en aria-describedby",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      label=\"Telefoonnummer\"\n      hint=\"Met netnummer.\"\n      error=\"Vul een telefoonnummer in.\"\n    >\n      <input\n        alef-textbox\n        id=\"telefoon\"\n        type=\"tel\"\n        autocomplete=\"tel\"\n        aria-describedby=\"telefoon-uitleg\"\n      />\n    </alef-form-field>\n    <p id=\"telefoon-uitleg\" style=\"margin: 0\">We bellen alleen op werkdagen.</p>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"Telefoonnummer\" hint=\"Met netnummer.\" error=\"Vul een telefoonnummer in.\"> <input alef-textbox id=\"telefoon\" type=\"tel\" aria-describedby=\"telefoon-uitleg\" /> </alef-form-field> <p id=\"telefoon-uitleg\">We bellen alleen op werkdagen.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      label=\"Telefoonnummer\"\n      hint=\"Met netnummer.\"\n      error=\"Vul een telefoonnummer in.\"\n    >\n      <input\n        alef-textbox\n        id=\"telefoon\"\n        type=\"tel\"\n        autocomplete=\"tel\"\n        aria-describedby=\"telefoon-uitleg\"\n      />\n    </alef-form-field>\n    <p id=\"telefoon-uitleg\" style=\"margin: 0\">We bellen alleen op werkdagen.</p>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--textarea-and-select": {
+          "id": "molecules-form-field--textarea-and-select",
+          "name": "Tekstvlak en keuzelijst",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-stack gap=\"lg\">\n      <alef-form-field label=\"Opmerking\" hint=\"Maximaal 500 tekens.\">\n        <textarea alef-textarea name=\"opmerking\" rows=\"4\"></textarea>\n      </alef-form-field>\n      <alef-form-field label=\"Provincie\" error=\"Kies een provincie.\">\n        <select alef-select name=\"provincie\">\n          <option value=\"\">Maak een keuze</option>\n          <option value=\"utrecht\">Utrecht</option>\n          <option value=\"zeeland\">Zeeland</option>\n        </select>\n      </alef-form-field>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"Opmerking\" hint=\"Maximaal 500 tekens.\"> <textarea alef-textarea name=\"opmerking\" rows=\"4\"></textarea> </alef-form-field> <alef-form-field label=\"Provincie\" error=\"Kies een provincie.\"> <select alef-select name=\"provincie\"> <option value=\"\">Maak een keuze</option> <option value=\"utrecht\">Utrecht</option> </select> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-stack gap=\"lg\">\n      <alef-form-field label=\"Opmerking\" hint=\"Maximaal 500 tekens.\">\n        <textarea alef-textarea name=\"opmerking\" rows=\"4\"></textarea>\n      </alef-form-field>\n      <alef-form-field label=\"Provincie\" error=\"Kies een provincie.\">\n        <select alef-select name=\"provincie\">\n          <option value=\"\">Maak een keuze</option>\n          <option value=\"utrecht\">Utrecht</option>\n          <option value=\"zeeland\">Zeeland</option>\n        </select>\n      </alef-form-field>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--with-file-input": {
+          "id": "molecules-form-field--with-file-input",
+          "name": "Met een bestandsveld",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      label=\"Jaaropgaaf\"\n      hint=\"PDF, maximaal 10 MB.\"\n      error=\"Kies een bestand\"\n    >\n      <input alef-file-input type=\"file\" accept=\".pdf\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"Jaaropgaaf\" hint=\"PDF, maximaal 10 MB.\"> <input alef-file-input type=\"file\" accept=\".pdf\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      label=\"Jaaropgaaf\"\n      hint=\"PDF, maximaal 10 MB.\"\n      error=\"Kies een bestand\"\n    >\n      <input alef-file-input type=\"file\" accept=\".pdf\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--with-angular-forms": {
+          "id": "molecules-form-field--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack, ReactiveFormsModule],\n  template: `\n    <alef-form-field\n      label=\"E-mailadres\"\n      [error]=\"email.invalid && email.dirty ? 'Vul een geldig e-mailadres in.' : ''\"\n    >\n      <input alef-textbox type=\"email\" autocomplete=\"email\" [formControl]=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `email` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\" [error]=\"email.invalid && email.dirty ? 'Vul een geldig e-mailadres in.' : ''\" > <input alef-textbox type=\"email\" autocomplete=\"email\" [formControl]=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack, ReactiveFormsModule],\n  template: `\n    <alef-form-field\n      label=\"E-mailadres\"\n      [error]=\"email.invalid && email.dirty ? 'Vul een geldig e-mailadres in.' : ''\"\n    >\n      <input alef-textbox type=\"email\" autocomplete=\"email\" [formControl]=\"email\" />\n    </alef-form-field>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--practice": {
+          "id": "molecules-form-field--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      [label]=\"'E-mailadres'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<form style=\"margin: 0\">${demoFields( `<alef-form-field label=\"Naam\"> <input alef-textbox name=\"naam\" autocomplete=\"name\" /> </alef-form-field>`, `<alef-form-field label=\"Postcode\" hint=\"Vier cijfers en twee letters, zoals 1234 AB.\" error=\"Vul een postcode in.\"> <input alef-textbox name=\"postcode\" autocomplete=\"postal-code\" chars=\"10\" /> </alef-form-field>`, `<alef-form-field label=\"Opmerking\"> <textarea alef-textarea name=\"opmerking\" rows=\"4\"></textarea> </alef-form-field>`, )}</form>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <form> <alef-form-field label=\"Naam\"> <input alef-textbox name=\"naam\" autocomplete=\"name\" /> </alef-form-field> <alef-form-field label=\"Postcode\" hint=\"Vier cijfers en twee letters, zoals 1234 AB.\"> <input alef-textbox name=\"postcode\" autocomplete=\"postal-code\" chars=\"10\" /> </alef-form-field> <alef-form-field label=\"Opmerking\"> <textarea alef-textarea name=\"opmerking\" rows=\"4\"></textarea> </alef-form-field> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'E-mailadres'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--narrow": {
+          "id": "molecules-form-field--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <div style=\"inline-size: 200px; border: 1px dashed currentColor\">\n      <alef-form-field\n        label=\"Telefoonnummer\"\n        hint=\"Met netnummer, zonder spaties of streepjes.\"\n        error=\"Vul een telefoonnummer in.\"\n      >\n        <input alef-textbox type=\"tel\" autocomplete=\"tel\" />\n      </alef-form-field>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"Telefoonnummer\" hint=\"Met netnummer, zonder spaties of streepjes.\" error=\"Vul een telefoonnummer in.\" > <input alef-textbox type=\"tel\" autocomplete=\"tel\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <div style=\"inline-size: 200px; border: 1px dashed currentColor\">\n      <alef-form-field\n        label=\"Telefoonnummer\"\n        hint=\"Met netnummer, zonder spaties of streepjes.\"\n        error=\"Vul een telefoonnummer in.\"\n      >\n        <input alef-textbox type=\"tel\" autocomplete=\"tel\" />\n      </alef-form-field>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--without-field": {
+          "id": "molecules-form-field--without-field",
+          "name": "Zonder veld (melding in dev-modus)",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `<alef-form-field label=\"E-mailadres\"></alef-form-field>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\"> <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `<alef-form-field label=\"E-mailadres\"></alef-form-field>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-form-field--tokens": {
+          "id": "molecules-form-field--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      [label]=\"'E-mailadres'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(formFieldCss, { caption: 'Tokens die de CSS van het formulierveld gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het formulierveld gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-form-field label=\"E-mailadres\"> <input alef-textbox type=\"email\" name=\"email\" autocomplete=\"email\" /> </alef-form-field> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormField } from './form-field';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Textarea } from '../../textarea/src/textarea';\nimport { Select } from '../../select/src/select';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormField, Textbox, Textarea, Select, FileInput, Stack],\n  template: `\n    <alef-form-field\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'E-mailadres'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

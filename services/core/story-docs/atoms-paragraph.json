@@ -1,0 +1,75 @@
+{
+  "components": {
+    "atoms-paragraph": {
+      "id": "atoms-paragraph",
+      "name": "Paragraph",
+      "path": "./projects/alef-ui/paragraph/src/paragraph.stories.ts",
+      "stories": {
+        "atoms-paragraph--standard": {
+          "id": "atoms-paragraph--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <p\n      alef-paragraph\n      [lead]=\"lead\"\n    >\n      U moet uw aangifte inkomstenbelasting elk jaar vóór 1 mei doen. Hebt u uitstel aangevraagd, dan krijgt u meer tijd.\n    </p>`,\n})\nexport class DemoComponent {\n  lead = false;\n}",
+          "warning": "Incomplete snippet: `...usage(`<p alef-paragraph>Een alinea tekst.</p>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <p\n      alef-paragraph\n      [lead]=\"lead\"\n    >\n      U moet uw aangifte inkomstenbelasting elk jaar vóór 1 mei doen. Hebt u uitstel aangevraagd, dan krijgt u meer tijd.\n    </p>`,\n})\nexport class DemoComponent {\n  lead = ",
+            {
+              "kind": "field",
+              "arg": "lead",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-paragraph--lead": {
+          "id": "atoms-paragraph--lead",
+          "name": "Lead",
+          "snippet": "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <p\n      alef-paragraph\n      [lead]=\"lead\"\n    >\n      U moet uw aangifte inkomstenbelasting elk jaar vóór 1 mei doen. Hebt u uitstel aangevraagd, dan krijgt u meer tijd.\n    </p>`,\n})\nexport class DemoComponent {\n  lead = true;\n}",
+          "warning": "Incomplete snippet: `...usage(`<p alef-paragraph lead>Een inleidende alinea.</p>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <p\n      alef-paragraph\n      [lead]=\"lead\"\n    >\n      U moet uw aangifte inkomstenbelasting elk jaar vóór 1 mei doen. Hebt u uitstel aangevraagd, dan krijgt u meer tijd.\n    </p>`,\n})\nexport class DemoComponent {\n  lead = ",
+            {
+              "kind": "field",
+              "arg": "lead",
+              "text": "true"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-paragraph--practice": {
+          "id": "atoms-paragraph--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <h1 alef-heading>Aangifte inkomstenbelasting 2025</h1>\n      <p\n        alef-paragraph\n        lead\n      >\n        Controleer uw gegevens en verstuur uw aangifte voor 1 mei.\n      </p>\n      <p alef-paragraph>Hebt u uitstel nodig, dan vraagt u dat aan voor 1 mei.</p>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-stack gap=\"sm\"> <h1 alef-heading>Aangifte inkomstenbelasting 2025</h1> <p alef-paragraph lead>Controleer uw gegevens en verstuur uw aangifte voor 1 mei.</p> <p alef-paragraph>Hebt u uitstel nodig, dan vraagt u dat aan voor 1 mei.</p> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <h1 alef-heading>Aangifte inkomstenbelasting 2025</h1>\n      <p\n        alef-paragraph\n        lead\n      >\n        Controleer uw gegevens en verstuur uw aangifte voor 1 mei.\n      </p>\n      <p alef-paragraph>Hebt u uitstel nodig, dan vraagt u dat aan voor 1 mei.</p>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-paragraph--narrow": {
+          "id": "atoms-paragraph--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <div style=\"inline-size: 320px; border: 1px dashed currentColor\">\n      <p alef-paragraph>\n        U moet uw aangifte inkomstenbelasting elk jaar vóór 1 mei doen. Hebt u uitstel aangevraagd, dan krijgt u meer tijd.\n      </p>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<p alef-paragraph>Een lange alinea die wikkelt.</p>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `\n    <div style=\"inline-size: 320px; border: 1px dashed currentColor\">\n      <p alef-paragraph>\n        U moet uw aangifte inkomstenbelasting elk jaar vóór 1 mei doen. Hebt u uitstel aangevraagd, dan krijgt u meer tijd.\n      </p>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-paragraph--tokens": {
+          "id": "atoms-paragraph--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `<p alef-paragraph [lead]=\"false\"></p>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(paragraphCss, { caption: 'Tokens die de CSS van de alinea gebruikt', tokenPrefix: paragraphTokenPrefix, referencedSummary: 'Basis-tokens die de alinea gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<p alef-paragraph>Een alinea tekst.</p>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Paragraph } from './paragraph';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Paragraph, Heading, Stack],\n  template: `<p alef-paragraph [lead]=\"",
+            {
+              "kind": "bind",
+              "arg": "lead",
+              "text": "false"
+            },
+            "\"></p>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

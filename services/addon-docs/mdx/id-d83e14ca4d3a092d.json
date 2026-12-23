@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hulpmiddelen-kopiëren": {
+      "id": "hulpmiddelen-kopiëren",
+      "name": "hulpmiddelen-kopiëren",
+      "docs": {
+        "hulpmiddelen-kopiëren--docs": {
+          "id": "hulpmiddelen-kopiëren--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/copy/src/copy.mdx",
+          "title": "Hulpmiddelen/Kopiëren",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as CopyStories from './copy.stories';\n\n<Meta of={CopyStories} />\n\n<Title />\n\n## Wat het doet\n\nMet `alef-copy` zet een knop een tekst op het klembord. Het is geen eigen component: u gebruikt de gewone [Button](?path=/docs/atoms-button--docs), in elk uiterlijk.\n\n## Gebruik\n\n```ts\nimport { Copy } from 'alef-ui/copy';\n```\n\n```html\n<button\n  alef-button\n  type=\"button\"\n  [alef-copy]=\"address\"\n  copiedText=\"Gekopieerd\"\n  failedText=\"Kopiëren is niet gelukt\"\n>\n  Kopieer adres\n</button>\n```\n\n## Wanneer gebruik je het\n\n- Bij een technische waarde die iemand ergens anders nodig heeft, zoals een adres of een systeemnaam.\n\n## Wanneer niet\n\n- Bij gewone tekst, of bij elke waarde in een lange lijst. Dan wordt de pagina onrustig, en het zijn veel stappen met Tab.\n\n## Voorbeeld\n\n`#copy=\"alefCopy\"` geeft toegang tot `copy.state()`: `idle`, `copied` of `failed`. Na twee seconden is het weer `idle`. Laat daarmee zien wat er gebeurd is.\n\n<Canvas of={CopyStories.Standard} />\n\n## Opties\n\n### Alleen een icoon\n\nDe knop heeft dan een naam nodig die zegt wat hij kopieert. Dat kan met een [Tooltip](?path=/docs/atoms-tooltip--docs). De iconen `copy` en `check` zitten in Icon.\n\n<Canvas of={CopyStories.IconOnly} />\n\n## Toegankelijkheid\n\n- Een schermlezer hoort `copiedText` of `failedText`. Die teksten zijn verplicht.\n- Laat het resultaat ook zien, met een ander icoon of een andere tekst.\n- De focus blijft op de knop.\n- De browser staat kopiëren alleen toe op een pagina met https, of op localhost. Anders is de stand `failed`. Zorg dat iemand de tekst dan zelf kan selecteren.\n\n## Smal en zoom\n\nHet hulpmiddel heeft geen eigen uiterlijk. De knop volgt de regels van Button.\n\n## Tokens\n\nEr is geen CSS en er zijn geen eigen tokens.\n",
+          "summary": "## Wat het doet Met `alef-copy` zet een knop een tekst op het klembord. Het is geen eigen ..."
+        }
+      }
+    }
+  }
+}

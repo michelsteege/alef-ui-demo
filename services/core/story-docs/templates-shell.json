@@ -1,0 +1,117 @@
+{
+  "components": {
+    "templates-shell": {
+      "id": "templates-shell",
+      "name": "Shell",
+      "path": "./projects/alef-ui/shell/src/shell.stories.ts",
+      "stories": {
+        "templates-shell--standard": {
+          "id": "templates-shell--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(demoSurface(`<alef-shell [gap]=\"gap\">${regions}</alef-shell>`), { inlineSize: '75rem', caption: 'Vlak van 75rem: menu, inhoud en zijbalk naast elkaar', })` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <a alef-skip-link href=\"#inhoud\">Naar de inhoud</a> <header alef-shell-header>...</header> <nav alef-shell-nav>...</nav> <main alef-shell-main id=\"inhoud\" tabindex=\"-1\">...</main> <aside alef-shell-aside>...</aside> <footer alef-shell-footer>...</footer> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "templates-shell--gap": {
+          "id": "templates-shell--gap",
+          "name": "Afstand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( alefSpaceSteps, (gap) => demoSurface(`<alef-shell gap=\"${gap}\">${nav}${main}${aside}</alef-shell>`), (gap) => `gap=\"${gap}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell gap=\"sm\">...</alef-shell> <alef-shell gap=\"xl\">...</alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "templates-shell--without-nav": {
+          "id": "templates-shell--without-nav",
+          "name": "Zonder menu",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface(`<alef-shell>${header}${main}${aside}${footer}</alef-shell>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <main alef-shell-main>...</main> <aside alef-shell-aside>...</aside> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "templates-shell--without-aside": {
+          "id": "templates-shell--without-aside",
+          "name": "Zonder zijbalk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface(`<alef-shell>${header}${nav}${main}${footer}</alef-shell>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <nav alef-shell-nav>...</nav> <main alef-shell-main>...</main> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "templates-shell--without-header-and-footer": {
+          "id": "templates-shell--without-header-and-footer",
+          "name": "Zonder header en footer",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface(`<alef-shell>${nav}${main}${aside}</alef-shell>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <nav alef-shell-nav>...</nav> <main alef-shell-main>...</main> <aside alef-shell-aside>...</aside> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "templates-shell--page": {
+          "id": "templates-shell--page",
+          "name": "Pagina",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\nimport { SkipLink } from '../../skip-link/src/skip-link';\nimport { Container } from '../../container/src/container';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell, SkipLink, Container, Stack],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoPage(` <alef-shell> <a alef-skip-link href=\"#inhoud\" (click)=\"$event.preventDefault(); inhoud.focus()\">Naar de inhoud</a> <header alef-shell-header class=\"alef-demo__item alef-demo__region\">Belastingdienst</header> <nav alef-shell-nav aria-label=\"Hoofdmenu\" class=\"alef-demo__item alef-demo__region\">Menu</nav> <main #inhoud alef-shell-main id=\"inhoud\" tabindex=\"-1\"> <alef-container> <alef-stack> <h1>Aangifte inkomstenbelasting</h1> <p>Vul de gegevens in en controleer ze voordat je verstuurt.</p> </alef-stack> </alef-container> </main> <aside alef-shell-aside aria-label=\"Hulp\" class=\"alef-demo__item alef-demo__region\">Zijbalk</aside> <footer alef-shell-footer class=\"alef-demo__item alef-demo__region\">Footer</footer> </alef-shell> `)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <a alef-skip-link href=\"#inhoud\">Naar de inhoud</a> <header alef-shell-header> <p>Belastingdienst</p> </header> <nav alef-shell-nav aria-label=\"Hoofdmenu\">...</nav> <main alef-shell-main id=\"inhoud\" tabindex=\"-1\"> <alef-container> <alef-stack> <h1>Aangifte</h1> <p>...</p> </alef-stack> </alef-container> </main> <aside alef-shell-aside aria-label=\"Hulp\">...</aside> <footer alef-shell-footer>...</footer> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\nimport { SkipLink } from '../../skip-link/src/skip-link';\nimport { Container } from '../../container/src/container';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell, SkipLink, Container, Stack],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "templates-shell--narrow": {
+          "id": "templates-shell--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"'lg'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(demoSurface(`<alef-shell>${regions}</alef-shell>`), { inlineSize: '320px', caption: 'Vlak van 320px: alle plekken onder elkaar', })` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <header alef-shell-header>...</header> <nav alef-shell-nav>...</nav> <main alef-shell-main>...</main> <aside alef-shell-aside>...</aside> <footer alef-shell-footer>...</footer> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Shell } from './shell';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Shell],\n  template: `<alef-shell [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'lg'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

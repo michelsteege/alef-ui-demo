@@ -1,0 +1,66 @@
+{
+  "components": {
+    "organisms-page-header": {
+      "id": "organisms-page-header",
+      "path": "./projects/alef-ui/page-header/src/page-header.stories.ts",
+      "name": "PageHeader",
+      "description": "Enhances a real `<header>`. The app gives the logo and, below it, for example the navigation bar.",
+      "jsDocTags": {},
+      "argTypes": {
+        "logoAlign": {
+          "name": "logoAlign",
+          "type": {
+            "name": "enum",
+            "value": [
+              "start",
+              "center"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefPageHeaderLogoAlign"
+            },
+            "defaultValue": {
+              "summary": "start"
+            }
+          }
+        },
+        "sticky": {
+          "name": "sticky",
+          "description": "Keeps the header in view. It keeps `--alef-sticky-offset` up to date, so what sticks below it moves\nalong, and gives the page a `scroll-padding-top`, so a link does not end up behind it.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "none",
+              "always",
+              "scroll-up"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefPageHeaderSticky"
+            },
+            "defaultValue": {
+              "summary": "none"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type PageHeaderInputs = {\n  /** @default start */\n  logoAlign?: AlefPageHeaderLogoAlign;\n  /**\n   * Keeps the header in view. It keeps `--alef-sticky-offset` up to date, so what sticks below it moves\n   * along, and gives the page a `scroll-padding-top`, so a link does not end up behind it.\n   *\n   * @default none\n   */\n  sticky?: AlefPageHeaderSticky;\n}\n```",
+      "angularComponentMeta": {
+        "name": "PageHeader",
+        "selector": "header[alef-page-header]",
+        "standalone": true,
+        "inputs": [
+          "logoAlign",
+          "sticky"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-link": {
+      "id": "atoms-link",
+      "path": "./projects/alef-ui/link/src/link.stories.ts",
+      "name": "Link",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Link",
+        "selector": "a[alef-link]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

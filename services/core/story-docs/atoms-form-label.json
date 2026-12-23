@@ -1,0 +1,69 @@
+{
+  "components": {
+    "atoms-form-label": {
+      "id": "atoms-form-label",
+      "name": "FormLabel",
+      "path": "./projects/alef-ui/form-label/src/form-label.stories.ts",
+      "stories": {
+        "atoms-form-label--standard": {
+          "id": "atoms-form-label--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `<label alef-form-label></label>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"naam\" [type]=\"type\">Naam</label>', '<input id=\"naam\" name=\"naam\" autocomplete=\"name\" />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input id=\"naam\" name=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `<label alef-form-label",
+            {
+              "kind": "prop",
+              "arg": "type",
+              "text": "",
+              "space": " "
+            },
+            "></label>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-form-label--with-choice": {
+          "id": "atoms-form-label--with-choice",
+          "name": "Bij checkbox of radio",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `\n    <alef-stack gap=\"md\">\n      <div style=\"display: flex; align-items: center\">\n        <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" />\n        <label\n          alef-form-label\n          type=\"checkbox\"\n          for=\"nieuwsbrief\"\n        >\n          Ik wil de nieuwsbrief ontvangen\n        </label>\n      </div>\n      <div style=\"display: flex; align-items: center\">\n        <input\n          type=\"radio\"\n          alef-radio-button\n          id=\"post\"\n          name=\"contact\"\n          value=\"post\"\n        />\n        <label alef-form-label type=\"radio\" for=\"post\">Per post</label>\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `\n    <alef-stack gap=\"md\">\n      <div style=\"display: flex; align-items: center\">\n        <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" />\n        <label\n          alef-form-label\n          type=\"checkbox\"\n          for=\"nieuwsbrief\"\n        >\n          Ik wil de nieuwsbrief ontvangen\n        </label>\n      </div>\n      <div style=\"display: flex; align-items: center\">\n        <input\n          type=\"radio\"\n          alef-radio-button\n          id=\"post\"\n          name=\"contact\"\n          value=\"post\"\n        />\n        <label alef-form-label type=\"radio\" for=\"post\">Per post</label>\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-form-label--narrow": {
+          "id": "atoms-form-label--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `<label alef-form-label></label>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\"> ${demoField( '<label alef-form-label for=\"toelichting\">Wat is de reden dat u uw aangifte later indient dan de uiterste datum?</label>', '<input id=\"toelichting\" name=\"toelichting\" style=\"inline-size: 100%; box-sizing: border-box\" />', )} </div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Wat is de reden dat u uw aangifte later indient dan de uiterste datum?</label> <input id=\"toelichting\" name=\"toelichting\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `<label alef-form-label",
+            {
+              "kind": "prop",
+              "arg": "type",
+              "text": "",
+              "space": " "
+            },
+            "></label>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-form-label--tokens": {
+          "id": "atoms-form-label--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `<label alef-form-label></label>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(labelCss, { caption: 'Tokens die de CSS van het label gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het label gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input id=\"naam\" name=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FormLabel } from './form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FormLabel, Stack, Checkbox, RadioButton],\n  template: `<label alef-form-label",
+            {
+              "kind": "prop",
+              "arg": "type",
+              "text": "",
+              "space": " "
+            },
+            "></label>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

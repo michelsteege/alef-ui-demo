@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-switch": {
+      "id": "atoms-switch",
+      "name": "atoms-switch",
+      "docs": {
+        "atoms-switch--docs": {
+          "id": "atoms-switch--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/switch/src/switch.mdx",
+          "title": "Atoms/Switch",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as SwitchStories from './switch.stories';\n\n<Meta of={SwitchStories} />\n\n<Title />\n\n## Wat het doet\n\nEen switch zet een instelling aan of uit, en dat werkt meteen. Het component versterkt een native `input type=\"checkbox\"` met de vorm van een schakelaar en de rol `switch`. De schuif beweegt kort mee.\n\n## Gebruik\n\n```ts\nimport { FormLabel } from 'alef-ui/form-label';\nimport { Switch } from 'alef-ui/switch';\n```\n\n```html\n<input type=\"checkbox\" alef-switch id=\"berichten\" [checked]=\"on()\" (change)=\"save($event)\" />\n<label alef-form-label type=\"checkbox\" for=\"berichten\">Bericht per e-mail</label>\n```\n\nKoppel altijd een label met `for`. De ruimte tot het label zit op de switch zelf, net als bij Checkbox.\n\n## Wanneer gebruik je het\n\n- Voor een instelling die meteen werkt, zonder knop om op te slaan.\n- Voor iets dat duidelijk aan of uit staat, zoals een herinnering.\n\n## Wanneer niet\n\n- In een formulier dat de bezoeker verstuurt: gebruik [Checkbox](?path=/docs/atoms-checkbox--docs).\n- Voor akkoord gaan met voorwaarden: gebruik Checkbox.\n- Voor een keuze tussen twee dingen die geen aan en uit zijn, zoals maand of jaar: gebruik [Radio button](?path=/docs/atoms-radio-button--docs).\n\n## Voorbeeld\n\n<Canvas of={SwitchStories.Standard} />\n\n## Opties\n\n### Aan, uit en uitgeschakeld\n\nDe stand komt van `checked` en `disabled`. Aan en uit verschillen in de plaats van de schuif en in de vulling, dus niet alleen in kleur.\n\n<Canvas of={SwitchStories.States} />\n\n### Met Angular forms\n\nDe switch werkt met `[formControl]` en `ngModel` zonder extra code, omdat het een gewoon `input` is.\n\n<Canvas of={SwitchStories.WithAngularForms} />\n\n## In de praktijk\n\nDe app slaat elke wijziging meteen op en meldt dat in een `role=\"status\"`. Mislukt het opslaan, zet de switch dan terug en leg uit wat er misging.\n\n<Canvas of={SwitchStories.Practice} />\n\n## Toegankelijkheid\n\n- Een schermlezer leest de naam van het label, de rol schakelaar en de stand. Het label **wisselt niet mee**: \"Bericht per e-mail\" en niet \"Bericht aan\" of \"Bericht uit\".\n- Spatie wisselt de stand. Enter doet dat niet, net als bij een checkbox.\n- De rand, de vulling en de schuif halen minstens 3:1. Dat meet een test.\n- Bij \"verminderde beweging\" verspringt de schuif zonder animatie.\n- In Windows Hoog contrast gebruikt de switch systeemkleuren.\n\n## Smal en zoom\n\nDe switch houdt zijn vorm. Een lang label loopt ernaast over meer regels.\n\n<Canvas of={SwitchStories.Narrow} />\n\n## Tokens\n\nHet thema heeft geen eigen tokens voor een switch. Hij gebruikt die van de checkbox, zodat beide dezelfde kleuren houden.\n\n<Canvas of={SwitchStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een switch zet een instelling aan of uit, en dat werkt meteen. Het compone..."
+        }
+      }
+    }
+  }
+}

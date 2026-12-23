@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hulpmiddelen-scrollen": {
+      "id": "hulpmiddelen-scrollen",
+      "name": "Scrollen",
+      "path": "./projects/alef-ui/scroll/src/scroll.stories.ts",
+      "stories": {
+        "hulpmiddelen-scrollen--standard": {
+          "id": "hulpmiddelen-scrollen--standard",
+          "name": "Standaard"
+        },
+        "hulpmiddelen-scrollen--link-test": {
+          "id": "hulpmiddelen-scrollen--link-test",
+          "name": "Test: links"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

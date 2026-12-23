@@ -1,0 +1,84 @@
+{
+  "components": {
+    "atoms-skeleton": {
+      "id": "atoms-skeleton",
+      "path": "./projects/alef-ui/skeleton/src/skeleton.stories.ts",
+      "name": "Skeleton",
+      "description": "A surface in the place of content that is still loading. It is decoration: the app marks the region with\n`aria-busy` and announces the loading with a Loading indicator or a `role=\"status\"`.",
+      "jsDocTags": {},
+      "argTypes": {
+        "lines": {
+          "name": "lines",
+          "description": "The number of lines of `text`. With more than one line, the last one is shorter.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 3
+            }
+          }
+        },
+        "ratio": {
+          "name": "ratio",
+          "description": "A fixed ratio of width to height for `block`. Without it the block has a fixed height.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "16/9",
+              "4/3",
+              "3/2",
+              "1/1"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefSkeletonRatio"
+            },
+            "defaultValue": {}
+          }
+        },
+        "shape": {
+          "name": "shape",
+          "description": "The form of the content that follows.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "text",
+              "block",
+              "circle"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefSkeletonShape"
+            },
+            "defaultValue": {
+              "summary": "text"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type SkeletonInputs = {\n  /**\n   * The number of lines of `text`. With more than one line, the last one is shorter.\n   *\n   * @default 3\n   */\n  lines?: number;\n  /** A fixed ratio of width to height for `block`. Without it the block has a fixed height. */\n  ratio?: AlefSkeletonRatio;\n  /**\n   * The form of the content that follows.\n   *\n   * @default text\n   */\n  shape?: AlefSkeletonShape;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Skeleton",
+        "selector": "alef-skeleton",
+        "standalone": true,
+        "inputs": [
+          "lines",
+          "ratio",
+          "shape"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

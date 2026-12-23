@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-textarea": {
+      "id": "atoms-textarea",
+      "path": "./projects/alef-ui/textarea/src/textarea.stories.ts",
+      "name": "Textarea",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Textarea",
+        "selector": "textarea[alef-textarea]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

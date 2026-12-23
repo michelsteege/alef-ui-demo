@@ -1,0 +1,97 @@
+{
+  "components": {
+    "atoms-file-input": {
+      "id": "atoms-file-input",
+      "path": "./projects/alef-ui/file-input/src/file-input.stories.ts",
+      "name": "FileInput",
+      "jsDocTags": {},
+      "argTypes": {
+        "over": {
+          "name": "over",
+          "description": "True while files are dragged over the field. It only changes the look.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "dropzone": {
+          "name": "dropzone",
+          "description": "Shows the same native field as a large area with a dashed border, to drop files on.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "onDragLeave": {
+          "name": "onDragLeave",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: DragEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "onDragOver": {
+          "name": "onDragOver",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: DragEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "onDrop": {
+          "name": "onDrop",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type FileInputInputs = {\n  /**\n   * Shows the same native field as a large area with a dashed border, to drop files on.\n   *\n   * @default false\n   */\n  dropzone?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "FileInput",
+        "selector": "input[type=file][alef-file-input]",
+        "standalone": true,
+        "inputs": [
+          "dropzone"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-status-badge": {
+      "id": "atoms-status-badge",
+      "name": "atoms-status-badge",
+      "docs": {
+        "atoms-status-badge--docs": {
+          "id": "atoms-status-badge--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/status-badge/src/status-badge.mdx",
+          "title": "Atoms/Status badge",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as BadgeStories from './status-badge.stories';\n\n<Meta of={BadgeStories} />\n\n<Title />\n\n## Wat het doet\n\nEen statusbadge toont in een paar woorden de stand van iets, zoals een aanvraag of een aangifte. Het component geeft de tekst de kleuren, de afronding en de ruimte uit het thema, per soort status.\n\n## Gebruik\n\n```ts\nimport { StatusBadge } from 'alef-ui/status-badge';\n```\n\n```html\n<alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n```\n\n## Wanneer gebruik je het\n\n- Om de stand van een zaak kort te tonen, naast een titel of in een tabelrij.\n- Wanneer de status een van een vaste set is: neutraal, positief, negatief, waarschuwing of informatief.\n\n## Wanneer niet\n\n- Om een aantal te tonen, zoals ongelezen berichten: gebruik de getalbadge (Number badge).\n- Om een actie aan te bieden. Een badge is geen knop en geen link.\n- Voor een melding die de bezoeker moet lezen: gebruik [Alert](?path=/docs/molecules-alert--docs).\n- Voor een melding die de bezoeker moet lezen: een badge is te klein voor een uitleg.\n\n## Voorbeeld\n\n<Canvas of={BadgeStories.Standard} />\n<Controls of={BadgeStories.Standard} />\n\n## Opties\n\n### Status\n\nMet `status` kies je de soort. Zonder `status` is de badge neutraal.\n\n<Canvas of={BadgeStories.AllStatuses} />\n\n## In de praktijk\n\nZet de badge naast de naam van wat hij beschrijft, en laat de tekst de status benoemen: \"Goedgekeurd\", niet alleen een groene badge. De kleur is een extra aanwijzing, geen vervanging van de tekst.\n\n## Toegankelijkheid\n\n- De status zit nooit alleen in de kleur. De tekst in de badge is de inhoud van de app en moet de status zelf benoemen. Een badge zonder tekst of met een tekst als \"groen\" is niet toegankelijk.\n- De tekst en de achtergrond hebben genoeg contrast, in licht en in donker. Dat controleert de a11y-check bij elke story.\n- In donker heeft de badge een donkere tint met lichte tekst. De vijf tinten blijven van elkaar en van de pagina te onderscheiden.\n- De badge is gewone tekst en heeft geen eigen rol. Een schermlezer leest hem mee in de lopende tekst.\n\n## Smal en zoom\n\nEen lange tekst wikkelt over meer regels in plaats van uit het scherm te lopen. Bij 320 px en bij 200% zoom komt er geen horizontale scrollbalk.\n\n<Canvas of={BadgeStories.Narrow} />\n\n## Tokens\n\nDe badge gebruikt deze tokens. De lijst komt uit de CSS van de badge. Zet zo'n variabele op een ouder of op de badge om die eigenschap te wijzigen. Per status zijn er eigen kleurtokens.\n\n<Canvas of={BadgeStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een statusbadge toont in een paar woorden de stand van iets, zoals een aan..."
+        }
+      }
+    }
+  }
+}

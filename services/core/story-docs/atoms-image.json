@@ -1,0 +1,255 @@
+{
+  "components": {
+    "atoms-image": {
+      "id": "atoms-image",
+      "name": "Image",
+      "path": "./projects/alef-ui/image/src/image.stories.ts",
+      "stories": {
+        "atoms-image--standard": {
+          "id": "atoms-image--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<img alef-image src=\"${landscape}\" alt=\"${alt}\" width=\"800\" height=\"600\" [ratio]=\"ratio\" [fit]=\"fit\" [rounded]=\"rounded\" />`` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor in Utrecht\" width=\"800\" height=\"600\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--ratios": {
+          "id": "atoms-image--ratios",
+          "name": "Verhoudingen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-grid minColumn=\"sm\">${ratios .map( (ratio) => `<div>${demoCaption(`ratio=\"${ratio}\"`)}<img alef-image src=\"${landscape}\" alt=\"${alt}\" width=\"800\" height=\"600\" ratio=\"${ratio}\" /></div>`, ) .join('')}</alef-grid>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor\" width=\"800\" height=\"600\" ratio=\"16/9\" /> <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor\" width=\"800\" height=\"600\" ratio=\"1/1\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--fit": {
+          "id": "atoms-image--fit",
+          "name": "Passend maken",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-grid minColumn=\"sm\">${['cover', 'contain'] .map( (fit) => `<div>${demoCaption(`fit=\"${fit}\"`)}<img alef-image src=\"${portrait}\" alt=\"${alt}\" width=\"600\" height=\"800\" ratio=\"16/9\" fit=\"${fit}\" /></div>`, ) .join('')}</alef-grid>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/staand.jpg\" alt=\"…\" width=\"600\" height=\"800\" ratio=\"16/9\" /> <img alef-image src=\"/staand.jpg\" alt=\"…\" width=\"600\" height=\"800\" ratio=\"16/9\" fit=\"contain\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--rounded": {
+          "id": "atoms-image--rounded",
+          "name": "Afgerond",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"true\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<img alef-image src=\"${landscape}\" alt=\"${alt}\" width=\"800\" height=\"600\" [ratio]=\"ratio\" [fit]=\"fit\" [rounded]=\"rounded\" />`` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor\" width=\"800\" height=\"600\" rounded /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "true"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--broken": {
+          "id": "atoms-image--broken",
+          "name": "Laadt niet",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( `<img alef-image src=\"${broken}\" alt=\"${brokenAlt}\" />`, `<img alef-image src=\"${broken}\" alt=\"${brokenAlt}\" width=\"800\" height=\"450\" ratio=\"16/9\" />`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/weg.png\" alt=\"Kaart van de looproute van het station naar de ingang\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--in-grid": {
+          "id": "atoms-image--in-grid",
+          "name": "In een Grid",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-grid minColumn=\"sm\"> <img alef-image src=\"${landscape}\" alt=\"Liggend landschap\" width=\"800\" height=\"600\" ratio=\"4/3\" rounded /> <img alef-image src=\"${portrait}\" alt=\"Staand landschap\" width=\"600\" height=\"800\" ratio=\"4/3\" rounded /> <img alef-image src=\"${wide}\" alt=\"Breed landschap\" width=\"800\" height=\"450\" ratio=\"4/3\" rounded /> </alef-grid>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid minColumn=\"sm\"> <img alef-image src=\"/een.jpg\" alt=\"…\" width=\"800\" height=\"600\" ratio=\"4/3\" /> <img alef-image src=\"/twee.jpg\" alt=\"…\" width=\"600\" height=\"800\" ratio=\"4/3\" /> <img alef-image src=\"/drie.jpg\" alt=\"…\" width=\"800\" height=\"450\" ratio=\"4/3\" /> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--narrow": {
+          "id": "atoms-image--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoFields( `<img alef-image src=\"${landscape}\" alt=\"${alt}\" width=\"800\" height=\"600\" />`, `<img alef-image src=\"${portrait}\" alt=\"Staand landschap\" width=\"600\" height=\"800\" ratio=\"16/9\" fit=\"contain\" />`, `<img alef-image src=\"${broken}\" alt=\"Plattegrondvandebeganeverdiepingmetalleingangenenbalies\" />`, ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor\" width=\"800\" height=\"600\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--dev-mode": {
+          "id": "atoms-image--dev-mode",
+          "name": "Test: alt en ruimte voor het laden",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <img alef-image hidden src=\"${landscape}\" /> <img alef-image hidden src=\"${landscape}\" alt=\"\" /> <div style=\"inline-size: 400px\"> <img alef-image alt=\"\" ratio=\"16/9\" /> <img alef-image alt=\"\" width=\"200\" height=\"100\" /> <img alef-image alt=\"\" width=\"800\" height=\"600\" /> </div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor in Utrecht\" width=\"800\" height=\"600\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-image--tokens": {
+          "id": "atoms-image--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"undefined\" [fit]=\"'cover'\" [rounded]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(imageCss, { caption: 'Tokens die de CSS van de afbeelding gebruikt' }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <img alef-image src=\"/kantoor.jpg\" alt=\"Het kantoor in Utrecht\" width=\"800\" height=\"600\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Image } from './image';\nimport { Grid } from '../../grid/src/grid';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Image, Grid, Stack],\n  template: `<img alef-image [ratio]=\"",
+            {
+              "kind": "bind",
+              "arg": "ratio",
+              "text": "undefined"
+            },
+            "\" [fit]=\"",
+            {
+              "kind": "bind",
+              "arg": "fit",
+              "text": "'cover'"
+            },
+            "\" [rounded]=\"",
+            {
+              "kind": "bind",
+              "arg": "rounded",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

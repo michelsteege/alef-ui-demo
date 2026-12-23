@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-skeleton": {
+      "id": "atoms-skeleton",
+      "name": "atoms-skeleton",
+      "docs": {
+        "atoms-skeleton--docs": {
+          "id": "atoms-skeleton--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/skeleton/src/skeleton.mdx",
+          "title": "Atoms/Skeleton",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as SkeletonStories from './skeleton.stories';\n\n<Meta of={SkeletonStories} />\n\n<Title />\n\n## Wat het doet\n\nEen skeleton is een rustig vlak op de plek van inhoud die nog laadt. Het laat zien wat er komt en houdt de ruimte vrij, zodat de pagina niet verspringt als de inhoud er is.\n\n## Gebruik\n\n```ts\nimport { Skeleton } from 'alef-ui/skeleton';\n```\n\n```html\n<div [attr.aria-busy]=\"loading\">\n  <p alef-paragraph>\n    @if (loading) {\n    <alef-skeleton lines=\"3\" />\n    } @else { Inkomstenbelasting 2025… }\n  </p>\n</div>\n```\n\nZet het skeleton in het element dat straks de tekst krijgt, zoals een alinea. Een regel is dan even hoog als een regel tekst. Zet het niet als enige inhoud in een kop, een knop of een link: die blijven dan zonder naam. Is de titel al bekend, toon die dan meteen.\n\n## Wanneer gebruik je het\n\n- Als inhoud met een bekende vorm later komt, zoals een aanslag, een lijst berichten of een afbeelding.\n- Als het laden zo lang duurt dat de bezoeker het merkt.\n\n## Wanneer niet\n\n- Niet voor korte wachttijden. Een skeleton dat flitst, leidt af. Wacht liever even met tonen.\n- Is de vorm van de inhoud niet bekend, of wacht de bezoeker op een actie: gebruik de [Loading indicator](?path=/docs/atoms-loading-indicator--docs).\n- Is bekend hoe ver iets is: gebruik [Progress](?path=/docs/atoms-progress--docs).\n\n## Voorbeeld\n\n<Canvas of={SkeletonStories.Standard} />\n<Controls of={SkeletonStories.Standard} />\n\n## Opties\n\n### Vormen\n\nMet `shape` kies je `text` (de standaard, met `lines` regels en een kortere laatste regel), `block` of `circle`. Een `block` vult de breedte. Met `ratio` volgt de hoogte de breedte, met dezelfde waarden als Image. Zonder `ratio` heeft het vlak een vaste hoogte.\n\n<Canvas of={SkeletonStories.Shapes} />\n\n### Wisselen naar inhoud\n\nDe app vervangt het skeleton door de inhoud. Staat het skeleton in het element van de tekst, dan verspringt er niets.\n\n<Canvas of={SkeletonStories.Swap} />\n\n## In de praktijk\n\nEen lijst die laadt, met een statusregel die dat zegt.\n\n<Canvas of={SkeletonStories.Practice} />\n\n## Toegankelijkheid\n\n- Het skeleton heeft altijd `aria-hidden=\"true\"`: een schermlezer slaat het over.\n- De app zet `aria-busy=\"true\"` op het gebied dat laadt en haalt dat weg als de inhoud er is.\n- De app meldt het laden met de Loading indicator of een `role=\"status\"` dat al in de pagina staat. Zonder die melding merkt een schermlezergebruiker niets.\n- Het vlak pulseert rustig. Wie om minder beweging vraagt, ziet een stil vlak.\n- In Windows Hoog contrast krijgt het vlak een rand.\n\n## Smal en zoom\n\nHet skeleton volgt de breedte van zijn container. Bij 320 px en bij 200% zoom loopt er niets over.\n\n<Canvas of={SkeletonStories.Narrow} />\n\n## Tokens\n\n<Canvas of={SkeletonStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een skeleton is een rustig vlak op de plek van inhoud die nog laadt. Het l..."
+        }
+      }
+    }
+  }
+}

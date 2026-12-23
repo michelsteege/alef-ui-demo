@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-unordered-list": {
+      "id": "atoms-unordered-list",
+      "path": "./projects/alef-ui/unordered-list/src/unordered-list.stories.ts",
+      "name": "UnorderedList",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "UnorderedList",
+        "selector": "ul[alef-unordered-list]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

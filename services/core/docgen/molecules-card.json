@@ -1,0 +1,106 @@
+{
+  "components": {
+    "molecules-card": {
+      "id": "molecules-card",
+      "path": "./projects/alef-ui/card/src/card.stories.ts",
+      "name": "Card",
+      "description": "A surface for one subject. The app chooses the element, such as `article`, `section`, `div` or `li`.\nAll parts are optional. The template fixes their order (media, header, content, footer), so the\nreading order is the visual order.",
+      "jsDocTags": {},
+      "argTypes": {
+        "appearance": {
+          "name": "appearance",
+          "description": "The look of the surface.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "outlined",
+              "filled",
+              "plain"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefCardAppearance"
+            },
+            "defaultValue": {
+              "summary": "outlined"
+            }
+          }
+        },
+        "dividers": {
+          "name": "dividers",
+          "description": "A thin line under the header and above the footer.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "mediaPosition": {
+          "name": "mediaPosition",
+          "description": "Where the media is.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "top",
+              "start"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefCardMediaPosition"
+            },
+            "defaultValue": {
+              "summary": "top"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "The room inside the card.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "lg",
+              "md",
+              "sm"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefCardPadding"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type CardInputs = {\n  /**\n   * The look of the surface.\n   *\n   * @default outlined\n   */\n  appearance?: AlefCardAppearance;\n  /**\n   * A thin line under the header and above the footer.\n   *\n   * @default false\n   */\n  dividers?: boolean;\n  /**\n   * Where the media is.\n   *\n   * @default top\n   */\n  mediaPosition?: AlefCardMediaPosition;\n  /**\n   * The room inside the card.\n   *\n   * @default md\n   */\n  padding?: AlefCardPadding;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Card",
+        "selector": "[alef-card]",
+        "standalone": true,
+        "inputs": [
+          "appearance",
+          "dividers",
+          "mediaPosition",
+          "padding"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

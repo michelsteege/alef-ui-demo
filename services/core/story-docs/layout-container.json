@@ -1,0 +1,81 @@
+{
+  "components": {
+    "layout-container": {
+      "id": "layout-container",
+      "name": "Container",
+      "path": "./projects/alef-ui/container/src/container.stories.ts",
+      "stories": {
+        "layout-container--standard": {
+          "id": "layout-container--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"'page'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface(`<alef-container [padding]=\"padding\">${content}</alef-container>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-container> <p>Inhoud van de pagina.</p> </alef-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'page'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-container--max-width": {
+          "id": "layout-container--max-width",
+          "name": "Maximale breedte",
+          "snippet": "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"'page'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<div class=\"alef-demo__page-limit\">${demoSurface( `<alef-container>${content}</alef-container>`, )}</div>`, { inlineSize: '48rem', caption: 'Vlak van 48rem, grens hier 24rem in plaats van 84rem', }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-container> <p>Inhoud van de pagina.</p> </alef-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'page'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-container--padding": {
+          "id": "layout-container--padding",
+          "name": "Ruimte",
+          "snippet": "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"'page'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( alefSpaceSteps, (padding) => demoSurface(`<alef-container padding=\"${padding}\">${content}</alef-container>`), (padding) => `padding=\"${padding}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-container padding=\"xl\"> <p>Inhoud van de pagina.</p> </alef-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'page'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-container--practice": {
+          "id": "layout-container--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `\n    <alef-container>\n      <h1>Toeslagen</h1>\n      <p>Hier ziet u welke toeslagen u krijgt en wat u kunt doorgeven.</p>\n    </alef-container>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-container> <h1>Toeslagen</h1> <p>Hier ziet u welke toeslagen u krijgt en wat u kunt doorgeven.</p> </alef-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `\n    <alef-container>\n      <h1>Toeslagen</h1>\n      <p>Hier ziet u welke toeslagen u krijgt en wat u kunt doorgeven.</p>\n    </alef-container>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-container--narrow": {
+          "id": "layout-container--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"'page'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoSurface( `<alef-container>${demoItems(1, { label: () => 'Een langere zin die in een smal vlak moet kunnen wikkelen.', })}</alef-container>`, ), { inlineSize: '320px', caption: 'Vlak van 320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-container> <p>Een langere zin die in een smal vlak moet kunnen wikkelen.</p> </alef-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Container } from './container';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Container],\n  template: `<alef-container [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'page'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

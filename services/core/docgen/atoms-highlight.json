@@ -1,0 +1,57 @@
+{
+  "components": {
+    "atoms-highlight": {
+      "id": "atoms-highlight",
+      "path": "./projects/alef-ui/highlight/src/highlight.stories.ts",
+      "name": "Highlight",
+      "description": "A text in which every place that matches a search is marked.",
+      "jsDocTags": {},
+      "argTypes": {
+        "query": {
+          "name": "query",
+          "description": "What the visitor searches for. Case, accents and spaces around it do not count.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "The whole text.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type HighlightInputs = {\n  /**\n   * What the visitor searches for. Case, accents and spaces around it do not count.\n   *\n   * @default ''\n   */\n  query?: string;\n  /** The whole text. */\n  text: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Highlight",
+        "selector": "alef-highlight",
+        "standalone": true,
+        "inputs": [
+          "query",
+          "text"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

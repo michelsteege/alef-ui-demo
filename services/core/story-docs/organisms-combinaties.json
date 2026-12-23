@@ -1,0 +1,30 @@
+{
+  "components": {
+    "organisms-combinaties": {
+      "id": "organisms-combinaties",
+      "name": "DemoCombinations",
+      "path": "./projects/alef-ui/src/combinations.stories.ts",
+      "stories": {
+        "organisms-combinaties--resting": {
+          "id": "organisms-combinaties--resting",
+          "name": "Combinaties",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoCombinations],\n  template: `<alef-demo-combinations />`,\n})\nexport class DemoComponent {}",
+          "warning": "DemoCombinations is declared in the story file, so the snippet references it without importing it.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoCombinations],\n  template: `<alef-demo-combinations />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-combinaties--combined": {
+          "id": "organisms-combinaties--combined",
+          "name": "Combinaties (test)",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoCombinations],\n  template: `<alef-demo-combinations />`,\n})\nexport class DemoComponent {}",
+          "warning": "DemoCombinations is declared in the story file, so the snippet references it without importing it.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DemoCombinations],\n  template: `<alef-demo-combinations />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

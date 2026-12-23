@@ -1,0 +1,134 @@
+{
+  "components": {
+    "organisms-model": {
+      "id": "organisms-model",
+      "path": "./projects/alef-ui/src/model.stories.ts",
+      "name": "DemoModel",
+      "description": "Een model om te lezen. De inhoud is verzonnen.",
+      "jsDocTags": {},
+      "argTypes": {
+        "colors": {
+          "name": "colors",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Partial<Record<string, AlefTermColor>>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "fields": {
+          "name": "fields",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ name: string; type: string; plain: string; count: string; term: string; kind: string; }[]"
+            },
+            "defaultValue": {
+              "summary": "[\n    {\n      name: 'teBetalenBoete',\n      type: '',\n      plain: 'Bedrag',\n      count: '1',\n      term: 'te betalen boete',\n      kind: 'Attribuut',\n    },\n    {\n      name: 'inleverdatum',\n      type: '',\n      plain: 'Datum',\n      count: '1',\n      term: 'inleverdatum',\n      kind: 'Attribuut',\n    },\n    { name: 'LezerUit', type: 'Lezer_uitvoer', plain: '', count: '1', term: 'lezer', kind: 'Rol' },\n    {\n      name: 'BoekUit',\n      type: 'Boek_uitvoer',\n      plain: '',\n      count: '0 of meer',\n      term: 'boek',\n      kind: 'Rol',\n    },\n    {\n      name: 'periode',\n      type: '',\n      plain: 'Tekst',\n      count: '0 of 1',\n      term: 'uitleenperiode',\n      kind: 'Tijdvak',\n    },\n  ]"
+            }
+          }
+        },
+        "groups": {
+          "name": "groups",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ kind: string; name: string; rows: string[][]; }[]"
+            },
+            "defaultValue": {
+              "summary": "[\n    {\n      kind: 'Kenmerk',\n      name: 'Kenmerken',\n      rows: [\n        ['verlengd', '', 'Kenmerk'],\n        ['te laat', '', 'Kenmerk (bijvoeglijk)'],\n      ],\n    },\n    {\n      kind: 'Attribuut',\n      name: 'Attributen',\n      rows: [\n        ['inleverdatum', 'de', 'Datum in dagen'],\n        ['aantal boeken', 'het', 'Geheel getal'],\n        ['te betalen boete', 'de', 'Bedrag met 2 decimalen'],\n      ],\n    },\n  ]"
+            }
+          }
+        },
+        "kinds": {
+          "name": "kinds",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "legend": {
+          "name": "legend",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<{ kind: string; color: AlefTermColor; }[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "technique": {
+          "name": "technique",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string[][]"
+            },
+            "defaultValue": {
+              "summary": "[\n    ['Project', 'bibliotheek'],\n    ['Onderdeel', 'uitleen'],\n    ['Versie', '1.0.0'],\n    ['Adres van het schema', 'https://voorbeeld.nl/schema/uitleen/versie-1'],\n  ]"
+            }
+          }
+        },
+        "screen": {
+          "name": "screen",
+          "type": {
+            "name": "enum",
+            "value": [
+              "service",
+              "mapping",
+              "object"
+            ],
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "\"service\" | \"mapping\" | \"object\""
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type DemoModelInputs = {\n  screen: \"service\" | \"mapping\" | \"object\";\n}\n```",
+      "angularComponentMeta": {
+        "name": "DemoModel",
+        "selector": "alef-demo-model",
+        "standalone": true,
+        "inputs": [
+          "screen"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

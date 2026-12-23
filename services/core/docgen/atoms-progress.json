@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-progress": {
+      "id": "atoms-progress",
+      "path": "./projects/alef-ui/progress/src/progress.stories.ts",
+      "name": "Progress",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Progress",
+        "selector": "progress[alef-progress]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

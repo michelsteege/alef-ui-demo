@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-table-of-contents": {
+      "id": "molecules-table-of-contents",
+      "name": "molecules-table-of-contents",
+      "docs": {
+        "molecules-table-of-contents--docs": {
+          "id": "molecules-table-of-contents--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/table-of-contents/src/table-of-contents.mdx",
+          "title": "Molecules/Table of contents",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as ContentsStories from './table-of-contents.stories';\n\n<Meta of={ContentsStories} />\n\n<Title />\n\n## Wat het doet\n\nDe inhoudsopgave toont links naar de onderdelen van deze pagina. Het onderdeel dat u leest is gemarkeerd, en de markering loopt mee als u schuift. Een klik scrolt soepel naar het onderdeel. Met `sticky` blijft de lijst in beeld.\n\n## Gebruik\n\n```ts\nimport { TableOfContents, type AlefContentsItem } from 'alef-ui/table-of-contents';\n```\n\n```html\n<alef-table-of-contents label=\"Op deze pagina\" [items]=\"parts\" sticky />\n<h2 alef-heading id=\"lenen\">Lenen</h2>\n```\n\nDe app geeft de onderdelen, met het `id` van elke kop. Een onderdeel mag `children` hebben.\n\n## Wanneer gebruik je het\n\n- Bij een lange pagina met duidelijke koppen, zoals de beschrijving van een model.\n\n## Wanneer niet\n\n- Voor links naar andere pagina's: gebruik [Navigation bar](?path=/docs/molecules-navigation-bar--docs) of [Tree](?path=/docs/molecules-tree--docs).\n- Bij een korte pagina met twee of drie koppen.\n\n## Voorbeeld\n\n<Canvas of={ContentsStories.Standard} />\n\n## Opties\n\n### In beeld blijven\n\nMet `sticky` blijft de lijst staan zolang zijn kolom in beeld is. Past de lijst niet in het venster, dan schuift hij zelf mee naar het gemarkeerde onderdeel.\n\n- Met een [Page header](?path=/docs/organisms-page-header--docs) met `sticky` gaat dit vanzelf goed.\n- Heeft de app een eigen vaste balk bovenaan, zet dan de hoogte daarvan in `--alef-sticky-offset`, bijvoorbeeld op `body`. Een [Table](?path=/docs/molecules-table--docs) met `stickyHeader` gebruikt dezelfde waarde.\n- Geef de koppen dan `scroll-margin-block-start: var(--alef-sticky-offset)`. Anders springt een link naar een kop onder de balk. De markering houdt rekening met die marge.\n- De kolom om de lijst moet zo hoog zijn als de inhoud ernaast, en geen `overflow: hidden` hebben.\n\n## Toegankelijkheid\n\n- De lijst is een `nav` met de zichtbare titel als naam. Het gemarkeerde onderdeel heeft `aria-current=\"location\"` en een balkje, dus niet alleen kleur.\n- Een schermlezer meldt niet dat de markering verspringt tijdens het schuiven.\n- Het zijn gewone links: de terugknop werkt, en Tab gaat verder vanaf het onderdeel.\n- Wie in het systeem om minder beweging vraagt, gaat zonder animatie naar het onderdeel.\n- Staat het onderdeel in een dichte `details`, dan gaat die open.\n\n## Smal en zoom\n\nZet de lijst op een smal scherm boven de inhoud, zonder `sticky`: anders bedekt hij de tekst. Lange namen breken af.\n\n<Canvas of={ContentsStories.Narrow} />\n\n## Tokens\n\n<Canvas of={ContentsStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet De inhoudsopgave toont links naar de onderdelen van deze pagina. Het onder..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-code": {
+      "id": "atoms-code",
+      "name": "atoms-code",
+      "docs": {
+        "atoms-code--docs": {
+          "id": "atoms-code--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/code/src/code.mdx",
+          "title": "Atoms/Code",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as CodeStories from './code.stories';\n\n<Meta of={CodeStories} />\n\n<Title />\n\n## Wat het doet\n\nCode toont een korte technische tekst, zoals een systeemnaam, een versie of een adres. De tekst krijgt een vast lettertype en een lichte achtergrond, en is zo te onderscheiden van gewone taal.\n\n## Gebruik\n\n```ts\nimport { Code } from 'alef-ui/code';\n```\n\n```html\n<code alef-code>1.0.0</code>\n```\n\n## Wanneer gebruik je het\n\n- Voor een waarde die letter voor letter klopt, zoals een naam in een systeem.\n- In een zin, een kop, een tabel of een [Data summary](?path=/docs/molecules-data-summary--docs).\n\n## Wanneer niet\n\n- Voor een naam met een eigen betekenis, zoals een begrip: gebruik [Term](?path=/docs/atoms-term--docs).\n- Om gewone tekst te laten opvallen.\n- Voor een blok code van meer regels. Dat heeft de bibliotheek niet.\n\n## Voorbeeld\n\n<Canvas of={CodeStories.Standard} />\n\n## Opties\n\n### In een tekst\n\nDe maat volgt de tekst eromheen. In een link houdt de tekst de kleur van de link.\n\n<Canvas of={CodeStories.InText} />\n\n## Toegankelijkheid\n\n- Het element is een native `code`. De meeste schermlezers melden dat niet, dus zeg in de tekst wat de waarde is.\n\n## Smal en zoom\n\nEen lange waarde breekt af binnen zijn plek, ook bij 320 px en bij 200% zoom.\n\n<Canvas of={CodeStories.Narrow} />\n\n## Tokens\n\n<Canvas of={CodeStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Code toont een korte technische tekst, zoals een systeemnaam, een versie o..."
+        }
+      }
+    }
+  }
+}

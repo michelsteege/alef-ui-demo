@@ -1,0 +1,147 @@
+{
+  "components": {
+    "atoms-highlight": {
+      "id": "atoms-highlight",
+      "name": "Highlight",
+      "path": "./projects/alef-ui/highlight/src/highlight.stories.ts",
+      "stories": {
+        "atoms-highlight--standard": {
+          "id": "atoms-highlight--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <p alef-paragraph>\n      <alef-highlight [text]=\"text\" [query]=\"query\" />\n    </p>`,\n})\nexport class DemoComponent {\n  text = 'De boete is hoger dan de vorige boete.';\n  query = 'boete';\n}",
+          "warning": "Incomplete snippet: `...usage(`<alef-highlight [text]=\"rule.text\" [query]=\"query()\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <p alef-paragraph>\n      <alef-highlight [text]=\"text\" [query]=\"query\" />\n    </p>`,\n})\nexport class DemoComponent {\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'De boete is hoger dan de vorige boete.'"
+            },
+            ";\n  query = ",
+            {
+              "kind": "field",
+              "arg": "query",
+              "text": "'boete'"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-highlight--part-of-word": {
+          "id": "atoms-highlight--part-of-word",
+          "name": "Deel van een woord",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <p alef-paragraph>\n      <alef-highlight [text]=\"text\" [query]=\"query\" />\n    </p>`,\n})\nexport class DemoComponent {\n  text = 'Uitleenperiode in het café';\n  query = 'LEEN';\n}",
+          "warning": "Incomplete snippet: `...usage(`<alef-highlight [text]=\"rule.text\" [query]=\"query()\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <p alef-paragraph>\n      <alef-highlight [text]=\"text\" [query]=\"query\" />\n    </p>`,\n})\nexport class DemoComponent {\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Uitleenperiode in het café'"
+            },
+            ";\n  query = ",
+            {
+              "kind": "field",
+              "arg": "query",
+              "text": "'LEEN'"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-highlight--in-others": {
+          "id": "atoms-highlight--in-others",
+          "name": "In een link of term",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <p alef-paragraph>\n      De\n      <a alef-link href=\"#lezer\">\n        <span alef-term kind=\"Persoon\" color=\"1\">\n          <alef-highlight text=\"jeugdlezer\" query=\"lezer\" />\n        </span>\n      </a>\n      betaalt geen boete.\n    </p>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage( `<a alef-link href=\"/lezer\"><span alef-term kind=\"Persoon\" color=\"1\"><alef-highlight text=\"lezer\" [query]=\"query()\" /></span></a>`, )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <p alef-paragraph>\n      De\n      <a alef-link href=\"#lezer\">\n        <span alef-term kind=\"Persoon\" color=\"1\">\n          <alef-highlight text=\"jeugdlezer\" query=\"lezer\" />\n        </span>\n      </a>\n      betaalt geen boete.\n    </p>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-highlight--practice": {
+          "id": "atoms-highlight--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"'De boete is hoger dan de vorige boete.'\"\n      [query]=\"'boete'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...practice()` could not be resolved statically.\nIncomplete snippet: `...usage(` <input alef-textbox type=\"search\" id=\"zoek\" [value]=\"query()\" (input)=\"query.set($any($event.target).value)\" /> <p alef-paragraph role=\"status\">{{ found().length }} regels gevonden</p> @for (rule of found(); track rule.id) { <li><alef-highlight [text]=\"rule.text\" [query]=\"query()\" /></li> } `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"",
+            {
+              "kind": "bind",
+              "arg": "text",
+              "text": "'De boete is hoger dan de vorige boete.'"
+            },
+            "\"\n      [query]=\"",
+            {
+              "kind": "bind",
+              "arg": "query",
+              "text": "'boete'"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-highlight--narrow": {
+          "id": "atoms-highlight--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"'De boete is hoger dan de vorige boete.'\"\n      [query]=\"'boete'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<p alef-paragraph><alef-highlight text=\"De uitleenovereenkomstverlengingsaanvraagdatumcontrole gaat vooraf.\" query=\"overeenkomstverlengingsaanvraagdatum\" /></p>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-highlight [text]=\"rule.text\" [query]=\"query()\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"",
+            {
+              "kind": "bind",
+              "arg": "text",
+              "text": "'De boete is hoger dan de vorige boete.'"
+            },
+            "\"\n      [query]=\"",
+            {
+              "kind": "bind",
+              "arg": "query",
+              "text": "'boete'"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-highlight--tokens": {
+          "id": "atoms-highlight--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"'De boete is hoger dan de vorige boete.'\"\n      [query]=\"'boete'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(highlightCss, { caption: 'Tokens die de CSS van Highlight gebruikt' }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-highlight [text]=\"rule.text\" [query]=\"query()\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"",
+            {
+              "kind": "bind",
+              "arg": "text",
+              "text": "'De boete is hoger dan de vorige boete.'"
+            },
+            "\"\n      [query]=\"",
+            {
+              "kind": "bind",
+              "arg": "query",
+              "text": "'boete'"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-highlight--practice-test": {
+          "id": "atoms-highlight--practice-test",
+          "name": "Test: zoeken",
+          "snippet": "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"'De boete is hoger dan de vorige boete.'\"\n      [query]=\"'boete'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...practice()` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-highlight [text]=\"rule.text\" [query]=\"query()\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Highlight } from './highlight';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Highlight, FormLabel, Link, Paragraph, Stack, Term, Textbox, UnorderedList],\n  template: `\n    <alef-highlight\n      [text]=\"",
+            {
+              "kind": "bind",
+              "arg": "text",
+              "text": "'De boete is hoger dan de vorige boete.'"
+            },
+            "\"\n      [query]=\"",
+            {
+              "kind": "bind",
+              "arg": "query",
+              "text": "'boete'"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

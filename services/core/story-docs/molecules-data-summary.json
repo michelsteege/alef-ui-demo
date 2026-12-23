@@ -1,0 +1,222 @@
+{
+  "components": {
+    "molecules-data-summary": {
+      "id": "molecules-data-summary",
+      "name": "DataSummary",
+      "path": "./projects/alef-ui/data-summary/src/data-summary.stories.ts",
+      "stories": {
+        "molecules-data-summary--standard": {
+          "id": "molecules-data-summary--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(list(withoutActions, '[layout]=\"layout\"'))` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary> <div alef-data-summary-item> <dt>Naam</dt> <dd>A. Voorbeeld</dd> </div> <div alef-data-summary-item> <dt>Klantnummer</dt> <dd>TEST-000000</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--with-actions": {
+          "id": "molecules-data-summary--with-actions",
+          "name": "Met acties",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(list(rows))` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary> <div alef-data-summary-item> <dt>Rekeningnummer</dt> <dd>NL00 TEST 0123 4567 89</dd> <dd alef-data-summary-action> <a alef-link href=\"/wijzig\" aria-label=\"Wijzig rekeningnummer\">Wijzig</a> </dd> </div> <div alef-data-summary-item> <dt>Klantnummer</dt> <dd>TEST-000000</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--multiple-values": {
+          "id": "molecules-data-summary--multiple-values",
+          "name": "Meer waarden",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide( list([ { label: 'Adres', values: ['Voorbeeldstraat 1', '0000 AA Voorbeeldstad', 'Nederland'], change: 'adres', }, { label: 'Adres waarop u in het afgelopen jaar ook post van ons wilde ontvangen', values: ['Voorbeeldweg 2', '0000 BB Voorbeelddorp'], change: 'postadres', }, ]), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary> <div alef-data-summary-item> <dt>Adres</dt> <dd>Voorbeeldstraat 1</dd> <dd>0000 AA Voorbeeldstad</dd> <dd alef-data-summary-action> <a alef-link href=\"/wijzig\" aria-label=\"Wijzig adres\">Wijzig</a> </dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--stacked": {
+          "id": "molecules-data-summary--stacked",
+          "name": "Onder elkaar",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(list(rows, 'layout=\"stacked\"'))` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary layout=\"stacked\"> <div alef-data-summary-item> <dt>Naam</dt> <dd>A. Voorbeeld</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--compact": {
+          "id": "molecules-data-summary--compact",
+          "name": "Compact",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(list(rows, 'density=\"compact\"'))` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary density=\"compact\"> <div alef-data-summary-item> <dt>Versie</dt> <dd>1.0.0</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--in-card": {
+          "id": "molecules-data-summary--in-card",
+          "name": "In een Card",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(`<section alef-card> <header alef-card-header><h2 alef-heading appearance=\"level-4\">Contact</h2></header> ${list([ { label: 'E-mailadres', values: ['naam@example.org'], change: 'e-mailadres' }, { label: 'Telefoonnummer', values: ['000 - 000 00 00'], change: 'telefoonnummer' }, ])} </section>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <section alef-card> <header alef-card-header><h2 alef-heading appearance=\"level-4\">Contact</h2></header> <dl alef-data-summary>…</dl> </section> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--practice": {
+          "id": "molecules-data-summary--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(`<alef-stack gap=\"lg\"> <h2 alef-heading>Controleer uw gegevens</h2> <p alef-paragraph>Klopt er iets niet? Wijzig het voordat u de aangifte verstuurt.</p> ${list([ ...rows, { label: 'Correspondentieadres', values: ['Voorbeeldstraat 1', '0000 AA Voorbeeldstad'], change: 'correspondentieadres', }, ])} <div><button alef-button type=\"button\">Versturen</button></div> </alef-stack>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <h2 alef-heading>Controleer uw gegevens</h2> <dl alef-data-summary> <div alef-data-summary-item> <dt>Rekeningnummer</dt> <dd>NL00 TEST 0123 4567 89</dd> <dd alef-data-summary-action> <a alef-link href=\"/wijzig\" aria-label=\"Wijzig rekeningnummer\">Wijzig</a> </dd> </div> </dl> <button alef-button type=\"button\">Versturen</button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--narrow": {
+          "id": "molecules-data-summary--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( list([ { label: 'Voorlopigeaanslaginkomstenbelasting', values: [longWord], change: 'kenmerk' }, { label: 'Website', values: [`https://www.example.org/${longWord}`] }, { label: 'Rekeningnummer', values: ['NL00 TEST 0123 4567 89'], change: 'rekeningnummer' }, ]), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary> <div alef-data-summary-item> <dt>Kenmerk</dt> <dd>…</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--nested": {
+          "id": "molecules-data-summary--nested",
+          "name": "Genest",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `wide(`<dl alef-data-summary> <div alef-data-summary-item> <dt>Partner</dt> <dd>${list(rows, 'layout=\"stacked\"')}</dd> </div> </dl> <dl alef-data-summary layout=\"stacked\"> <div alef-data-summary-item> <dt>Partner</dt> <dd>${list(rows)}</dd> </div> </dl>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary> <div alef-data-summary-item> <dt>Naam</dt> <dd>A. Voorbeeld</dd> </div> <div alef-data-summary-item> <dt>Klantnummer</dt> <dd>TEST-000000</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-data-summary--tokens": {
+          "id": "molecules-data-summary--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"'auto'\" [density]=\"'default'\"></dl>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(dataSummaryCss, { caption: 'Tokens die de CSS van de data summary gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de data summary gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <dl alef-data-summary> <div alef-data-summary-item> <dt>Naam</dt> <dd>A. Voorbeeld</dd> </div> <div alef-data-summary-item> <dt>Klantnummer</dt> <dd>TEST-000000</dd> </div> </dl> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DataSummary } from './data-summary';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { DataSummaryAction, DataSummaryItem } from './data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DataSummary, Button, Card, CardHeader, DataSummaryAction, DataSummaryItem, Heading, Link, Paragraph, Stack],\n  template: `<dl alef-data-summary [layout]=\"",
+            {
+              "kind": "bind",
+              "arg": "layout",
+              "text": "'auto'"
+            },
+            "\" [density]=\"",
+            {
+              "kind": "bind",
+              "arg": "density",
+              "text": "'default'"
+            },
+            "\"></dl>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

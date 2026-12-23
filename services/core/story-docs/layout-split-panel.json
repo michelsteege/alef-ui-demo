@@ -1,0 +1,1380 @@
+{
+  "components": {
+    "layout-split-panel": {
+      "id": "layout-split-panel",
+      "name": "SplitPanel",
+      "path": "./projects/alef-ui/split-panel/src/split-panel.stories.ts",
+      "stories": {
+        "layout-split-panel--standard": {
+          "id": "layout-split-panel--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box( panel( '[label]=\"label\" [(size)]=\"size\" [min]=\"min\" [max]=\"max\" [minOther]=\"minOther\" [primary]=\"primary\" [orientation]=\"orientation\" [collapsible]=\"collapsible\" [(collapsed)]=\"collapsed\"', ), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\" [(size)]=\"size\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--vertical": {
+          "id": "layout-split-panel--vertical",
+          "name": "Verticaal",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box( panel( 'label=\"Hoogte van de meldingen\" orientation=\"vertical\" primary=\"end\" [size]=\"6\" [min]=\"4\" [max]=\"14\" [minOther]=\"6\"', 'Editor', 'Meldingen', ), '48rem', '20rem', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Hoogte van de meldingen\" orientation=\"vertical\" primary=\"end\" [size]=\"6\" [min]=\"4\" [minOther]=\"6\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--end-primary": {
+          "id": "layout-split-panel--end-primary",
+          "name": "Vaste maat aan het einde",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box( panel( 'label=\"Breedte van de details\" primary=\"end\" [size]=\"14\" [minOther]=\"16\"', 'Editor', 'Details', ), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de details\" primary=\"end\" [(size)]=\"size\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--collapsible": {
+          "id": "layout-split-panel--collapsible",
+          "name": "Inklapbaar",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box( panel('label=\"Breedte van de verkenner\" collapsible [minOther]=\"16\" [size]=\"14\"'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\" collapsible [(collapsed)]=\"collapsed\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--nested": {
+          "id": "layout-split-panel--nested",
+          "name": "Genest",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box( `<alef-split-panel label=\"Breedte van de verkenner\" [size]=\"12\" [minOther]=\"16\"> ${pane('start', 'Verkenner')} <alef-split-panel alef-split-end label=\"Hoogte van de meldingen\" orientation=\"vertical\" primary=\"end\" [size]=\"6\" [min]=\"4\" [minOther]=\"6\"> ${pane('start', 'Editor')} ${pane('end', 'Meldingen')} </alef-split-panel> </alef-split-panel>`, '48rem', '20rem', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\"> <div alef-split-start>…</div> <alef-split-panel alef-split-end label=\"Hoogte van de meldingen\" orientation=\"vertical\" primary=\"end\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--rtl": {
+          "id": "layout-split-panel--rtl",
+          "name": "Rtl",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``<div dir=\"rtl\">${box(panel('label=\"Breedte van de verkenner\" [minOther]=\"16\" [size]=\"14\"'))}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <div dir=\"rtl\"> <alef-split-panel label=\"…\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> </div> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--practice": {
+          "id": "layout-split-panel--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"sm\"> <div> <button alef-button appearance=\"secondary\" type=\"button\" [attr.aria-pressed]=\"!collapsed\" (click)=\"collapsed = !collapsed\">Verkenner</button> </div> ${box( `<alef-split-panel label=\"Breedte van de verkenner\" [(size)]=\"size\" [min]=\"12\" [max]=\"24\" [minOther]=\"16\" collapsible [(collapsed)]=\"collapsed\" endLabel=\"Regeltekst\"> <alef-tree alef-split-start label=\"Regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\" /> <div alef-split-end style=\"${pad}\"> ${text('Wie werkt, krijgt arbeidskorting op de belasting over het inkomen uit dat werk.')} ${text('De korting hangt af van de hoogte van het arbeidsinkomen.')} </div> </alef-split-panel>`, '48rem', '14rem', )} </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [attr.aria-pressed]=\"!collapsed\" (click)=\"collapsed = !collapsed\">Verkenner</button> <alef-split-panel label=\"Breedte van de verkenner\" [(size)]=\"size\" collapsible [(collapsed)]=\"collapsed\" endLabel=\"Regeltekst\"> <alef-tree alef-split-start label=\"Regels\" [nodes]=\"nodes\" /> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--narrow": {
+          "id": "layout-split-panel--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( panel( 'label=\"Breedte van de verkenner\" collapsible [collapsed]=\"true\"', 'Verkenner', 'Controleer het kenmerk inkomstenbelastingvoorlopigeaanslagherinneringsbericht.', ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--tokens": {
+          "id": "layout-split-panel--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(splitPanelCss, { caption: 'Tokens die de CSS van het split panel gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\" [(size)]=\"size\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--keys": {
+          "id": "layout-split-panel--keys",
+          "name": "Test: toetsen",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('collapsible')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--enter-without-collapsible": {
+          "id": "layout-split-panel--enter-without-collapsible",
+          "name": "Test: Enter zonder inklappen",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--dragging": {
+          "id": "layout-split-panel--dragging",
+          "name": "Test: slepen",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('collapsible')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--clicks": {
+          "id": "layout-split-panel--clicks",
+          "name": "Test: klikstanden",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('collapsible')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--click-from-maximum": {
+          "id": "layout-split-panel--click-from-maximum",
+          "name": "Test: klik als de beginmaat de grootste is",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('', 24)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--resizing": {
+          "id": "layout-split-panel--resizing",
+          "name": "Test: krimpen en groeien",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('', 20)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--vertical-resizing": {
+          "id": "layout-split-panel--vertical-resizing",
+          "name": "Test: verticaal krimpen en zonder hoogte",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...tested('orientation=\"vertical\"', 14)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--focus-on-collapse": {
+          "id": "layout-split-panel--focus-on-collapse",
+          "name": "Test: focus bij dichtklappen",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box(` <alef-split-panel label=\"Breedte\" [minOther]=\"16\" [(collapsed)]=\"collapsed\"> <div alef-split-start><button type=\"button\" (click)=\"collapsed = true\">Sluiten</button></div> <div alef-split-end><button type=\"button\" (click)=\"collapsed = false\">Openen</button></div> </alef-split-panel>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\" [(size)]=\"size\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        },
+        "layout-split-panel--scrolling-pane": {
+          "id": "layout-split-panel--scrolling-pane",
+          "name": "Test: schuivend vlak",
+          "snippet": "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"'Breedte van de verkenner'\"\n      [size]=\"16\"\n      [min]=\"10\"\n      [max]=\"32\"\n      [minOther]=\"16\"\n      [primary]=\"'start'\"\n      [orientation]=\"'horizontal'\"\n      [collapsible]=\"false\"\n      [collapsed]=\"false\"\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `box(` <alef-split-panel label=\"Breedte\" [minOther]=\"16\" startLabel=\"Lijst\" endLabel=\"Tekst\"> <div alef-split-start>${lines}</div> <div alef-split-end> ${lines} @if (button) { <button type=\"button\">Meer</button> } <button type=\"button\" hidden></button> </div> </alef-split-panel> <button type=\"button\" (click)=\"button = true\">Voeg toe</button>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-split-panel label=\"Breedte van de verkenner\" [(size)]=\"size\"> <div alef-split-start>…</div> <div alef-split-end>…</div> </alef-split-panel> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SplitPanel } from './split-panel';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Tree } from '../../tree/src/tree';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SplitPanel, Button, Paragraph, Stack, Tree],\n  template: `\n    <alef-split-panel\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Breedte van de verkenner'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "16"
+            },
+            "\"\n      [min]=\"",
+            {
+              "kind": "bind",
+              "arg": "min",
+              "text": "10"
+            },
+            "\"\n      [max]=\"",
+            {
+              "kind": "bind",
+              "arg": "max",
+              "text": "32"
+            },
+            "\"\n      [minOther]=\"",
+            {
+              "kind": "bind",
+              "arg": "minOther",
+              "text": "16"
+            },
+            "\"\n      [primary]=\"",
+            {
+              "kind": "bind",
+              "arg": "primary",
+              "text": "'start'"
+            },
+            "\"\n      [orientation]=\"",
+            {
+              "kind": "bind",
+              "arg": "orientation",
+              "text": "'horizontal'"
+            },
+            "\"\n      [collapsible]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsible",
+              "text": "false"
+            },
+            "\"\n      [collapsed]=\"",
+            {
+              "kind": "bind",
+              "arg": "collapsed",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (collapsedChange)=\"collapsedChange($event)\"\n      (sizeChange)=\"sizeChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  collapsedChange(event: unknown) {}\n  sizeChange(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

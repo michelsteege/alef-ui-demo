@@ -1,0 +1,102 @@
+{
+  "components": {
+    "atoms-radio-button": {
+      "id": "atoms-radio-button",
+      "name": "RadioButton",
+      "path": "./projects/alef-ui/radio-button/src/radio-button.stories.ts",
+      "stories": {
+        "atoms-radio-button--standard": {
+          "id": "atoms-radio-button--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('post', 'Per post')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--border-contrast": {
+          "id": "atoms-radio-button--border-contrast",
+          "name": "Contrast van de rand",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('post', 'Per post')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" aria-label=\"Meting\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--checked": {
+          "id": "atoms-radio-button--checked",
+          "name": "Gekozen",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('post', 'Per post', 'checked')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" checked /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--focus": {
+          "id": "atoms-radio-button--focus",
+          "name": "Focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('post', 'Per post')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--disabled": {
+          "id": "atoms-radio-button--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( choice('uit', 'Uitgeschakeld', 'disabled', 'a'), choice('uit-gekozen', 'Uitgeschakeld en gekozen', 'disabled checked', 'b'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" disabled /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--invalid": {
+          "id": "atoms-radio-button--invalid",
+          "name": "Ongeldig",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( choice('post', 'Per post', 'aria-invalid=\"true\" aria-describedby=\"contact-fout\"'), '', { error: '<p id=\"contact-fout\" style=\"margin: 0\">Kies hoe u contact wilt.</p>' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" aria-invalid=\"true\" aria-describedby=\"contact-fout\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> <p id=\"contact-fout\">Kies hoe u contact wilt.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--with-angular-forms": {
+          "id": "atoms-radio-button--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack, ReactiveFormsModule],\n  template: `\n    <alef-stack gap=\"sm\">\n      <div style=\"display: flex; align-items: center\">\n        <input\n          type=\"radio\"\n          alef-radio-button\n          id=\"post\"\n          value=\"post\"\n          [formControl]=\"contact\"\n        />\n        <label alef-form-label type=\"radio\" for=\"post\">Per post</label>\n      </div>\n      <div style=\"display: flex; align-items: center\">\n        <input\n          type=\"radio\"\n          alef-radio-button\n          id=\"mail\"\n          value=\"mail\"\n          [formControl]=\"contact\"\n        />\n        <label alef-form-label type=\"radio\" for=\"mail\">Per e-mail</label>\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `contact` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" value=\"post\" [formControl]=\"contact\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> <input type=\"radio\" alef-radio-button id=\"mail\" value=\"mail\" [formControl]=\"contact\" /> <label alef-form-label type=\"radio\" for=\"mail\">Per e-mail</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack, ReactiveFormsModule],\n  template: `\n    <alef-stack gap=\"sm\">\n      <div style=\"display: flex; align-items: center\">\n        <input\n          type=\"radio\"\n          alef-radio-button\n          id=\"post\"\n          value=\"post\"\n          [formControl]=\"contact\"\n        />\n        <label alef-form-label type=\"radio\" for=\"post\">Per post</label>\n      </div>\n      <div style=\"display: flex; align-items: center\">\n        <input\n          type=\"radio\"\n          alef-radio-button\n          id=\"mail\"\n          value=\"mail\"\n          [formControl]=\"contact\"\n        />\n        <label alef-form-label type=\"radio\" for=\"mail\">Per e-mail</label>\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--practice": {
+          "id": "atoms-radio-button--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <fieldset style=\"border: 0; margin: 0; padding: 0\"> <legend style=\"padding: 0; margin-block-end: var(--basis-space-block-md)\">Hoe wilt u contact?</legend> <alef-stack gap=\"sm\"> ${choice('post', 'Per post')} ${choice('mail', 'Per e-mail')} ${choice('telefoon', 'Per telefoon')} </alef-stack> </fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <fieldset> <legend>Hoe wilt u contact?</legend> <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> <input type=\"radio\" alef-radio-button id=\"mail\" name=\"contact\" value=\"mail\" /> <label alef-form-label type=\"radio\" for=\"mail\">Per e-mail</label> <input type=\"radio\" alef-radio-button id=\"telefoon\" name=\"contact\" value=\"telefoon\" /> <label alef-form-label type=\"radio\" for=\"telefoon\">Per telefoon</label> </fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--narrow": {
+          "id": "atoms-radio-button--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\">${choice('post', 'Per post naar het adres waar ik op dit moment woon')}</div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post naar het adres waar ik op dit moment woon</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-radio-button--tokens": {
+          "id": "atoms-radio-button--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(radioCss, { caption: 'Tokens die de CSS van de radio button gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de radio button gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"radio\" alef-radio-button id=\"post\" name=\"contact\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { RadioButton } from './radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [RadioButton, FormLabel, Stack],\n  template: `<input type=radio alef-radio-button />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

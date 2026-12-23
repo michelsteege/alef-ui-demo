@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-checkbox": {
+      "id": "atoms-checkbox",
+      "path": "./projects/alef-ui/checkbox/src/checkbox.stories.ts",
+      "name": "Checkbox",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Checkbox",
+        "selector": "input[type=checkbox][alef-checkbox]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

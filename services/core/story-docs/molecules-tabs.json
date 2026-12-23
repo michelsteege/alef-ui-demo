@@ -1,0 +1,471 @@
+{
+  "components": {
+    "molecules-tabs": {
+      "id": "molecules-tabs",
+      "name": "Tabs",
+      "path": "./projects/alef-ui/tabs/src/tabs.stories.ts",
+      "stories": {
+        "molecules-tabs--standard": {
+          "id": "molecules-tabs--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-tabs [label]=\"label\" [(selected)]=\"selected\" [activation]=\"activation\">${basicTabs()}</alef-tabs> `` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--standard-test": {
+          "id": "molecules-tabs--standard-test",
+          "name": "Test: standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-tabs [label]=\"label\" [(selected)]=\"selected\" [activation]=\"activation\">${basicTabs()}</alef-tabs> `` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--manual": {
+          "id": "molecules-tabs--manual",
+          "name": "Handmatig kiezen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'manual'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-tabs [label]=\"label\" [(selected)]=\"selected\" [activation]=\"activation\">${basicTabs()}</alef-tabs> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw gegevens\" activation=\"manual\"> <alef-tab value=\"adres\" label=\"Adres\">…</alef-tab> <alef-tab value=\"rekening\" label=\"Rekening\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'manual'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--manual-test": {
+          "id": "molecules-tabs--manual-test",
+          "name": "Test: handmatig",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'manual'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-tabs [label]=\"label\" [(selected)]=\"selected\" [activation]=\"activation\">${basicTabs()}</alef-tabs> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw gegevens\" activation=\"manual\"> <alef-tab value=\"adres\" label=\"Adres\">…</alef-tab> <alef-tab value=\"rekening\" label=\"Rekening\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'manual'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--disabled": {
+          "id": "molecules-tabs--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"'rekening'\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``<alef-tabs [label]=\"label\" [(selected)]=\"selected\">${basicTabs('disabled')}</alef-tabs>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw gegevens\"> <alef-tab value=\"adres\" label=\"Adres\">…</alef-tab> <alef-tab value=\"rekening\" label=\"Rekening\" disabled>…</alef-tab> <alef-tab value=\"contact\" label=\"Contact\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "'rekening'"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--disabled-test": {
+          "id": "molecules-tabs--disabled-test",
+          "name": "Test: uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"'rekening'\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``<alef-tabs [label]=\"label\" [(selected)]=\"selected\">${basicTabs('disabled')}</alef-tabs>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw gegevens\"> <alef-tab value=\"adres\" label=\"Adres\">…</alef-tab> <alef-tab value=\"rekening\" label=\"Rekening\" disabled>…</alef-tab> <alef-tab value=\"contact\" label=\"Contact\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "'rekening'"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--icon-and-badge": {
+          "id": "molecules-tabs--icon-and-badge",
+          "name": "Met icoon en badge",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `iconTabs` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw berichten\"> <alef-tab value=\"inbox\" label=\"Berichten\"> <ng-template alef-tab-label> <alef-number-badge [value]=\"3\" label=\"3 ongelezen\" /> </ng-template> … </alef-tab> <alef-tab value=\"menu\" label=\"Overzicht\"> <ng-template alef-tab-label><alef-icon name=\"menu\" size=\"sm\" /></ng-template> … </alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--lazy": {
+          "id": "molecules-tabs--lazy",
+          "name": "Pas laden bij openen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `lazyTabs` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw aangifte\"> <alef-tab value=\"samenvatting\" label=\"Samenvatting\">…</alef-tab> <alef-tab value=\"historie\" label=\"Historie\"> <ng-template alef-tab-content> <app-history /> </ng-template> </alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--lazy-test": {
+          "id": "molecules-tabs--lazy-test",
+          "name": "Test: pas laden",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `lazyTabs` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw aangifte\"> <alef-tab value=\"samenvatting\" label=\"Samenvatting\">…</alef-tab> <alef-tab value=\"historie\" label=\"Historie\"> <ng-template alef-tab-content> <app-history /> </ng-template> </alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--nested": {
+          "id": "molecules-tabs--nested",
+          "name": "Genest, van rechts naar links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nestedTabs` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Contact\"> <alef-tab value=\"vragen\" label=\"Vragen\"> <alef-tabs label=\"Onderwerp\">…</alef-tabs> </alef-tab> <alef-tab value=\"bezoek\" label=\"Bezoek\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--nested-test": {
+          "id": "molecules-tabs--nested-test",
+          "name": "Test: genest en rtl",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nestedTabs` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Contact\"> <alef-tab value=\"vragen\" label=\"Vragen\"> <alef-tabs label=\"Onderwerp\">…</alef-tabs> </alef-tab> <alef-tab value=\"bezoek\" label=\"Bezoek\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--changing-test": {
+          "id": "molecules-tabs--changing-test",
+          "name": "Test: wisselende tabbladen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-tabs label=\"Jaren\" [(selected)]=\"tab\" (keydown.delete)=\"gone[tab] = true\" (keydown.insert)=\"off = true\" > @if (!gone['a']) { <alef-tab value=\"a\" label=\"2023\">${paragraph('A')}</alef-tab> } @if (!gone['b']) { <alef-tab value=\"b\" label=\"2024\">${paragraph('B')}</alef-tab> } @if (!gone['c']) { <alef-tab value=\"c\" label=\"2025\" [disabled]=\"off\">${paragraph('C')}</alef-tab> } </alef-tabs> <p alef-paragraph>Gekozen: {{ tab }}</p> `` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--practice": {
+          "id": "molecules-tabs--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `practice` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw gegevens\"> <alef-tab value=\"contact\" label=\"Contactgegevens\"> <alef-stack gap=\"xs\"> <label alef-form-label for=\"email\">E-mailadres</label> <input alef-textbox id=\"email\" type=\"email\" autocomplete=\"email\" /> </alef-stack> </alef-tab> <alef-tab value=\"aanslagen\" label=\"Aanslagen\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--practice-test": {
+          "id": "molecules-tabs--practice-test",
+          "name": "Test: in de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `practice` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tabs label=\"Uw gegevens\"> <alef-tab value=\"contact\" label=\"Contactgegevens\"> <alef-stack gap=\"xs\"> <label alef-form-label for=\"email\">E-mailadres</label> <input alef-textbox id=\"email\" type=\"email\" autocomplete=\"email\" /> </alef-stack> </alef-tab> <alef-tab value=\"aanslagen\" label=\"Aanslagen\">…</alef-tab> </alef-tabs> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--motion-test": {
+          "id": "molecules-tabs--motion-test",
+          "name": "Test: beweging",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-tabs label=\"Uw gegevens\" [(selected)]=\"tab\"> ${tab('adres', 'Adres', paragraph('Uw adres.'))} ${tab('rekening', 'Rekening', paragraph('Uw rekening.'))} @if (!gone) { ${tab('contact', 'Contact', paragraph('Uw contact.'))} } </alef-tabs> <button type=\"button\" data-app (click)=\"tab = 'contact'\">Kies contact</button> <button type=\"button\" data-gone (click)=\"gone = true\">Haal contact weg</button> `` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--narrow": {
+          "id": "molecules-tabs--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-tabs label=\"Uw belastingzaken\"> ${tab('a', 'Contactgegevens', paragraph('Uw adres en e-mailadres.'))} ${tab('b', 'Voorlopige aanslagen', paragraph('Uw voorschotten.'))} ${tab('c', 'Rekeningnummer', paragraph('Uw rekening.'))} ${tab('d', 'Inkomstenbelastingvoorlopigeaanslagherinneringsberichten', paragraph('Uw herinneringen.'))} </alef-tabs>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tabs--tokens": {
+          "id": "molecules-tabs--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"'Uw gegevens'\"\n      [selected]=\"undefined\"\n      [activation]=\"'auto'\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(tabsCss, { caption: 'Tokens die de CSS van het component gebruikt' }), )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tabs } from './tabs';\nimport { Tab, AlefTabLabel, AlefTabContent } from './tabs';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { NumberBadge } from '../../number-badge/src/number-badge';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tabs, Tab, AlefTabLabel, AlefTabContent, FormLabel, Icon, Link, NumberBadge, Paragraph, Stack, Textbox],\n  template: `\n    <alef-tabs\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Uw gegevens'"
+            },
+            "\"\n      [selected]=\"",
+            {
+              "kind": "bind",
+              "arg": "selected",
+              "text": "undefined"
+            },
+            "\"\n      [activation]=\"",
+            {
+              "kind": "bind",
+              "arg": "activation",
+              "text": "'auto'"
+            },
+            "\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  selectedChange(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

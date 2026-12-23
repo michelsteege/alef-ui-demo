@@ -1,0 +1,112 @@
+{
+  "components": {
+    "molecules-table": {
+      "id": "molecules-table",
+      "path": "./projects/alef-ui/table/src/table.stories.ts",
+      "name": "Table",
+      "jsDocTags": {},
+      "argTypes": {
+        "density": {
+          "name": "density",
+          "description": "How much room the rows take.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "default",
+              "compact"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefTableDensity"
+            },
+            "defaultValue": {
+              "summary": "default"
+            }
+          }
+        },
+        "hideCaption": {
+          "name": "hideCaption",
+          "description": "Hides the caption on screen only: for a table right below a heading that says the same.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "hoverable": {
+          "name": "hoverable",
+          "description": "A reading aid: the body row under the pointer gets a background. It does not make a row clickable.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "stackNarrow": {
+          "name": "stackNarrow",
+          "description": "In a narrow container every row becomes a block with its cells below each other. A cell shows the\ntext of its `data-label` as the name of the column.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "stickyHeader": {
+          "name": "stickyHeader",
+          "description": "Keeps the `thead` in view while the rows scroll, at `--alef-sticky-offset` from the top.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TableInputs = {\n  /**\n   * How much room the rows take.\n   *\n   * @default default\n   */\n  density?: AlefTableDensity;\n  /**\n   * Hides the caption on screen only: for a table right below a heading that says the same.\n   *\n   * @default false\n   */\n  hideCaption?: boolean;\n  /**\n   * A reading aid: the body row under the pointer gets a background. It does not make a row clickable.\n   *\n   * @default false\n   */\n  hoverable?: boolean;\n  /**\n   * In a narrow container every row becomes a block with its cells below each other. A cell shows the\n   * text of its `data-label` as the name of the column.\n   *\n   * @default false\n   */\n  stackNarrow?: boolean;\n  /**\n   * Keeps the `thead` in view while the rows scroll, at `--alef-sticky-offset` from the top.\n   *\n   * @default false\n   */\n  stickyHeader?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Table",
+        "selector": "table[alef-table]",
+        "standalone": true,
+        "inputs": [
+          "density",
+          "hideCaption",
+          "hoverable",
+          "stackNarrow",
+          "stickyHeader"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

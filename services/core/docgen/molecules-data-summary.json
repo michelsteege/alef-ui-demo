@@ -1,0 +1,66 @@
+{
+  "components": {
+    "molecules-data-summary": {
+      "id": "molecules-data-summary",
+      "path": "./projects/alef-ui/data-summary/src/data-summary.stories.ts",
+      "name": "DataSummary",
+      "description": "A list of labels and values, such as the data a user checks before sending. The app writes real\n`dl`, `div`, `dt` and `dd` elements. The component only styles them.",
+      "jsDocTags": {},
+      "argTypes": {
+        "density": {
+          "name": "density",
+          "description": "How much room the rows take.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "default",
+              "compact"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefDataSummaryDensity"
+            },
+            "defaultValue": {
+              "summary": "default"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "Where the value and the action are: next to the label, or always below it.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "auto",
+              "stacked"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefDataSummaryLayout"
+            },
+            "defaultValue": {
+              "summary": "auto"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type DataSummaryInputs = {\n  /**\n   * How much room the rows take.\n   *\n   * @default default\n   */\n  density?: AlefDataSummaryDensity;\n  /**\n   * Where the value and the action are: next to the label, or always below it.\n   *\n   * @default auto\n   */\n  layout?: AlefDataSummaryLayout;\n}\n```",
+      "angularComponentMeta": {
+        "name": "DataSummary",
+        "selector": "dl[alef-data-summary]",
+        "standalone": true,
+        "inputs": [
+          "density",
+          "layout"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "molecules-accordion": {
+      "id": "molecules-accordion",
+      "path": "./projects/alef-ui/accordion/src/accordion.stories.ts",
+      "name": "Accordion",
+      "description": "Enhances one native `<details>`. The app writes the `<summary>` and the content of the panel.\nOpening, closing, the `open` attribute, the `toggle` event and the `name` group are native.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Accordion",
+        "selector": "details[alef-accordion]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

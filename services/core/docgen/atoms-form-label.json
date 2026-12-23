@@ -1,0 +1,42 @@
+{
+  "components": {
+    "atoms-form-label": {
+      "id": "atoms-form-label",
+      "path": "./projects/alef-ui/form-label/src/form-label.stories.ts",
+      "name": "FormLabel",
+      "jsDocTags": {},
+      "argTypes": {
+        "type": {
+          "name": "type",
+          "description": "Set this when the label sits next to a checkbox or radio button. It then gets the weight and colour of those labels.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "checkbox",
+              "radio"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefFormLabelType"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type FormLabelInputs = {\n  /** Set this when the label sits next to a checkbox or radio button. It then gets the weight and colour of those labels. */\n  type?: AlefFormLabelType;\n}\n```",
+      "angularComponentMeta": {
+        "name": "FormLabel",
+        "selector": "label[alef-form-label]",
+        "standalone": true,
+        "inputs": [
+          "type"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

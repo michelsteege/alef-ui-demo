@@ -1,0 +1,30 @@
+{
+  "components": {
+    "atoms-separator": {
+      "id": "atoms-separator",
+      "name": "Separator",
+      "path": "./projects/alef-ui/separator/src/separator.stories.ts",
+      "stories": {
+        "atoms-separator--standard": {
+          "id": "atoms-separator--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Separator } from './separator';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Separator],\n  template: `\n    <p>Boven de scheiding</p>\n    <hr alef-separator />\n    <p>Onder de scheiding</p>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<hr alef-separator />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Separator } from './separator';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Separator],\n  template: `\n    <p>Boven de scheiding</p>\n    <hr alef-separator />\n    <p>Onder de scheiding</p>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-separator--tokens": {
+          "id": "atoms-separator--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Separator } from './separator';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Separator],\n  template: `<hr alef-separator />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(separatorCss, { caption: 'Tokens die de CSS van de scheiding gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de scheiding gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<hr alef-separator />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Separator } from './separator';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Separator],\n  template: `<hr alef-separator />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

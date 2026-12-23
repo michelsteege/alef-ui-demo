@@ -1,0 +1,69 @@
+{
+  "components": {
+    "molecules-fieldset": {
+      "id": "molecules-fieldset",
+      "path": "./projects/alef-ui/fieldset/src/fieldset.stories.ts",
+      "name": "Fieldset",
+      "jsDocTags": {},
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "The error message. While it is filled in, every checkbox, radio button and switch in the group is invalid (`aria-invalid`). Empty means no error.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "A short help text that is read with the group.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "legend": {
+          "name": "legend",
+          "description": "The question or title of the group. It is the accessible name of the group. The text is from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type FieldsetInputs = {\n  /** The error message. While it is filled in, every checkbox, radio button and switch in the group is invalid (`aria-invalid`). Empty means no error. */\n  error?: string;\n  /** A short help text that is read with the group. */\n  hint?: string;\n  /** The question or title of the group. It is the accessible name of the group. The text is from the app. */\n  legend: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Fieldset",
+        "selector": "alef-fieldset",
+        "standalone": true,
+        "inputs": [
+          "error",
+          "hint",
+          "legend"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

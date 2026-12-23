@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-skip-link": {
+      "id": "atoms-skip-link",
+      "path": "./projects/alef-ui/skip-link/src/skip-link.stories.ts",
+      "name": "SkipLink",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "SkipLink",
+        "selector": "a[alef-skip-link]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

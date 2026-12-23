@@ -1,0 +1,94 @@
+{
+  "components": {
+    "atoms-button": {
+      "id": "atoms-button",
+      "path": "./projects/alef-ui/button/src/button.stories.ts",
+      "name": "Button",
+      "jsDocTags": {},
+      "argTypes": {
+        "appearance": {
+          "name": "appearance",
+          "type": {
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "subtle"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefButtonAppearance"
+            },
+            "defaultValue": {
+              "summary": "primary"
+            }
+          }
+        },
+        "block": {
+          "name": "block",
+          "description": "As wide as the box around it, such as a card or a narrow panel.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "iconOnly": {
+          "name": "iconOnly",
+          "description": "A square button with only an icon. Give it an `aria-label`: that is its name.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ButtonInputs = {\n  /** @default primary */\n  appearance?: AlefButtonAppearance;\n  /**\n   * As wide as the box around it, such as a card or a narrow panel.\n   *\n   * @default false\n   */\n  block?: boolean;\n  /** @default false */\n  disabled?: boolean;\n  /**\n   * A square button with only an icon. Give it an `aria-label`: that is its name.\n   *\n   * @default false\n   */\n  iconOnly?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Button",
+        "selector": "button[alef-button]",
+        "standalone": true,
+        "inputs": [
+          "appearance",
+          "block",
+          "disabled",
+          "iconOnly"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

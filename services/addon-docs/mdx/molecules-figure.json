@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-figure": {
+      "id": "molecules-figure",
+      "name": "molecules-figure",
+      "docs": {
+        "molecules-figure--docs": {
+          "id": "molecules-figure--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/figure/src/figure.mdx",
+          "title": "Molecules/Figure",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as FigureStories from './figure.stories';\n\n<Meta of={FigureStories} />\n\n<Title />\n\n## Wat het doet\n\nFigure zet een afbeelding, tabel of grafiek met een bijschrift bij elkaar. Het geeft het bijschrift de stijl van het thema en de ruimte ertussen.\n\n## Gebruik\n\n```ts\nimport { Figure, FigureCaption } from 'alef-ui/figure';\nimport { Image } from 'alef-ui/image';\n```\n\n```html\n<figure alef-figure>\n  <img\n    alef-image\n    src=\"/kantoor.jpg\"\n    alt=\"Kantoorgebouw met de ingang in het midden\"\n    width=\"800\"\n    height=\"450\"\n  />\n  <figcaption alef-figure-caption>\n    De ingang zit aan de voorkant. Foto: naam van de maker.\n  </figcaption>\n</figure>\n```\n\nDe app zet de inhoud erin. Figure importeert Image niet. Het bijschrift staat waar u het zet: onder of boven de inhoud. Het is de eerste of de laatste in de figure.\n\n## Wanneer gebruik je het\n\n- Voor een afbeelding, tabel of grafiek waar uitleg of een bronvermelding bij hoort.\n- Voor iets waar de tekst naar verwijst en dat als één geheel bij elkaar hoort.\n\n## Wanneer niet\n\n- Voor een afbeelding zonder bijschrift: gebruik alleen Image.\n- Voor een tabel die alleen een titel nodig heeft: gebruik de `<caption>` van Table.\n- Voor een blok met kop, tekst en acties: gebruik Card.\n\n## Voorbeeld\n\n<Canvas of={FigureStories.Standard} />\n\n## Opties\n\n### Lang bijschrift\n\nEen lang bijschrift loopt door op de volgende regel, ook een lang adres.\n\n<Canvas of={FigureStories.LongCaption} />\n\n### Met een tabel\n\nDe tabel houdt zijn eigen `<caption>` als titel. Het bijschrift van de figure geeft de toelichting. Zet de tabel in een `alef-table-container`, dan scrolt een brede tabel binnen de figure.\n\n<Canvas of={FigureStories.WithTable} />\n\n## In de praktijk\n\nEen tekening van het kantoor bij de uitleg over langskomen.\n\n<Canvas of={FigureStories.Practice} />\n\n## Toegankelijkheid\n\n- `<figure>` en `<figcaption>` horen voor de browser bij elkaar. Reken er niet op dat elke schermlezer het bijschrift als naam van de figure noemt: Chromium geeft de figure geen naam. Het bijschrift wordt wel in de leesvolgorde voorgelezen.\n- Het bijschrift vervangt `alt` niet. `alt` zegt wat er op de afbeelding te zien is, voor wie hem niet ziet. Het bijschrift geeft context die iedereen leest, zoals waar, wanneer en van wie.\n- Zeg niet twee keer hetzelfde. Een schermlezer leest dan de zin dubbel.\n- Zegt het bijschrift al alles wat de afbeelding zegt, dan mag `alt=\"\"`.\n\n## Smal en zoom\n\nDe figure volgt de breedte van zijn container. De afbeelding krimpt mee, het bijschrift loopt door op de volgende regel en een brede tabel scrolt in zijn eigen container. Bij 320 px en bij 200% zoom loopt er niets buiten het kader.\n\n<Canvas of={FigureStories.Narrow} />\n\n## Tokens\n\nFigure gebruikt deze tokens. De lijst komt uit de CSS van het component.\n\n<Canvas of={FigureStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Figure zet een afbeelding, tabel of grafiek met een bijschrift bij elkaar...."
+        }
+      }
+    }
+  }
+}

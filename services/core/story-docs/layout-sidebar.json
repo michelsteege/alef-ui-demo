@@ -1,0 +1,152 @@
+{
+  "components": {
+    "layout-sidebar": {
+      "id": "layout-sidebar",
+      "name": "Sidebar",
+      "path": "./projects/alef-ui/sidebar/src/sidebar.stories.ts",
+      "stories": {
+        "layout-sidebar--standard": {
+          "id": "layout-sidebar--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `page('76rem', both)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-sidebar sticky> <nav alef-sidebar-start aria-label=\"Onderdelen\">…</nav> <article>…</article> <alef-table-of-contents alef-sidebar-end label=\"Op deze pagina\" [items]=\"parts\" /> </alef-sidebar> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-sidebar--one-column": {
+          "id": "layout-sidebar--one-column",
+          "name": "Eén kolom",
+          "snippet": "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `page('56rem', `<div alef-sidebar-start>${column('Links')}</div>`) + page('56rem', `<div alef-sidebar-end>${column('Rechts')}</div>`)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-sidebar sticky> <nav alef-sidebar-start aria-label=\"Onderdelen\">…</nav> <article>…</article> <alef-table-of-contents alef-sidebar-end label=\"Op deze pagina\" [items]=\"parts\" /> </alef-sidebar> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-sidebar--narrow": {
+          "id": "layout-sidebar--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `page('320px', both)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-sidebar sticky> <nav alef-sidebar-start aria-label=\"Onderdelen\">…</nav> <article>…</article> <alef-table-of-contents alef-sidebar-end label=\"Op deze pagina\" [items]=\"parts\" /> </alef-sidebar> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-sidebar--collapsed": {
+          "id": "layout-sidebar--collapsed",
+          "name": "Ingeklapt",
+          "snippet": "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `['320px', '56rem', '76rem'].map(labelled).join('')` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-sidebar sticky startLabel=\"Onderdelen\" endLabel=\"Op deze pagina\"> <nav alef-sidebar-start aria-label=\"Onderdelen\">…</nav> <alef-table-of-contents alef-sidebar-end label=\"Op deze pagina\" [items]=\"parts\" /> <article>…</article> </alef-sidebar> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-sidebar--tokens": {
+          "id": "layout-sidebar--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(css, { caption: 'Tokens die de CSS van Sidebar gebruikt' }))` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-sidebar sticky> <nav alef-sidebar-start aria-label=\"Onderdelen\">…</nav> <article>…</article> <alef-table-of-contents alef-sidebar-end label=\"Op deze pagina\" [items]=\"parts\" /> </alef-sidebar> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Sidebar } from './sidebar';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Sidebar, Paragraph],\n  template: `<alef-sidebar",
+            {
+              "kind": "prop",
+              "arg": "endLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "startLabel",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

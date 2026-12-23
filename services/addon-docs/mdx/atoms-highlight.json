@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-highlight": {
+      "id": "atoms-highlight",
+      "name": "atoms-highlight",
+      "docs": {
+        "atoms-highlight--docs": {
+          "id": "atoms-highlight--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/highlight/src/highlight.mdx",
+          "title": "Atoms/Highlight",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as HighlightStories from './highlight.stories';\n\n<Meta of={HighlightStories} />\n\n<Title />\n\n## Wat het doet\n\nHighlight toont een tekst en markeert daarin elke plek die bij een zoekterm past. De app zoekt en kiest wat er in beeld komt.\n\n## Gebruik\n\n```ts\nimport { Highlight } from 'alef-ui/highlight';\n```\n\n```html\n<alef-highlight [text]=\"rule.text\" [query]=\"query()\" />\n```\n\n## Wanneer gebruik je het\n\n- In een lijst, tabel of tekst met zoekresultaten, om te laten zien waarom iets gevonden is.\n\n## Wanneer niet\n\n- Om zelf een woord te benadrukken: gebruik `strong`.\n- In de lijst van een [Combobox](?path=/docs/molecules-combobox--docs): die laat de treffer al zien.\n\n## Voorbeeld\n\n<Canvas of={HighlightStories.Standard} />\n<Controls of={HighlightStories.Standard} />\n\n## Opties\n\n### Deel van een woord\n\nHoofdletters, accenten en spaties om de zoekterm tellen niet mee. Meer woorden samen zijn één zoekterm: \"boete boek\" vindt alleen die woorden achter elkaar.\n\n<Canvas of={HighlightStories.PartOfWord} />\n\n### In een link of term\n\nZet Highlight in de Link of [Term](?path=/docs/atoms-term--docs). Het gemarkeerde deel verliest zolang de kleur van de soort.\n\n<Canvas of={HighlightStories.InOthers} />\n\n## In de praktijk\n\nToon ook hoeveel er gevonden is, in een element met `role=\"status\"`.\n\n<Canvas of={HighlightStories.Practice} />\n\n## Toegankelijkheid\n\n- Een treffer is een native `mark`. De meeste schermlezers melden dat niet. Het aantal resultaten in een `role=\"status\"` is daarom nodig.\n- De tekst zelf verandert niet: een woord met een markering erin wordt als één woord gelezen.\n\n## Smal en zoom\n\nEen lange treffer breekt af zoals de tekst eromheen.\n\n<Canvas of={HighlightStories.Narrow} />\n\n## Tokens\n\n<Canvas of={HighlightStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Highlight toont een tekst en markeert daarin elke plek die bij een zoekter..."
+        }
+      }
+    }
+  }
+}

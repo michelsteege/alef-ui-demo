@@ -1,0 +1,30 @@
+{
+  "components": {
+    "atoms-skip-link": {
+      "id": "atoms-skip-link",
+      "name": "SkipLink",
+      "path": "./projects/alef-ui/skip-link/src/skip-link.stories.ts",
+      "stories": {
+        "atoms-skip-link--standard": {
+          "id": "atoms-skip-link--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { SkipLink } from './skip-link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SkipLink],\n  template: `<a alef-skip-link></a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoPage(` <a alef-skip-link href=\"#skip-inhoud\" (click)=\"$event.preventDefault()\">Naar de inhoud</a> <p style=\"margin-block-start: var(--basis-space-block-3xl)\">Hier staat het menu. Een toetsenbordgebruiker springt er met de link overheen.</p> <p id=\"skip-inhoud\" tabindex=\"-1\">Hier begint de inhoud.</p> `)` could not be resolved statically.\nIncomplete snippet: `...usage(` <a alef-skip-link href=\"#inhoud\">Naar de inhoud</a> <nav>...</nav> <main id=\"inhoud\" tabindex=\"-1\">...</main> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SkipLink } from './skip-link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SkipLink],\n  template: `<a alef-skip-link></a>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-skip-link--focused": {
+          "id": "atoms-skip-link--focused",
+          "name": "Met focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { SkipLink } from './skip-link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SkipLink],\n  template: `<a alef-skip-link></a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoPage(` <a alef-skip-link href=\"#skip-inhoud\" (click)=\"$event.preventDefault()\">Naar de inhoud</a> <p style=\"margin-block-start: var(--basis-space-block-3xl)\">Hier staat het menu. Een toetsenbordgebruiker springt er met de link overheen.</p> <p id=\"skip-inhoud\" tabindex=\"-1\">Hier begint de inhoud.</p> `)` could not be resolved statically.\nIncomplete snippet: `...usage(` <a alef-skip-link href=\"#inhoud\">Naar de inhoud</a> <nav>...</nav> <main id=\"inhoud\" tabindex=\"-1\">...</main> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { SkipLink } from './skip-link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [SkipLink],\n  template: `<a alef-skip-link></a>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

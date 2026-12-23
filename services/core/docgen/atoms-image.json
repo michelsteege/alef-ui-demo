@@ -1,0 +1,82 @@
+{
+  "components": {
+    "atoms-image": {
+      "id": "atoms-image",
+      "path": "./projects/alef-ui/image/src/image.stories.ts",
+      "name": "Image",
+      "jsDocTags": {},
+      "argTypes": {
+        "fit": {
+          "name": "fit",
+          "description": "What happens when the image has another ratio than its box: `cover` crops, `contain` shows all of it.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "cover",
+              "contain"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefImageFit"
+            },
+            "defaultValue": {
+              "summary": "cover"
+            }
+          }
+        },
+        "ratio": {
+          "name": "ratio",
+          "description": "A fixed ratio of width to height. Without it the image keeps its own ratio.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "16/9",
+              "4/3",
+              "3/2",
+              "1/1"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefImageRatio"
+            },
+            "defaultValue": {}
+          }
+        },
+        "rounded": {
+          "name": "rounded",
+          "description": "Rounded corners from the theme.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ImageInputs = {\n  /**\n   * What happens when the image has another ratio than its box: `cover` crops, `contain` shows all of it.\n   *\n   * @default cover\n   */\n  fit?: AlefImageFit;\n  /** A fixed ratio of width to height. Without it the image keeps its own ratio. */\n  ratio?: AlefImageRatio;\n  /**\n   * Rounded corners from the theme.\n   *\n   * @default false\n   */\n  rounded?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Image",
+        "selector": "img[alef-image]",
+        "standalone": true,
+        "inputs": [
+          "fit",
+          "ratio",
+          "rounded"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

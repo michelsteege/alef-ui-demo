@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-separator": {
+      "id": "atoms-separator",
+      "name": "atoms-separator",
+      "docs": {
+        "atoms-separator--docs": {
+          "id": "atoms-separator--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/separator/src/separator.mdx",
+          "title": "Atoms/Separator",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as SeparatorStories from './separator.stories';\n\n<Meta of={SeparatorStories} />\n\n<Title />\n\n## Wat het doet\n\nEen scheiding is een horizontale lijn tussen twee onderwerpen op een pagina. Het component versterkt het native `hr`-element met de kleur, de dikte en de marges uit het thema.\n\n## Gebruik\n\n```ts\nimport { Separator } from 'alef-ui/separator';\n```\n\n```html\n<hr alef-separator />\n```\n\n## Wanneer gebruik je het\n\n- Om twee inhoudelijk losse onderwerpen van elkaar te scheiden.\n- Wanneer een kop daarvoor te zwaar is.\n\n## Wanneer niet\n\n- Voor ruimte tussen blokken: dat regelt de layout, bijvoorbeeld de stack.\n- Als versiering. Een scheiding heeft betekenis voor een schermlezer.\n- Om een kop te vervangen. Een kop geeft structuur, een scheiding niet.\n\n## Voorbeeld\n\n<Canvas of={SeparatorStories.Standard} />\n\n## Opties\n\nHet component heeft geen opties.\n\n## In de praktijk\n\nZet de scheiding tussen twee delen van een tekst. De ruimte erboven en eronder komt van de marges in het thema, daarom hoeft de aanroeper die niet zelf in te stellen.\n\n## Toegankelijkheid\n\n- Het element is een native `hr`. De rol is separator, zodat een schermlezer de scheiding meldt.\n- De lijn heeft genoeg contrast met de achtergrond, in licht en in donker.\n\n## Smal en zoom\n\nDe lijn loopt over de breedte van zijn ouder en past zich aan, ook bij 320 px en bij 200% zoom.\n\n## Tokens\n\nDe scheiding gebruikt deze tokens. De lijst komt uit de CSS van de scheiding. Zet zo'n variabele op een ouder of op de scheiding om die eigenschap te wijzigen.\n\n<Canvas of={SeparatorStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een scheiding is een horizontale lijn tussen twee onderwerpen op een pagin..."
+        }
+      }
+    }
+  }
+}

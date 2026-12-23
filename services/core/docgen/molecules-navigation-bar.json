@@ -1,0 +1,39 @@
+{
+  "components": {
+    "molecules-navigation-bar": {
+      "id": "molecules-navigation-bar",
+      "path": "./projects/alef-ui/navigation-bar/src/navigation-bar.stories.ts",
+      "name": "NavigationBar",
+      "description": "Enhances a real `<nav>`. The app gives the `aria-label` and a `<ul>` with links.\nWith a `menuLabel` a narrow bar gets a button that shows and hides the lists (a disclosure).",
+      "jsDocTags": {},
+      "argTypes": {
+        "menuLabel": {
+          "name": "menuLabel",
+          "description": "The text of the menu button. Filled: a narrow bar collapses. Empty: the links wrap.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type NavigationBarInputs = {\n  /** The text of the menu button. Filled: a narrow bar collapses. Empty: the links wrap. */\n  menuLabel?: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "NavigationBar",
+        "selector": "nav[alef-navigation-bar]",
+        "standalone": true,
+        "inputs": [
+          "menuLabel"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

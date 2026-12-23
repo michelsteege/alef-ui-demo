@@ -1,0 +1,105 @@
+{
+  "components": {
+    "molecules-steps": {
+      "id": "molecules-steps",
+      "path": "./projects/alef-ui/steps/src/steps.stories.ts",
+      "name": "Steps",
+      "description": "Shows the steps of a form or a process and where the visitor is. It shows only: the content of a step\nand the buttons to the previous and next step belong to the app.",
+      "jsDocTags": {},
+      "argTypes": {
+        "completedLabel": {
+          "name": "completedLabel",
+          "description": "The word a screen reader says for a step that is done, such as \"Klaar\".",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "The `id` of the current step.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The name of the list or navigation, such as \"Voortgang\".",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "steps": {
+          "name": "steps",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly AlefStep[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "stepSelect": {
+          "name": "stepSelect",
+          "description": "A step other than the current one is chosen.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "stepSelect",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "AlefStepSelect"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type StepsInputs = {\n  /** The word a screen reader says for a step that is done, such as \"Klaar\". */\n  completedLabel: string;\n  /** The `id` of the current step. */\n  current?: string;\n  /** The name of the list or navigation, such as \"Voortgang\". */\n  label: string;\n  steps: readonly AlefStep[];\n}\n```\n\n## Outputs\n\n```\nexport type StepsOutputs = {\n  /** A step other than the current one is chosen. */\n  stepSelect: AlefStepSelect;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Steps",
+        "selector": "alef-steps",
+        "standalone": true,
+        "inputs": [
+          "completedLabel",
+          "current",
+          "label",
+          "steps"
+        ],
+        "outputs": [
+          "stepSelect"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

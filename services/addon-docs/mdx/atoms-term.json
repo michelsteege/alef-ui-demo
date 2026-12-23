@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-term": {
+      "id": "atoms-term",
+      "name": "atoms-term",
+      "docs": {
+        "atoms-term--docs": {
+          "id": "atoms-term--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/term/src/term.mdx",
+          "title": "Atoms/Term",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as TermStories from './term.stories';\n\n<Meta of={TermStories} />\n\n<Title />\n\n## Wat het doet\n\nEen term is een naam met een eigen betekenis, zoals een begrip uit een model of een woordenlijst. De kleur laat zien wat voor soort naam het is. De app bepaalt welke soorten er zijn en welke kleur erbij hoort.\n\n## Gebruik\n\n```ts\nimport { Term, type AlefTermColor } from 'alef-ui/term';\n```\n\n```html\n<span alef-term kind=\"Persoon\" color=\"1\">lezer</span>\n```\n\n## Wanneer gebruik je het\n\n- In teksten en tabellen met veel namen van verschillende soorten, waar de lezer het verschil snel moet zien.\n\n## Wanneer niet\n\n- Voor technische tekst, zoals een versie of een adres: gebruik [Code](?path=/docs/atoms-code--docs).\n- Voor de stand van iets, zoals goedgekeurd: gebruik [Status badge](?path=/docs/atoms-status-badge--docs).\n- Om een woord te laten opvallen: gebruik `strong`.\n\n## Voorbeeld\n\n<Canvas of={TermStories.Standard} />\n<Controls of={TermStories.Standard} />\n\n## Opties\n\n### Kleuren\n\nEr zijn zes kleuren. Ze zijn in licht en donker leesbaar en van elkaar te onderscheiden; meer kleuren lijken te veel op elkaar. Zijn er meer soorten, geef dan de belangrijkste een kleur en laat de rest neutraal. Geef een soort in de hele app dezelfde kleur. Kleur 6 is rood en kan op een fout lijken: gebruik hem als laatste.\n\n<Canvas of={TermStories.Colors} />\n\n### Met soort\n\nMet `showKind` staat de soort achter de term. Gebruik dat voor een losse naam, zoals in een kop.\n\n<Canvas of={TermStories.WithKind} />\n\n### Onbekende soort\n\nWeet u niet vooraf welke soorten er zijn? Houd dan in de app een lijst bij van soort en kleur. Een soort zonder kleur wordt neutraal en toont altijd zijn naam. Zo werkt een nieuwe soort meteen, en geeft een kleur nooit een verkeerde betekenis.\n\n<Canvas of={TermStories.Unknown} />\n\n### Als link\n\nZet de term in een Link. Die regelt de onderstreping en de focus.\n\n<Canvas of={TermStories.AsLink} />\n\n## In de praktijk\n\nEen label bij elk woord maakt een tekst onrustig. Geef de lezer daarom een schakelaar die `showKind` op alle termen aanzet, en zet er een [Term legend](?path=/docs/molecules-term-legend--docs) bij.\n\n<Canvas of={TermStories.Practice} />\n\n## Toegankelijkheid\n\n- Kleur is nooit de enige aanwijzing (WCAG 1.4.1). Zorg dat de soort ook in tekst te vinden is: met `showKind`, met een schakelaar die dat aanzet, of met een kolom of groepskop in een tabel. Een legenda alleen is niet genoeg voor wie de kleuren niet onderscheidt.\n- Staat de soort er niet bij, dan hoort een schermlezer hem ook niet.\n- Een term is gewone tekst en geen tabstop.\n- De kleuren hebben genoeg contrast op de achtergrond van de pagina. Zet een term niet op een gekleurd vlak.\n\n## Smal en zoom\n\nEen lange naam en een lange soort breken af binnen hun plek, ook bij 320 px en bij 200% zoom.\n\n<Canvas of={TermStories.Narrow} />\n\n## Tokens\n\nDe kleuren zijn `--alef-term-color-1` tot en met `--alef-term-color-6`. Zet ze op een ouder om ze te wijzigen, en controleer dan zelf het contrast in licht en donker.\n\n<Canvas of={TermStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een term is een naam met een eigen betekenis, zoals een begrip uit een mod..."
+        }
+      }
+    }
+  }
+}

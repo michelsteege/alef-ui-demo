@@ -1,0 +1,75 @@
+{
+  "components": {
+    "atoms-switch": {
+      "id": "atoms-switch",
+      "name": "Switch",
+      "path": "./projects/alef-ui/switch/src/switch.stories.ts",
+      "stories": {
+        "atoms-switch--standard": {
+          "id": "atoms-switch--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `setting('berichten', 'Bericht per e-mail')` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-switch--states": {
+          "id": "atoms-switch--states",
+          "name": "Aan, uit en uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( setting('uit', 'Uit'), setting('aan', 'Aan', 'checked'), setting('vast-uit', 'Uitgeschakeld, uit', 'disabled'), setting('vast-aan', 'Uitgeschakeld, aan', 'disabled checked'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-switch id=\"aan\" checked /> <input type=\"checkbox\" alef-switch id=\"vast\" disabled /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-switch--interaction": {
+          "id": "atoms-switch--interaction",
+          "name": "Bedienen (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``${setting('ltr', 'Links naar rechts')}<div dir=\"rtl\">${setting('rtl', 'Rechts naar links')}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-switch--with-angular-forms": {
+          "id": "atoms-switch--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack, ReactiveFormsModule],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `setting('herinnering', 'Herinnering sturen', '[formControl]=\"control\"')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-switch id=\"herinnering\" [formControl]=\"herinnering\" /> <label alef-form-label type=\"checkbox\" for=\"herinnering\">Herinnering sturen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack, ReactiveFormsModule],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-switch--practice": {
+          "id": "atoms-switch--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"md\"> <fieldset style=\"border: 0; margin: 0; padding: 0\"> <legend style=\"padding: 0; margin-block-end: var(--basis-space-block-md)\">Berichten</legend> <alef-stack gap=\"sm\"> ${setting('email', 'E-mail bij een nieuw bericht', `checked (change)=\"melding = 'Uw keuze is opgeslagen.'\"`)} ${setting('herinner', 'Herinnering voor een betaling', `(change)=\"melding = 'Uw keuze is opgeslagen.'\"`)} </alef-stack> </fieldset> <p role=\"status\" style=\"margin: 0\">{{ melding }}</p> </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <fieldset> <legend>Berichten</legend> <input type=\"checkbox\" alef-switch id=\"email\" (change)=\"save()\" /> <label alef-form-label type=\"checkbox\" for=\"email\">E-mail bij een nieuw bericht</label> … </fieldset> <p role=\"status\">{{ melding() }}</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-switch--narrow": {
+          "id": "atoms-switch--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( setting('smal', 'Stuur mij een herinnering als ik een aanslag nog niet heb betaald'), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-switch--tokens": {
+          "id": "atoms-switch--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(switchCss, { caption: 'Tokens die de CSS van de switch gebruikt', referencedSummary: 'Basis-tokens die de switch gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Switch } from './switch';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Switch, FormLabel, Stack],\n  template: `<input type=checkbox alef-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,20 @@
+{
+  "components": {
+    "molecules-figure": {
+      "id": "molecules-figure",
+      "path": "./projects/alef-ui/figure/src/figure.stories.ts",
+      "name": "Figure",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Figure",
+        "selector": "figure[alef-figure]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

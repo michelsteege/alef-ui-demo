@@ -1,0 +1,66 @@
+{
+  "components": {
+    "atoms-link": {
+      "id": "atoms-link",
+      "name": "Link",
+      "path": "./projects/alef-ui/link/src/link.stories.ts",
+      "stories": {
+        "atoms-link--standard": {
+          "id": "atoms-link--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link href=\"#voorwaarden\">Lees de voorwaarden</a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<a alef-link href=\"/voorwaarden\">Lees de voorwaarden</a>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link href=\"#voorwaarden\">Lees de voorwaarden</a>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-link--focus": {
+          "id": "atoms-link--focus",
+          "name": "Focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link href=\"#voorwaarden\">Lees de voorwaarden</a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<a alef-link href=\"/voorwaarden\">Lees de voorwaarden</a>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link href=\"#voorwaarden\">Lees de voorwaarden</a>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-link--current": {
+          "id": "atoms-link--current",
+          "name": "Huidige pagina",
+          "snippet": "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link href=\"#aangifte\" aria-current=\"page\">Uw aangifte</a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<a alef-link href=\"/aangifte\" aria-current=\"page\">Uw aangifte</a>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link href=\"#aangifte\" aria-current=\"page\">Uw aangifte</a>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-link--in-text": {
+          "id": "atoms-link--in-text",
+          "name": "In een alinea",
+          "snippet": "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `\n    <p alef-paragraph>\n      Lees\n      <a alef-link href=\"#voorwaarden\">de voorwaarden</a>\n      voordat u uw aangifte verstuurt.\n            Meer over\n      <a\n        alef-link\n        href=\"https://www.rijksoverheid.nl\"\n        target=\"_blank\"\n        rel=\"noopener\"\n      >\n        DigiD (opent in een nieuw venster)\n      </a>\n      .\n    </p>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <p alef-paragraph> Lees <a alef-link href=\"/voorwaarden\">de voorwaarden</a> voordat u uw aangifte verstuurt. Meer over <a alef-link href=\"https://www.rijksoverheid.nl\" target=\"_blank\" rel=\"noopener\">DigiD (opent in een nieuw venster)</a>. </p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `\n    <p alef-paragraph>\n      Lees\n      <a alef-link href=\"#voorwaarden\">de voorwaarden</a>\n      voordat u uw aangifte verstuurt.\n            Meer over\n      <a\n        alef-link\n        href=\"https://www.rijksoverheid.nl\"\n        target=\"_blank\"\n        rel=\"noopener\"\n      >\n        DigiD (opent in een nieuw venster)\n      </a>\n      .\n    </p>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-link--narrow": {
+          "id": "atoms-link--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `\n    <div style=\"inline-size: 320px; border: 1px dashed currentColor\">\n      <a\n        alef-link\n        href=\"#x\"\n      >\n        https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/aangifte\n      </a>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<a alef-link href=\"/voorwaarden\">Lees de voorwaarden</a>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `\n    <div style=\"inline-size: 320px; border: 1px dashed currentColor\">\n      <a\n        alef-link\n        href=\"#x\"\n      >\n        https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/aangifte\n      </a>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-link--tokens": {
+          "id": "atoms-link--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link></a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(linkCss, { caption: 'Tokens die de CSS van de link gebruikt', tokenPrefix: linkTokenPrefix, referencedSummary: 'Basis-tokens die de link gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<a alef-link href=\"/voorwaarden\">Lees de voorwaarden</a>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Link } from './link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Link, Paragraph],\n  template: `<a alef-link></a>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

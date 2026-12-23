@@ -1,0 +1,203 @@
+{
+  "components": {
+    "molecules-tree": {
+      "id": "molecules-tree",
+      "name": "Tree",
+      "path": "./projects/alef-ui/tree/src/tree.stories.ts",
+      "stories": {
+        "molecules-tree--standard": {
+          "id": "molecules-tree--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      [label]=\"label\"\n      [loadingLabel]=\"loadingLabel\"\n      [toggleOnClick]=\"toggleOnClick\"\n      [nodes]=\"nodes\"\n      [(selected)]=\"selected\"\n      [(expanded)]=\"expanded\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Regels';\n  loadingLabel = 'Laden';\n  toggleOnClick = false;\n  expandedChange(event: unknown) {}\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `selected`, `expanded` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(selected)]=\"selected\" [(expanded)]=\"expanded\" (activate)=\"open($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      [label]=\"label\"\n      [loadingLabel]=\"loadingLabel\"\n      [toggleOnClick]=\"toggleOnClick\"\n      [nodes]=\"nodes\"\n      [(selected)]=\"selected\"\n      [(expanded)]=\"expanded\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Regels'"
+            },
+            ";\n  loadingLabel = ",
+            {
+              "kind": "field",
+              "arg": "loadingLabel",
+              "text": "'Laden'"
+            },
+            ";\n  toggleOnClick = ",
+            {
+              "kind": "field",
+              "arg": "toggleOnClick",
+              "text": "false"
+            },
+            ";\n  expandedChange(event: unknown) {}\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--toggle-on-click": {
+          "id": "molecules-tree--toggle-on-click",
+          "name": "Openen met een klik op de regel",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      label=\"Regels die met een klik openen\"\n      toggleOnClick\n      [nodes]=\"nodes\"\n      [(expanded)]=\"expanded\"\n    />`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `expanded` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-tree label=\"Regels\" toggleOnClick [nodes]=\"nodes\" [(selected)]=\"selected\" [(expanded)]=\"expanded\" (activate)=\"open($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      label=\"Regels die met een klik openen\"\n      toggleOnClick\n      [nodes]=\"nodes\"\n      [(expanded)]=\"expanded\"\n    />`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--icons-and-marker": {
+          "id": "molecules-tree--icons-and-marker",
+          "name": "Met iconen en markering",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\">\n      <ng-template [alef-tree-icon]=\"nodes\" let-node let-expanded=\"expanded\">\n        @if (!node.children) {\n        <alef-icon size=\"sm\">\n          <svg\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linejoin=\"round\"\n          >\n            <path d=\"M6 3h9l4 4v14H6zM9 11h7M9 15h7\" />\n          </svg>\n        </alef-icon>\n        } @else if (expanded) {\n        <alef-icon size=\"sm\">\n          <svg\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linejoin=\"round\"\n          >\n            <path d=\"M3 19V5h6l2 3h8v3M3 19l3-8h16l-3 8z\" />\n          </svg>\n        </alef-icon>\n        } @else {\n        <alef-icon size=\"sm\">\n          <svg\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linejoin=\"round\"\n          >\n            <path d=\"M3 5h6l2 3h10v11H3z\" />\n          </svg>\n        </alef-icon>\n        }\n      </ng-template>\n      <ng-template [alef-tree-marker]=\"nodes\" let-node>\n        @if (node.changed) {\n        <alef-icon size=\"sm\" label=\"gewijzigd\">\n          <svg viewBox=\"0 0 24 24\" fill=\"currentColor\">\n            <circle cx=\"12\" cy=\"12\" r=\"6\" />\n          </svg>\n        </alef-icon>\n        }\n      </ng-template>\n    </alef-tree>`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `expanded` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-tree label=\"Regels\" [nodes]=\"nodes\"> <ng-template [alef-tree-icon]=\"nodes\" let-node let-expanded=\"expanded\"> <alef-icon size=\"sm\"><svg>…</svg></alef-icon> </ng-template> <ng-template [alef-tree-marker]=\"nodes\" let-node> @if (node.changed) { <alef-icon size=\"sm\" label=\"gewijzigd\"><svg>…</svg></alef-icon> } </ng-template> </alef-tree> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\">\n      <ng-template [alef-tree-icon]=\"nodes\" let-node let-expanded=\"expanded\">\n        @if (!node.children) {\n        <alef-icon size=\"sm\">\n          <svg\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linejoin=\"round\"\n          >\n            <path d=\"M6 3h9l4 4v14H6zM9 11h7M9 15h7\" />\n          </svg>\n        </alef-icon>\n        } @else if (expanded) {\n        <alef-icon size=\"sm\">\n          <svg\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linejoin=\"round\"\n          >\n            <path d=\"M3 19V5h6l2 3h8v3M3 19l3-8h16l-3 8z\" />\n          </svg>\n        </alef-icon>\n        } @else {\n        <alef-icon size=\"sm\">\n          <svg\n            viewBox=\"0 0 24 24\"\n            fill=\"none\"\n            stroke=\"currentColor\"\n            stroke-width=\"2\"\n            stroke-linejoin=\"round\"\n          >\n            <path d=\"M3 5h6l2 3h10v11H3z\" />\n          </svg>\n        </alef-icon>\n        }\n      </ng-template>\n      <ng-template [alef-tree-marker]=\"nodes\" let-node>\n        @if (node.changed) {\n        <alef-icon size=\"sm\" label=\"gewijzigd\">\n          <svg viewBox=\"0 0 24 24\" fill=\"currentColor\">\n            <circle cx=\"12\" cy=\"12\" r=\"6\" />\n          </svg>\n        </alef-icon>\n        }\n      </ng-template>\n    </alef-tree>`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--lazy": {
+          "id": "molecules-tree--lazy",
+          "name": "Laden bij openen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <alef-tree\n        label=\"Regels\"\n        [nodes]=\"nodes()\"\n        loadingLabel=\"Laden\"\n        (loadChildren)=\"load($event)\"\n      />\n      <p alef-paragraph>\n        Aantal keer opgevraagd:\n        <span data-requests>{{ requests() }}</span>\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  loadChildren(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `load`, `requests` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-tree label=\"Regels\" [nodes]=\"nodes\" loadingLabel=\"Laden\" (loadChildren)=\"load($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <alef-tree\n        label=\"Regels\"\n        [nodes]=\"nodes()\"\n        loadingLabel=\"Laden\"\n        (loadChildren)=\"load($event)\"\n      />\n      <p alef-paragraph>\n        Aantal keer opgevraagd:\n        <span data-requests>{{ requests() }}</span>\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  loadChildren(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--keyboard": {
+          "id": "molecules-tree--keyboard",
+          "name": "Toetsenbord",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          appearance=\"secondary\"\n          (click)=\"selected.set('toeslagen')\"\n        >\n          Kies Toeslagen\n        </button>\n      </div>\n      <alef-tree\n        label=\"Regels\"\n        [nodes]=\"nodes()\"\n        [selected]=\"selected()\"\n        (selectedChange)=\"selected.set($event)\"\n        [expanded]=\"expanded()\"\n        (expandedChange)=\"expanded.set($event)\"\n        (activate)=\"activated.set($event.label)\"\n        (keydown.delete)=\"remove($event)\"\n        (keydown.f2)=\"reverse()\"\n        (keydown.escape)=\"expanded.set(open())\"\n      />\n      <p alef-paragraph>\n        Geopend:\n        <span data-activated>{{ activated() }}</span>\n      </p>\n      <p alef-paragraph>\n        Pijltjes, Home, End, *, letters, spatie en Enter. Delete haalt een regel weg, F2 draait de volgorde om, Escape sluit alles.\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `selected`, `nodes`, `expanded`, `activated`, `remove`, `reverse`, `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(selected)]=\"selected\" [(expanded)]=\"expanded\" (activate)=\"open($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          appearance=\"secondary\"\n          (click)=\"selected.set('toeslagen')\"\n        >\n          Kies Toeslagen\n        </button>\n      </div>\n      <alef-tree\n        label=\"Regels\"\n        [nodes]=\"nodes()\"\n        [selected]=\"selected()\"\n        (selectedChange)=\"selected.set($event)\"\n        [expanded]=\"expanded()\"\n        (expandedChange)=\"expanded.set($event)\"\n        (activate)=\"activated.set($event.label)\"\n        (keydown.delete)=\"remove($event)\"\n        (keydown.f2)=\"reverse()\"\n        (keydown.escape)=\"expanded.set(open())\"\n      />\n      <p alef-paragraph>\n        Geopend:\n        <span data-activated>{{ activated() }}</span>\n      </p>\n      <p alef-paragraph>\n        Pijltjes, Home, End, *, letters, spatie en Enter. Delete haalt een regel weg, F2 draait de volgorde om, Escape sluit alles.\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--deep": {
+          "id": "molecules-tree--deep",
+          "name": "Diep en lange labels",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `<alef-tree label=\"Diepe regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\" />`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `expanded` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(`<alef-tree label=\"Regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `<alef-tree label=\"Diepe regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\" />`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--right-to-left": {
+          "id": "molecules-tree--right-to-left",
+          "name": "Rechts naar links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <div dir=\"rtl\">\n      <alef-tree\n        label=\"Regels van rechts naar links\"\n        [nodes]=\"nodes\"\n        [(expanded)]=\"expanded\"\n      />\n    </div>`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `expanded` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <div dir=\"rtl\"> <alef-tree label=\"Regels\" [nodes]=\"nodes\" /> </div> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <div dir=\"rtl\">\n      <alef-tree\n        label=\"Regels van rechts naar links\"\n        [nodes]=\"nodes\"\n        [(expanded)]=\"expanded\"\n      />\n    </div>`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--many": {
+          "id": "molecules-tree--many",
+          "name": "Veel items",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          appearance=\"secondary\"\n          (click)=\"expanded.set(open())\"\n        >\n          Alles sluiten\n        </button>\n      </div>\n      <div style=\"max-block-size: 20rem; overflow: auto\">\n        <alef-tree\n          label=\"Veel regels\"\n          [nodes]=\"nodes\"\n          [expanded]=\"expanded()\"\n          (expandedChange)=\"expanded.set($event)\"\n        />\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `expanded`, `open`, `nodes` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <div style=\"max-block-size: 20rem; overflow: auto\"> <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\" /> </div> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <div>\n        <button\n          alef-button\n          type=\"button\"\n          appearance=\"secondary\"\n          (click)=\"expanded.set(open())\"\n        >\n          Alles sluiten\n        </button>\n      </div>\n      <div style=\"max-block-size: 20rem; overflow: auto\">\n        <alef-tree\n          label=\"Veel regels\"\n          [nodes]=\"nodes\"\n          [expanded]=\"expanded()\"\n          (expandedChange)=\"expanded.set($event)\"\n        />\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  expandedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--practice": {
+          "id": "molecules-tree--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-row gap=\"lg\">\n      <div style=\"flex: 1 1 14rem; min-inline-size: 0\">\n        <alef-tree\n          label=\"Regelverkenner\"\n          [nodes]=\"nodes\"\n          [(expanded)]=\"expanded\"\n          (activate)=\"rule.set($event)\"\n        />\n      </div>\n      <div style=\"flex: 2 1 16rem; min-inline-size: 0\" aria-live=\"polite\">\n        @if (rule(); as rule) {\n        <h2 alef-heading appearance=\"level-4\">{{ rule.label }}</h2>\n        <p alef-paragraph>{{ rule.text ?? 'Deze regel heeft nog geen tekst.' }}</p>\n        } @else {\n        <p alef-paragraph>Kies een regel.</p>\n        }\n      </div>\n    </alef-row>`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `nodes`, `expanded`, `rule` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-row gap=\"lg\"> <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(selected)]=\"selected\" [(expanded)]=\"expanded\" (activate)=\"rule = $event\" /> <div aria-live=\"polite\"> <h2 alef-heading appearance=\"level-4\">{{ rule.label }}</h2> <p alef-paragraph>{{ rule.text }}</p> </div> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-row gap=\"lg\">\n      <div style=\"flex: 1 1 14rem; min-inline-size: 0\">\n        <alef-tree\n          label=\"Regelverkenner\"\n          [nodes]=\"nodes\"\n          [(expanded)]=\"expanded\"\n          (activate)=\"rule.set($event)\"\n        />\n      </div>\n      <div style=\"flex: 2 1 16rem; min-inline-size: 0\" aria-live=\"polite\">\n        @if (rule(); as rule) {\n        <h2 alef-heading appearance=\"level-4\">{{ rule.label }}</h2>\n        <p alef-paragraph>{{ rule.text ?? 'Deze regel heeft nog geen tekst.' }}</p>\n        } @else {\n        <p alef-paragraph>Kies een regel.</p>\n        }\n      </div>\n    </alef-row>`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--narrow": {
+          "id": "molecules-tree--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      [label]=\"'Regels'\"\n      [loadingLabel]=\"'Laden'\"\n      [toggleOnClick]=\"false\"\n      (activate)=\"activate($event)\"\n      (expandedChange)=\"expandedChange($event)\"\n      (loadChildren)=\"loadChildren($event)\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n  loadChildren(event: unknown) {}\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-tree label=\"Smalle regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\"> <ng-template alef-tree-icon><alef-icon size=\"sm\">${ruleIcon}</alef-icon></ng-template> <ng-template alef-tree-marker><alef-icon size=\"sm\" label=\"gewijzigd\">${dot}</alef-icon></ng-template> </alef-tree>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-tree label=\"Regels\" [nodes]=\"nodes\" [(expanded)]=\"expanded\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Regels'"
+            },
+            "\"\n      [loadingLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "loadingLabel",
+              "text": "'Laden'"
+            },
+            "\"\n      [toggleOnClick]=\"",
+            {
+              "kind": "bind",
+              "arg": "toggleOnClick",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "expanded",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "nodes",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "selected",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (activate)=\"activate($event)\"\n      (expandedChange)=\"expandedChange($event)\"\n      (loadChildren)=\"loadChildren($event)\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n  loadChildren(event: unknown) {}\n  selectedChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-tree--tokens": {
+          "id": "molecules-tree--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      [label]=\"'Regels'\"\n      [loadingLabel]=\"'Laden'\"\n      [toggleOnClick]=\"false\"\n      (activate)=\"activate($event)\"\n      (expandedChange)=\"expandedChange($event)\"\n      (loadChildren)=\"loadChildren($event)\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n  loadChildren(event: unknown) {}\n  selectedChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(treeCss, { caption: 'Tokens die de CSS van de tree gebruikt' }))` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-tree label=\"Regels\" [nodes]=\"nodes\" [(selected)]=\"selected\" [(expanded)]=\"expanded\" (activate)=\"open($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tree } from './tree';\nimport { AlefTreeIcon, AlefTreeMarker } from './tree-templates';\nimport { Button } from '../../button/src/button';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tree, AlefTreeIcon, AlefTreeMarker, Button, Heading, Icon, Paragraph, Row, Stack],\n  template: `\n    <alef-tree\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Regels'"
+            },
+            "\"\n      [loadingLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "loadingLabel",
+              "text": "'Laden'"
+            },
+            "\"\n      [toggleOnClick]=\"",
+            {
+              "kind": "bind",
+              "arg": "toggleOnClick",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "expanded",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "nodes",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "selected",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (activate)=\"activate($event)\"\n      (expandedChange)=\"expandedChange($event)\"\n      (loadChildren)=\"loadChildren($event)\"\n      (selectedChange)=\"selectedChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  activate(event: unknown) {}\n  expandedChange(event: unknown) {}\n  loadChildren(event: unknown) {}\n  selectedChange(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

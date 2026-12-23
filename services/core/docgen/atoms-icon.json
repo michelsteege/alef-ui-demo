@@ -1,0 +1,84 @@
+{
+  "components": {
+    "atoms-icon": {
+      "id": "atoms-icon",
+      "path": "./projects/alef-ui/icon/src/icon.stories.ts",
+      "name": "Icon",
+      "description": "A box for one icon: a built-in one by `name`, or an svg, an img or an element of an icon font as content.\nWithout a `label` the icon is decoration and hidden from a screen reader.",
+      "jsDocTags": {},
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The text alternative. Only for an icon that says something the text next to it does not.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "A built-in icon. Leave it out to give your own icon as content.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "close",
+              "menu",
+              "chevron-down",
+              "chevron-up",
+              "copy",
+              "check"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefIconName"
+            },
+            "defaultValue": {}
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg",
+              "xl"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefIconSize"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type IconInputs = {\n  /** The text alternative. Only for an icon that says something the text next to it does not. */\n  label?: string;\n  /** A built-in icon. Leave it out to give your own icon as content. */\n  name?: AlefIconName;\n  /** @default md */\n  size?: AlefIconSize;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Icon",
+        "selector": "alef-icon",
+        "standalone": true,
+        "inputs": [
+          "label",
+          "name",
+          "size"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

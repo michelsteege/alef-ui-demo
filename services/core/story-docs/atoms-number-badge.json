@@ -1,0 +1,72 @@
+{
+  "components": {
+    "atoms-number-badge": {
+      "id": "atoms-number-badge",
+      "name": "NumberBadge",
+      "path": "./projects/alef-ui/number-badge/src/number-badge.stories.ts",
+      "stories": {
+        "atoms-number-badge--standard": {
+          "id": "atoms-number-badge--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `<alef-number-badge [value]=\"value\" [label]=\"label\" />`,\n})\nexport class DemoComponent {\n  value = 3;\n  label = '3 nieuwe berichten';\n}",
+          "warning": "Incomplete snippet: `...usage(`<alef-number-badge [value]=\"3\" label=\"3 nieuwe berichten\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `<alef-number-badge [value]=\"value\" [label]=\"label\" />`,\n})\nexport class DemoComponent {\n  value = ",
+            {
+              "kind": "field",
+              "arg": "value",
+              "text": "3"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'3 nieuwe berichten'"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-number-badge--practice": {
+          "id": "atoms-number-badge--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `\n    <a alef-link href=\"/berichten\">\n      Berichten\n      <alef-number-badge [value]=\"3\" label=\"3 nieuwe berichten\" />\n    </a>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <a alef-link href=\"/berichten\"> Berichten <alef-number-badge [value]=\"3\" label=\"3 nieuwe berichten\" /> </a> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `\n    <a alef-link href=\"/berichten\">\n      Berichten\n      <alef-number-badge [value]=\"3\" label=\"3 nieuwe berichten\" />\n    </a>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-number-badge--large": {
+          "id": "atoms-number-badge--large",
+          "name": "Groot getal",
+          "snippet": "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `<alef-number-badge [value]=\"1280\" label=\"1280 nieuwe berichten\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<alef-number-badge [value]=\"1280\" label=\"1280 nieuwe berichten\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `<alef-number-badge [value]=\"1280\" label=\"1280 nieuwe berichten\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-number-badge--tokens": {
+          "id": "atoms-number-badge--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `<alef-number-badge [value]=\"3\" [label]=\"'3 nieuwe berichten'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(badgeCss, { caption: 'Tokens die de CSS van het getalbadge gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het getalbadge gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-number-badge [value]=\"3\" label=\"3 nieuwe berichten\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NumberBadge } from './number-badge';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NumberBadge, Link],\n  template: `<alef-number-badge [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "3"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'3 nieuwe berichten'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

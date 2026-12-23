@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-filter-bar": {
+      "id": "molecules-filter-bar",
+      "name": "molecules-filter-bar",
+      "docs": {
+        "molecules-filter-bar--docs": {
+          "id": "molecules-filter-bar--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/filter-bar/src/filter-bar.mdx",
+          "title": "Molecules/Filter bar",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as FilterBarStories from './filter-bar.stories';\n\n<Meta of={FilterBarStories} />\n\n<Title />\n\n## Wat het doet\n\nDe filterbalk zet een zoekveld, filters en knoppen op één lijn, boven de tabel of lijst waar ze bij horen. De app levert de velden en filtert zelf.\n\n## Gebruik\n\n```ts\nimport { FilterBar } from 'alef-ui/filter-bar';\n```\n\n```html\n<form alef-filter-bar role=\"search\" aria-label=\"Uitleningen\">\n  <alef-form-field label=\"Zoek op titel\">\n    <input alef-textbox type=\"search\" />\n  </alef-form-field>\n  <div alef-filter-bar-actions>\n    <button alef-button type=\"button\" appearance=\"secondary\">Wissen</button>\n  </div>\n</form>\n```\n\nZet knoppen, een schakelaar of een link in `alef-filter-bar-actions`. Die staan aan het einde van de rij.\n\n## Wanneer gebruik je het\n\n- Boven een tabel of lijst die de bezoeker doorzoekt of filtert. Zet ze samen in een [Card](?path=/docs/molecules-card--docs) met `padding=\"lg\"`, dan is te zien wat bij elkaar hoort.\n\n## Wanneer niet\n\n- Bij een formulier met gegevens: zet de velden onder elkaar in een [Stack](?path=/docs/layout-stack--docs).\n\n## Voorbeeld\n\n<Canvas of={FilterBarStories.Standard} />\n\n## Toegankelijkheid\n\n- De balk heeft zelf geen rol. Zoekt hij, gebruik dan `<form role=\"search\">` met een naam.\n- Elk veld houdt zijn zichtbare label. Meld het aantal resultaten in een element met `role=\"status\"`.\n\n## Smal en zoom\n\nPassen de velden niet naast elkaar, dan lopen ze door op de volgende regel.\n\n<Canvas of={FilterBarStories.Narrow} />\n\n## Tokens\n\n<Canvas of={FilterBarStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet De filterbalk zet een zoekveld, filters en knoppen op één lijn, boven de t..."
+        }
+      }
+    }
+  }
+}

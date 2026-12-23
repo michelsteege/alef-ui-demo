@@ -1,0 +1,21 @@
+{
+  "components": {
+    "molecules-filter-bar": {
+      "id": "molecules-filter-bar",
+      "path": "./projects/alef-ui/filter-bar/src/filter-bar.stories.ts",
+      "name": "FilterBar",
+      "description": "A row of fields that search or filter what is below it. The app chooses the element, such as\n`<form role=\"search\">` or `<div>`. `[alef-filter-bar-actions]` is for buttons, at the end of the row.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "FilterBar",
+        "selector": "[alef-filter-bar]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

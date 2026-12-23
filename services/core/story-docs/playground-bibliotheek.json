@@ -1,0 +1,57 @@
+{
+  "components": {
+    "playground-bibliotheek": {
+      "id": "playground-bibliotheek",
+      "name": "Playground",
+      "path": "./projects/alef-ui/src/playground.stories.ts",
+      "stories": {
+        "playground-bibliotheek--app": {
+          "id": "playground-bibliotheek--app",
+          "name": "App",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}",
+          "warning": "Playground is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(`<alef-shell>…</alef-shell>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "playground-bibliotheek--loans-test": {
+          "id": "playground-bibliotheek--loans-test",
+          "name": "Test: uitleningen",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}",
+          "warning": "Playground is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(`<alef-shell>…</alef-shell>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "playground-bibliotheek--header-test": {
+          "id": "playground-bibliotheek--header-test",
+          "name": "Test: header en naar boven",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}",
+          "warning": "Playground is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(`<alef-shell>…</alef-shell>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "playground-bibliotheek--model-test": {
+          "id": "playground-bibliotheek--model-test",
+          "name": "Test: model",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}",
+          "warning": "Playground is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(`<alef-shell>…</alef-shell>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "playground-bibliotheek--request-test": {
+          "id": "playground-bibliotheek--request-test",
+          "name": "Test: aanvraag",
+          "snippet": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}",
+          "warning": "Playground is declared in the story file, so the snippet references it without importing it.\nIncomplete snippet: `...usage(`<alef-shell>…</alef-shell>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Playground],\n  template: `<alef-playground />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

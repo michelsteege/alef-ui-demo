@@ -1,0 +1,55 @@
+{
+  "components": {
+    "molecules-menu": {
+      "id": "molecules-menu",
+      "path": "./projects/alef-ui/menu/src/menu.stories.ts",
+      "name": "Menu",
+      "description": "A list of actions in the top layer, opened by `alef-menu-trigger` or `alef-context-menu`. The keys are\nthose of the WAI-ARIA menu pattern. There are no submenus.",
+      "jsDocTags": {},
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the menu, such as \"Acties\". The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "close": {
+          "name": "close",
+          "description": "Closes the menu. The focus goes back to the opener, unless it is somewhere else by now.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type MenuInputs = {\n  /** The accessible name of the menu, such as \"Acties\". The text comes from the app. */\n  label: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Menu",
+        "selector": "alef-menu",
+        "standalone": true,
+        "inputs": [
+          "label"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

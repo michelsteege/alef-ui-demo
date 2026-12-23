@@ -1,0 +1,1472 @@
+{
+  "v": 1,
+  "components": {
+    "playground-bibliotheek": {
+      "id": "playground-bibliotheek",
+      "name": "Playground",
+      "description": "Een kleine app van een verzonnen bibliotheek, om het hele design system samen te zien.",
+      "docgen": {
+        "$ref": "../services/core/docgen/playground-bibliotheek.json#/components/playground-bibliotheek"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/playground-bibliotheek.json#/components/playground-bibliotheek"
+      }
+    },
+    "tokens-kleur": {
+      "id": "tokens-kleur",
+      "name": "tokens-kleur",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-kleur.json#/components/tokens-kleur"
+      },
+      "docs": {
+        "tokens-kleur--docs": {
+          "id": "tokens-kleur--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/tokens-kleur.json#/components/tokens-kleur/docs/tokens-kleur--docs"
+          },
+          "summary": "Kleur loopt in drie lagen: **palet** → **rollen** → **component**. Het palet zijn de ruwe ..."
+        }
+      }
+    },
+    "tokens-typografie": {
+      "id": "tokens-typografie",
+      "name": "tokens-typografie",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-typografie.json#/components/tokens-typografie"
+      }
+    },
+    "tokens-afstand-en-maat": {
+      "id": "tokens-afstand-en-maat",
+      "name": "tokens-afstand-en-maat",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-afstand-en-maat.json#/components/tokens-afstand-en-maat"
+      }
+    },
+    "tokens-radius-en-schaduw": {
+      "id": "tokens-radius-en-schaduw",
+      "name": "tokens-radius-en-schaduw",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-radius-en-schaduw.json#/components/tokens-radius-en-schaduw"
+      }
+    },
+    "tokens-alle-tokens": {
+      "id": "tokens-alle-tokens",
+      "name": "tokens-alle-tokens",
+      "stories": {
+        "$ref": "../services/core/story-docs/tokens-alle-tokens.json#/components/tokens-alle-tokens"
+      }
+    },
+    "atoms-button": {
+      "id": "atoms-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-button.json#/components/atoms-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-button.json#/components/atoms-button"
+      },
+      "docs": {
+        "atoms-button--docs": {
+          "id": "atoms-button--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-button.json#/components/atoms-button/docs/atoms-button--docs"
+          },
+          "summary": "## Wat het doet Een knop voert een actie uit. De aanroeper levert het label via de inhoud ..."
+        }
+      }
+    },
+    "atoms-checkbox": {
+      "id": "atoms-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-checkbox.json#/components/atoms-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-checkbox.json#/components/atoms-checkbox"
+      },
+      "docs": {
+        "atoms-checkbox--docs": {
+          "id": "atoms-checkbox--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-checkbox.json#/components/atoms-checkbox/docs/atoms-checkbox--docs"
+          },
+          "summary": "## Wat het doet Een checkbox laat de bezoeker een keuze aan- of uitzetten, zoals \"Ik wil d..."
+        }
+      }
+    },
+    "atoms-code": {
+      "id": "atoms-code",
+      "name": "Code",
+      "description": "A short piece of technical text, such as a name in a system, a version or an address.",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-code.json#/components/atoms-code"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-code.json#/components/atoms-code"
+      },
+      "docs": {
+        "atoms-code--docs": {
+          "id": "atoms-code--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-code.json#/components/atoms-code/docs/atoms-code--docs"
+          },
+          "summary": "## Wat het doet Code toont een korte technische tekst, zoals een systeemnaam, een versie o..."
+        }
+      }
+    },
+    "atoms-file-input": {
+      "id": "atoms-file-input",
+      "name": "FileInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-file-input.json#/components/atoms-file-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-file-input.json#/components/atoms-file-input"
+      },
+      "docs": {
+        "atoms-file-input--docs": {
+          "id": "atoms-file-input--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-file-input.json#/components/atoms-file-input/docs/atoms-file-input--docs"
+          },
+          "summary": "## Wat het doet Met de bestandskiezer (File input) kiest de bezoeker een of meer bestanden..."
+        }
+      }
+    },
+    "atoms-form-label": {
+      "id": "atoms-form-label",
+      "name": "FormLabel",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-form-label.json#/components/atoms-form-label"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-form-label.json#/components/atoms-form-label"
+      },
+      "docs": {
+        "atoms-form-label--docs": {
+          "id": "atoms-form-label--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-form-label.json#/components/atoms-form-label/docs/atoms-form-label--docs"
+          },
+          "summary": "## Wat het doet Een formulierlabel geeft een veld zijn naam. Het component versterkt het n..."
+        }
+      }
+    },
+    "atoms-heading": {
+      "id": "atoms-heading",
+      "name": "Heading",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-heading.json#/components/atoms-heading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-heading.json#/components/atoms-heading"
+      },
+      "docs": {
+        "atoms-heading--docs": {
+          "id": "atoms-heading--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-heading.json#/components/atoms-heading/docs/atoms-heading--docs"
+          },
+          "summary": "## Wat het doet Een kop geeft een pagina of een sectie een titel. De aanroeper kiest het n..."
+        }
+      }
+    },
+    "atoms-highlight": {
+      "id": "atoms-highlight",
+      "name": "Highlight",
+      "description": "A text in which every place that matches a search is marked.",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-highlight.json#/components/atoms-highlight"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-highlight.json#/components/atoms-highlight"
+      },
+      "docs": {
+        "atoms-highlight--docs": {
+          "id": "atoms-highlight--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-highlight.json#/components/atoms-highlight/docs/atoms-highlight--docs"
+          },
+          "summary": "## Wat het doet Highlight toont een tekst en markeert daarin elke plek die bij een zoekter..."
+        }
+      }
+    },
+    "atoms-icon": {
+      "id": "atoms-icon",
+      "name": "Icon",
+      "description": "A box for one icon: a built-in one by `name`, or an svg, an img or an element of an icon font as content.\nWithout a `label` the icon is decoration and hidden from a screen reader.",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-icon.json#/components/atoms-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-icon.json#/components/atoms-icon"
+      },
+      "docs": {
+        "atoms-icon--docs": {
+          "id": "atoms-icon--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-icon.json#/components/atoms-icon/docs/atoms-icon--docs"
+          },
+          "summary": "## Wat het doet Icon is een vierkant vak voor één icoon. Het vak regelt de maat en zegt te..."
+        }
+      }
+    },
+    "atoms-image": {
+      "id": "atoms-image",
+      "name": "Image",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-image.json#/components/atoms-image"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-image.json#/components/atoms-image"
+      },
+      "docs": {
+        "atoms-image--docs": {
+          "id": "atoms-image--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-image.json#/components/atoms-image/docs/atoms-image--docs"
+          },
+          "summary": "## Wat het doet Image versterkt de gewone ``. De afbeelding wordt nooit breder dan zijn co..."
+        }
+      }
+    },
+    "atoms-link": {
+      "id": "atoms-link",
+      "name": "Link",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-link.json#/components/atoms-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-link.json#/components/atoms-link"
+      },
+      "docs": {
+        "atoms-link--docs": {
+          "id": "atoms-link--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-link.json#/components/atoms-link/docs/atoms-link--docs"
+          },
+          "summary": "## Wat het doet Een link brengt de bezoeker naar een andere pagina of een andere plek op d..."
+        }
+      }
+    },
+    "atoms-loading-indicator": {
+      "id": "atoms-loading-indicator",
+      "name": "LoadingIndicator",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-loading-indicator.json#/components/atoms-loading-indicator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-loading-indicator.json#/components/atoms-loading-indicator"
+      },
+      "docs": {
+        "atoms-loading-indicator--docs": {
+          "id": "atoms-loading-indicator--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-loading-indicator.json#/components/atoms-loading-indicator/docs/atoms-loading-indicator--docs"
+          },
+          "summary": "## Wat het doet Een draaiende boog die laat zien dat iets bezig is, zonder dat bekend is h..."
+        }
+      }
+    },
+    "atoms-number-badge": {
+      "id": "atoms-number-badge",
+      "name": "NumberBadge",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-number-badge.json#/components/atoms-number-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-number-badge.json#/components/atoms-number-badge"
+      },
+      "docs": {
+        "atoms-number-badge--docs": {
+          "id": "atoms-number-badge--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-number-badge.json#/components/atoms-number-badge/docs/atoms-number-badge--docs"
+          },
+          "summary": "## Wat het doet Een getalbadge toont een klein getal, zoals het aantal ongelezen berichten..."
+        }
+      }
+    },
+    "atoms-ordered-list": {
+      "id": "atoms-ordered-list",
+      "name": "OrderedList",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-ordered-list.json#/components/atoms-ordered-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-ordered-list.json#/components/atoms-ordered-list"
+      },
+      "docs": {
+        "atoms-ordered-list--docs": {
+          "id": "atoms-ordered-list--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-ordered-list.json#/components/atoms-ordered-list/docs/atoms-ordered-list--docs"
+          },
+          "summary": "## Wat het doet Een genummerde lijst toont punten in een vaste volgorde. Het component ver..."
+        }
+      }
+    },
+    "atoms-paragraph": {
+      "id": "atoms-paragraph",
+      "name": "Paragraph",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-paragraph.json#/components/atoms-paragraph"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-paragraph.json#/components/atoms-paragraph"
+      },
+      "docs": {
+        "atoms-paragraph--docs": {
+          "id": "atoms-paragraph--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-paragraph.json#/components/atoms-paragraph/docs/atoms-paragraph--docs"
+          },
+          "summary": "## Wat het doet Een alinea toont lopende tekst. Het component versterkt een native `p` met..."
+        }
+      }
+    },
+    "atoms-progress": {
+      "id": "atoms-progress",
+      "name": "Progress",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-progress.json#/components/atoms-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-progress.json#/components/atoms-progress"
+      },
+      "docs": {
+        "atoms-progress--docs": {
+          "id": "atoms-progress--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-progress.json#/components/atoms-progress/docs/atoms-progress--docs"
+          },
+          "summary": "## Wat het doet Een balk die laat zien hoever iets is. Het is de native ``, met in elke br..."
+        }
+      }
+    },
+    "atoms-radio-button": {
+      "id": "atoms-radio-button",
+      "name": "RadioButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-radio-button.json#/components/atoms-radio-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-radio-button.json#/components/atoms-radio-button"
+      },
+      "docs": {
+        "atoms-radio-button--docs": {
+          "id": "atoms-radio-button--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-radio-button.json#/components/atoms-radio-button/docs/atoms-radio-button--docs"
+          },
+          "summary": "## Wat het doet Een radio button laat de bezoeker precies één optie kiezen uit een kleine ..."
+        }
+      }
+    },
+    "atoms-select": {
+      "id": "atoms-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-select.json#/components/atoms-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-select.json#/components/atoms-select"
+      },
+      "docs": {
+        "atoms-select--docs": {
+          "id": "atoms-select--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-select.json#/components/atoms-select/docs/atoms-select--docs"
+          },
+          "summary": "## Wat het doet Een keuzelijst laat de bezoeker één optie kiezen uit een lijst die pas bij..."
+        }
+      }
+    },
+    "atoms-separator": {
+      "id": "atoms-separator",
+      "name": "Separator",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-separator.json#/components/atoms-separator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-separator.json#/components/atoms-separator"
+      },
+      "docs": {
+        "atoms-separator--docs": {
+          "id": "atoms-separator--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-separator.json#/components/atoms-separator/docs/atoms-separator--docs"
+          },
+          "summary": "## Wat het doet Een scheiding is een horizontale lijn tussen twee onderwerpen op een pagin..."
+        }
+      }
+    },
+    "atoms-skeleton": {
+      "id": "atoms-skeleton",
+      "name": "Skeleton",
+      "description": "A surface in the place of content that is still loading. It is decoration: the app marks the region with\n`aria-busy` and announces the loading with a Loading indicator or a `role=\"status\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-skeleton.json#/components/atoms-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-skeleton.json#/components/atoms-skeleton"
+      },
+      "docs": {
+        "atoms-skeleton--docs": {
+          "id": "atoms-skeleton--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-skeleton.json#/components/atoms-skeleton/docs/atoms-skeleton--docs"
+          },
+          "summary": "## Wat het doet Een skeleton is een rustig vlak op de plek van inhoud die nog laadt. Het l..."
+        }
+      }
+    },
+    "atoms-skip-link": {
+      "id": "atoms-skip-link",
+      "name": "SkipLink",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-skip-link.json#/components/atoms-skip-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-skip-link.json#/components/atoms-skip-link"
+      },
+      "docs": {
+        "atoms-skip-link--docs": {
+          "id": "atoms-skip-link--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-skip-link.json#/components/atoms-skip-link/docs/atoms-skip-link--docs"
+          },
+          "summary": "## Wat het doet De skiplink laat een toetsenbordgebruiker het menu en de kop van een pagin..."
+        }
+      }
+    },
+    "atoms-voorbeeld": {
+      "id": "atoms-voorbeeld",
+      "name": "atoms-voorbeeld",
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-voorbeeld.json#/components/atoms-voorbeeld"
+      }
+    },
+    "atoms-status-badge": {
+      "id": "atoms-status-badge",
+      "name": "StatusBadge",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-status-badge.json#/components/atoms-status-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-status-badge.json#/components/atoms-status-badge"
+      },
+      "docs": {
+        "atoms-status-badge--docs": {
+          "id": "atoms-status-badge--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-status-badge.json#/components/atoms-status-badge/docs/atoms-status-badge--docs"
+          },
+          "summary": "## Wat het doet Een statusbadge toont in een paar woorden de stand van iets, zoals een aan..."
+        }
+      }
+    },
+    "atoms-switch": {
+      "id": "atoms-switch",
+      "name": "Switch",
+      "description": "A setting that is on or off and works at once. It stays a real checkbox, so forms and the space bar\nwork without extra code. The role tells a screen reader that it is a switch.",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-switch.json#/components/atoms-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-switch.json#/components/atoms-switch"
+      },
+      "docs": {
+        "atoms-switch--docs": {
+          "id": "atoms-switch--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-switch.json#/components/atoms-switch/docs/atoms-switch--docs"
+          },
+          "summary": "## Wat het doet Een switch zet een instelling aan of uit, en dat werkt meteen. Het compone..."
+        }
+      }
+    },
+    "atoms-term": {
+      "id": "atoms-term",
+      "name": "Term",
+      "description": "A name with a meaning of its own, coloured by its kind. For a link, put it inside `a[alef-link]`.\nWithout a color the kind is always written out: then nothing else tells it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-term.json#/components/atoms-term"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-term.json#/components/atoms-term"
+      },
+      "docs": {
+        "atoms-term--docs": {
+          "id": "atoms-term--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-term.json#/components/atoms-term/docs/atoms-term--docs"
+          },
+          "summary": "## Wat het doet Een term is een naam met een eigen betekenis, zoals een begrip uit een mod..."
+        }
+      }
+    },
+    "atoms-textarea": {
+      "id": "atoms-textarea",
+      "name": "Textarea",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-textarea.json#/components/atoms-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-textarea.json#/components/atoms-textarea"
+      },
+      "docs": {
+        "atoms-textarea--docs": {
+          "id": "atoms-textarea--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-textarea.json#/components/atoms-textarea/docs/atoms-textarea--docs"
+          },
+          "summary": "## Wat het doet Een tekstvlak laat de bezoeker een langere tekst invullen, over meerdere r..."
+        }
+      }
+    },
+    "atoms-textbox": {
+      "id": "atoms-textbox",
+      "name": "Textbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-textbox.json#/components/atoms-textbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-textbox.json#/components/atoms-textbox"
+      },
+      "docs": {
+        "atoms-textbox--docs": {
+          "id": "atoms-textbox--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-textbox.json#/components/atoms-textbox/docs/atoms-textbox--docs"
+          },
+          "summary": "## Wat het doet Een tekstveld laat de bezoeker één regel tekst invullen, zoals een naam, e..."
+        }
+      }
+    },
+    "atoms-tooltip": {
+      "id": "atoms-tooltip",
+      "name": "atoms-tooltip",
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-tooltip.json#/components/atoms-tooltip"
+      },
+      "docs": {
+        "atoms-tooltip--docs": {
+          "id": "atoms-tooltip--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-tooltip.json#/components/atoms-tooltip/docs/atoms-tooltip--docs"
+          },
+          "summary": "## Wat het doet Een tooltip is een korte tekst in een ballon bij een knop, link of veld. H..."
+        }
+      }
+    },
+    "atoms-unordered-list": {
+      "id": "atoms-unordered-list",
+      "name": "UnorderedList",
+      "docgen": {
+        "$ref": "../services/core/docgen/atoms-unordered-list.json#/components/atoms-unordered-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/atoms-unordered-list.json#/components/atoms-unordered-list"
+      },
+      "docs": {
+        "atoms-unordered-list--docs": {
+          "id": "atoms-unordered-list--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/atoms-unordered-list.json#/components/atoms-unordered-list/docs/atoms-unordered-list--docs"
+          },
+          "summary": "## Wat het doet Een lijst met opsommingstekens toont punten waarvan de volgorde er niet to..."
+        }
+      }
+    },
+    "layout-container": {
+      "id": "layout-container",
+      "name": "Container",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-container.json#/components/layout-container"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-container.json#/components/layout-container"
+      },
+      "docs": {
+        "layout-container--docs": {
+          "id": "layout-container--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-container.json#/components/layout-container/docs/layout-container--docs"
+          },
+          "summary": "## Wat het doet Container begrenst de inhoud op de maximale paginabreedte, `--basis-page-m..."
+        }
+      }
+    },
+    "layout-grid": {
+      "id": "layout-grid",
+      "name": "Grid",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-grid.json#/components/layout-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-grid.json#/components/layout-grid"
+      },
+      "docs": {
+        "layout-grid--docs": {
+          "id": "layout-grid--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-grid.json#/components/layout-grid/docs/layout-grid--docs"
+          },
+          "summary": "## Wat het doet Grid zet zijn kinderen in gelijke kolommen. `columns` is het maximum aanta..."
+        }
+      }
+    },
+    "layout-row": {
+      "id": "layout-row",
+      "name": "Row",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-row.json#/components/layout-row"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-row.json#/components/layout-row"
+      },
+      "docs": {
+        "layout-row--docs": {
+          "id": "layout-row--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-row.json#/components/layout-row/docs/layout-row--docs"
+          },
+          "summary": "## Wat het doet Row zet zijn kinderen naast elkaar, met een vaste afstand ertussen. Passen..."
+        }
+      }
+    },
+    "layout-sidebar": {
+      "id": "layout-sidebar",
+      "name": "Sidebar",
+      "description": "A page with a column at the start (`[alef-sidebar-start]`), at the end (`[alef-sidebar-end]`), or\nboth. The page scrolls, and with `sticky` the columns stay in view. With a label, a column that does not\nfit beside the content starts closed behind a button with that text.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-sidebar.json#/components/layout-sidebar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-sidebar.json#/components/layout-sidebar"
+      },
+      "docs": {
+        "layout-sidebar--docs": {
+          "id": "layout-sidebar--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-sidebar.json#/components/layout-sidebar/docs/layout-sidebar--docs"
+          },
+          "summary": "## Wat het doet Sidebar zet een kolom links, rechts of aan beide kanten van de inhoud. De ..."
+        }
+      }
+    },
+    "layout-split-panel": {
+      "id": "layout-split-panel",
+      "name": "SplitPanel",
+      "description": "Two panes with a movable divider, after the WAI-ARIA window splitter pattern. The app owns `size`:\na container that is too small only limits what is shown, only the user sets a new size.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-split-panel.json#/components/layout-split-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-split-panel.json#/components/layout-split-panel"
+      },
+      "docs": {
+        "layout-split-panel--docs": {
+          "id": "layout-split-panel--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-split-panel.json#/components/layout-split-panel/docs/layout-split-panel--docs"
+          },
+          "summary": "## Wat het doet Een split panel zet twee vlakken naast elkaar of onder elkaar, met een ran..."
+        }
+      }
+    },
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "Stack",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-stack.json#/components/layout-stack"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-stack.json#/components/layout-stack"
+      },
+      "docs": {
+        "layout-stack--docs": {
+          "id": "layout-stack--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/layout-stack.json#/components/layout-stack/docs/layout-stack--docs"
+          },
+          "summary": "## Wat het doet Stack zet zijn kinderen onder elkaar, met een vaste afstand ertussen. De a..."
+        }
+      }
+    },
+    "molecules-accordion": {
+      "id": "molecules-accordion",
+      "name": "Accordion",
+      "description": "Enhances one native `<details>`. The app writes the `<summary>` and the content of the panel.\nOpening, closing, the `open` attribute, the `toggle` event and the `name` group are native.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-accordion.json#/components/molecules-accordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-accordion.json#/components/molecules-accordion"
+      },
+      "docs": {
+        "molecules-accordion--docs": {
+          "id": "molecules-accordion--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-accordion.json#/components/molecules-accordion/docs/molecules-accordion--docs"
+          },
+          "summary": "## Wat het doet Een accordion is een titel die je open en dicht klapt, met de inhoud erond..."
+        }
+      }
+    },
+    "molecules-alert": {
+      "id": "molecules-alert",
+      "name": "Alert",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-alert.json#/components/molecules-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-alert.json#/components/molecules-alert"
+      },
+      "docs": {
+        "molecules-alert--docs": {
+          "id": "molecules-alert--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-alert.json#/components/molecules-alert/docs/molecules-alert--docs"
+          },
+          "summary": "## Wat het doet Een alert is een melding in een licht gekleurd blok, met een icoon dat bij..."
+        }
+      }
+    },
+    "molecules-breadcrumb": {
+      "id": "molecules-breadcrumb",
+      "name": "Breadcrumb",
+      "description": "Enhances a real `<nav>`. The app gives the `aria-label` and an `<ol>` with the path.\nThe last crumb is the current page: a link or a `<span>` with `aria-current=\"page\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-breadcrumb.json#/components/molecules-breadcrumb"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-breadcrumb.json#/components/molecules-breadcrumb"
+      },
+      "docs": {
+        "molecules-breadcrumb--docs": {
+          "id": "molecules-breadcrumb--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-breadcrumb.json#/components/molecules-breadcrumb/docs/molecules-breadcrumb--docs"
+          },
+          "summary": "## Wat het doet Het kruimelpad laat zien waar een pagina in de site staat, met links naar ..."
+        }
+      }
+    },
+    "molecules-button-group": {
+      "id": "molecules-button-group",
+      "name": "ButtonGroup",
+      "description": "Buttons next to each other, or attached to each other. It is only style: every button keeps its own\nTab stop and the app handles the clicks.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-button-group.json#/components/molecules-button-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-button-group.json#/components/molecules-button-group"
+      },
+      "docs": {
+        "molecules-button-group--docs": {
+          "id": "molecules-button-group--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-button-group.json#/components/molecules-button-group/docs/molecules-button-group--docs"
+          },
+          "summary": "## Wat het doet Een button group zet een aantal knoppen naast elkaar, met ruimte ertussen ..."
+        }
+      }
+    },
+    "molecules-card": {
+      "id": "molecules-card",
+      "name": "Card",
+      "description": "A surface for one subject. The app chooses the element, such as `article`, `section`, `div` or `li`.\nAll parts are optional. The template fixes their order (media, header, content, footer), so the\nreading order is the visual order.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-card.json#/components/molecules-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-card.json#/components/molecules-card"
+      },
+      "docs": {
+        "molecules-card--docs": {
+          "id": "molecules-card--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-card.json#/components/molecules-card/docs/molecules-card--docs"
+          },
+          "summary": "## Wat het doet Een card is een vlak voor één onderwerp, met een afbeelding, een header, i..."
+        }
+      }
+    },
+    "molecules-combobox": {
+      "id": "molecules-combobox",
+      "name": "Combobox",
+      "description": "A text field with a list of suggestions, after the WAI-ARIA pattern \"editable combobox with list\nautocomplete\". The focus stays in the field. Only a choice from the list gives a `value`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-combobox.json#/components/molecules-combobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-combobox.json#/components/molecules-combobox"
+      },
+      "docs": {
+        "molecules-combobox--docs": {
+          "id": "molecules-combobox--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-combobox.json#/components/molecules-combobox/docs/molecules-combobox--docs"
+          },
+          "summary": "## Wat het doet Een combobox is een tekstveld met een lijst van suggesties. De bezoeker ty..."
+        }
+      }
+    },
+    "molecules-data-summary": {
+      "id": "molecules-data-summary",
+      "name": "DataSummary",
+      "description": "A list of labels and values, such as the data a user checks before sending. The app writes real\n`dl`, `div`, `dt` and `dd` elements. The component only styles them.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-data-summary.json#/components/molecules-data-summary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-data-summary.json#/components/molecules-data-summary"
+      },
+      "docs": {
+        "molecules-data-summary--docs": {
+          "id": "molecules-data-summary--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-data-summary.json#/components/molecules-data-summary/docs/molecules-data-summary--docs"
+          },
+          "summary": "## Wat het doet De data summary is een lijst van gegevens: een label met een of meer waard..."
+        }
+      }
+    },
+    "molecules-date-input": {
+      "id": "molecules-date-input",
+      "name": "DateInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-date-input.json#/components/molecules-date-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-date-input.json#/components/molecules-date-input"
+      },
+      "docs": {
+        "molecules-date-input--docs": {
+          "id": "molecules-date-input--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-date-input.json#/components/molecules-date-input/docs/molecules-date-input--docs"
+          },
+          "summary": "## Wat het doet Een date input vraagt een datum in drie tekstvelden: dag, maand en jaar, i..."
+        }
+      }
+    },
+    "molecules-empty-state": {
+      "id": "molecules-empty-state",
+      "name": "EmptyState",
+      "description": "Says that there is nothing to show, and what the visitor can do now. The app gives the heading, the text\nand the actions. No role: the app decides whether this is announced.\nThe template fixes the order (icon, content, actions), so the reading order is the visual order.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-empty-state.json#/components/molecules-empty-state"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-empty-state.json#/components/molecules-empty-state"
+      },
+      "docs": {
+        "molecules-empty-state--docs": {
+          "id": "molecules-empty-state--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-empty-state.json#/components/molecules-empty-state/docs/molecules-empty-state--docs"
+          },
+          "summary": "## Wat het doet Een empty state vertelt dat er niets te tonen is, waarom, en wat de bezoek..."
+        }
+      }
+    },
+    "molecules-fieldset": {
+      "id": "molecules-fieldset",
+      "name": "Fieldset",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-fieldset.json#/components/molecules-fieldset"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-fieldset.json#/components/molecules-fieldset"
+      },
+      "docs": {
+        "molecules-fieldset--docs": {
+          "id": "molecules-fieldset--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-fieldset.json#/components/molecules-fieldset/docs/molecules-fieldset--docs"
+          },
+          "summary": "## Wat het doet Een fieldset zet een groep bij elkaar horende keuzes onder een vraag: een ..."
+        }
+      }
+    },
+    "molecules-figure": {
+      "id": "molecules-figure",
+      "name": "Figure",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-figure.json#/components/molecules-figure"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-figure.json#/components/molecules-figure"
+      },
+      "docs": {
+        "molecules-figure--docs": {
+          "id": "molecules-figure--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-figure.json#/components/molecules-figure/docs/molecules-figure--docs"
+          },
+          "summary": "## Wat het doet Figure zet een afbeelding, tabel of grafiek met een bijschrift bij elkaar...."
+        }
+      }
+    },
+    "molecules-file-list": {
+      "id": "molecules-file-list",
+      "name": "FileList",
+      "description": "The chosen or sent files under a File input. The app keeps the list, this component shows it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-file-list.json#/components/molecules-file-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-file-list.json#/components/molecules-file-list"
+      },
+      "docs": {
+        "molecules-file-list--docs": {
+          "id": "molecules-file-list--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-file-list.json#/components/molecules-file-list/docs/molecules-file-list--docs"
+          },
+          "summary": "## Wat het doet De lijst met gekozen of verstuurde bestanden onder een File input. Per bes..."
+        }
+      }
+    },
+    "molecules-filter-bar": {
+      "id": "molecules-filter-bar",
+      "name": "FilterBar",
+      "description": "A row of fields that search or filter what is below it. The app chooses the element, such as\n`<form role=\"search\">` or `<div>`. `[alef-filter-bar-actions]` is for buttons, at the end of the row.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-filter-bar.json#/components/molecules-filter-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-filter-bar.json#/components/molecules-filter-bar"
+      },
+      "docs": {
+        "molecules-filter-bar--docs": {
+          "id": "molecules-filter-bar--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-filter-bar.json#/components/molecules-filter-bar/docs/molecules-filter-bar--docs"
+          },
+          "summary": "## Wat het doet De filterbalk zet een zoekveld, filters en knoppen op één lijn, boven de t..."
+        }
+      }
+    },
+    "molecules-form-field": {
+      "id": "molecules-form-field",
+      "name": "FormField",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-form-field.json#/components/molecules-form-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-form-field.json#/components/molecules-form-field"
+      },
+      "docs": {
+        "molecules-form-field--docs": {
+          "id": "molecules-form-field--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-form-field.json#/components/molecules-form-field/docs/molecules-form-field--docs"
+          },
+          "summary": "## Wat het doet Een formulierveld zet een label, een hint, een foutmelding en een veld bij..."
+        }
+      }
+    },
+    "molecules-menu": {
+      "id": "molecules-menu",
+      "name": "Menu",
+      "description": "A list of actions in the top layer, opened by `alef-menu-trigger` or `alef-context-menu`. The keys are\nthose of the WAI-ARIA menu pattern. There are no submenus.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-menu.json#/components/molecules-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-menu.json#/components/molecules-menu"
+      },
+      "docs": {
+        "molecules-menu--docs": {
+          "id": "molecules-menu--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-menu.json#/components/molecules-menu/docs/molecules-menu--docs"
+          },
+          "summary": "## Wat het doet Menu toont een lijst acties bovenop de pagina, onder een knop of als conte..."
+        }
+      }
+    },
+    "molecules-navigation-bar": {
+      "id": "molecules-navigation-bar",
+      "name": "NavigationBar",
+      "description": "Enhances a real `<nav>`. The app gives the `aria-label` and a `<ul>` with links.\nWith a `menuLabel` a narrow bar gets a button that shows and hides the lists (a disclosure).",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-navigation-bar.json#/components/molecules-navigation-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-navigation-bar.json#/components/molecules-navigation-bar"
+      },
+      "docs": {
+        "molecules-navigation-bar--docs": {
+          "id": "molecules-navigation-bar--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-navigation-bar.json#/components/molecules-navigation-bar/docs/molecules-navigation-bar--docs"
+          },
+          "summary": "## Wat het doet De navigatiebalk is een horizontale rij links naar de onderdelen van een s..."
+        }
+      }
+    },
+    "molecules-pagination": {
+      "id": "molecules-pagination",
+      "name": "Pagination",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-pagination.json#/components/molecules-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-pagination.json#/components/molecules-pagination"
+      },
+      "docs": {
+        "molecules-pagination--docs": {
+          "id": "molecules-pagination--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-pagination.json#/components/molecules-pagination/docs/molecules-pagination--docs"
+          },
+          "summary": "## Wat het doet Paginering verdeelt een lange lijst of tabel over pagina's. De bezoeker zi..."
+        }
+      }
+    },
+    "molecules-popover": {
+      "id": "molecules-popover",
+      "name": "Popover",
+      "description": "A small panel next to its button, for content of any kind. The rest of the page stays usable. Put it\nright after the button, so the focus moves on to what follows the button.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-popover.json#/components/molecules-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-popover.json#/components/molecules-popover"
+      },
+      "docs": {
+        "molecules-popover--docs": {
+          "id": "molecules-popover--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-popover.json#/components/molecules-popover/docs/molecules-popover--docs"
+          },
+          "summary": "## Wat het doet Een popover is een klein paneel bij een knop, met vrije inhoud zoals uitle..."
+        }
+      }
+    },
+    "molecules-section": {
+      "id": "molecules-section",
+      "name": "Section",
+      "description": "A heading with indented content. Sections go inside each other, so the depth shows the structure.\nOn `details` the section opens and closes: that behaviour is native.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-section.json#/components/molecules-section"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-section.json#/components/molecules-section"
+      },
+      "docs": {
+        "molecules-section--docs": {
+          "id": "molecules-section--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-section.json#/components/molecules-section/docs/molecules-section--docs"
+          },
+          "summary": "## Wat het doet Een sectie is een kop met ingesprongen inhoud. Secties mogen in elkaar: de..."
+        }
+      }
+    },
+    "molecules-voorbeeld": {
+      "id": "molecules-voorbeeld",
+      "name": "molecules-voorbeeld",
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-voorbeeld.json#/components/molecules-voorbeeld"
+      }
+    },
+    "molecules-steps": {
+      "id": "molecules-steps",
+      "name": "Steps",
+      "description": "Shows the steps of a form or a process and where the visitor is. It shows only: the content of a step\nand the buttons to the previous and next step belong to the app.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-steps.json#/components/molecules-steps"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-steps.json#/components/molecules-steps"
+      },
+      "docs": {
+        "molecules-steps--docs": {
+          "id": "molecules-steps--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-steps.json#/components/molecules-steps/docs/molecules-steps--docs"
+          },
+          "summary": "## Wat het doet Steps laat de stappen van een formulier of proces zien: welke klaar zijn, ..."
+        }
+      }
+    },
+    "molecules-table-of-contents": {
+      "id": "molecules-table-of-contents",
+      "name": "TableOfContents",
+      "description": "Links to the parts of this page. The part that is being read is marked, also while scrolling.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-table-of-contents.json#/components/molecules-table-of-contents"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-table-of-contents.json#/components/molecules-table-of-contents"
+      },
+      "docs": {
+        "molecules-table-of-contents--docs": {
+          "id": "molecules-table-of-contents--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-table-of-contents.json#/components/molecules-table-of-contents/docs/molecules-table-of-contents--docs"
+          },
+          "summary": "## Wat het doet De inhoudsopgave toont links naar de onderdelen van deze pagina. Het onder..."
+        }
+      }
+    },
+    "molecules-table": {
+      "id": "molecules-table",
+      "name": "Table",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-table.json#/components/molecules-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-table.json#/components/molecules-table"
+      },
+      "docs": {
+        "molecules-table--docs": {
+          "id": "molecules-table--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-table.json#/components/molecules-table/docs/molecules-table--docs"
+          },
+          "summary": "## Wat het doet Een tabel toont gegevens in rijen en kolommen. Het versterkt een echte ``:..."
+        }
+      }
+    },
+    "molecules-tabs": {
+      "id": "molecules-tabs",
+      "name": "Tabs",
+      "description": "Tabs after the WAI-ARIA tabs pattern: a list of tabs with one panel shown.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-tabs.json#/components/molecules-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-tabs.json#/components/molecules-tabs"
+      },
+      "docs": {
+        "molecules-tabs--docs": {
+          "id": "molecules-tabs--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-tabs.json#/components/molecules-tabs/docs/molecules-tabs--docs"
+          },
+          "summary": "## Wat het doet Tabs toont een rij tabbladen met daaronder de inhoud van één tabblad. De a..."
+        }
+      }
+    },
+    "molecules-term-legend": {
+      "id": "molecules-term-legend",
+      "name": "TermLegend",
+      "description": "Tells which colour belongs to which kind of term. Give it only the kinds that are on the page.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-term-legend.json#/components/molecules-term-legend"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-term-legend.json#/components/molecules-term-legend"
+      },
+      "docs": {
+        "molecules-term-legend--docs": {
+          "id": "molecules-term-legend--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-term-legend.json#/components/molecules-term-legend/docs/molecules-term-legend--docs"
+          },
+          "summary": "## Wat het doet De legenda vertelt welke kleur bij welke soort [Term](?path=/docs/atoms-te..."
+        }
+      }
+    },
+    "molecules-tree": {
+      "id": "molecules-tree",
+      "name": "Tree",
+      "description": "A tree view with single selection, after the WAI-ARIA tree view pattern. The focus moves apart from\nthe selection. The visible lines are one flat list, so the tree can be virtualized later.",
+      "docgen": {
+        "$ref": "../services/core/docgen/molecules-tree.json#/components/molecules-tree"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/molecules-tree.json#/components/molecules-tree"
+      },
+      "docs": {
+        "molecules-tree--docs": {
+          "id": "molecules-tree--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/molecules-tree.json#/components/molecules-tree/docs/molecules-tree--docs"
+          },
+          "summary": "## Wat het doet Een tree is een boom van takken en regels, zoals de verkenner van een code..."
+        }
+      }
+    },
+    "organisms-dialog": {
+      "id": "organisms-dialog",
+      "name": "Dialog",
+      "description": "A modal window on a native `<dialog>`: the browser keeps the focus inside, closes it with Escape and\nmakes the rest of the page unusable. The CSS locks the scroll of the page while a dialog is open.",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-dialog.json#/components/organisms-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-dialog.json#/components/organisms-dialog"
+      },
+      "docs": {
+        "organisms-dialog--docs": {
+          "id": "organisms-dialog--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/organisms-dialog.json#/components/organisms-dialog/docs/organisms-dialog--docs"
+          },
+          "summary": "## Wat het doet Een dialog is een venster over de pagina heen, in het midden of als paneel..."
+        }
+      }
+    },
+    "organisms-error-summary": {
+      "id": "organisms-error-summary",
+      "name": "ErrorSummary",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-error-summary.json#/components/organisms-error-summary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-error-summary.json#/components/organisms-error-summary"
+      },
+      "docs": {
+        "organisms-error-summary--docs": {
+          "id": "organisms-error-summary--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/organisms-error-summary.json#/components/organisms-error-summary/docs/organisms-error-summary--docs"
+          },
+          "summary": "## Wat het doet De error summary is een samenvatting boven een formulier van wat er nog ni..."
+        }
+      }
+    },
+    "organisms-page-footer": {
+      "id": "organisms-page-footer",
+      "name": "PageFooter",
+      "description": "Enhances a real `<footer>`. The app gives the columns (`[alef-page-footer-column]`) and the bottom\nline (`[alef-page-footer-bottom]`). `alef-page-footer-column=\"end\"` puts the last\ncolumn at the end of the row. Lists of links get `alef-page-footer-links`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-page-footer.json#/components/organisms-page-footer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-page-footer.json#/components/organisms-page-footer"
+      },
+      "docs": {
+        "organisms-page-footer--docs": {
+          "id": "organisms-page-footer--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/organisms-page-footer.json#/components/organisms-page-footer/docs/organisms-page-footer--docs"
+          },
+          "summary": "## Wat het doet De page footer is de onderkant van een pagina: kolommen met links, en een ..."
+        }
+      }
+    },
+    "organisms-page-header": {
+      "id": "organisms-page-header",
+      "name": "PageHeader",
+      "description": "Enhances a real `<header>`. The app gives the logo and, below it, for example the navigation bar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-page-header.json#/components/organisms-page-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-page-header.json#/components/organisms-page-header"
+      },
+      "docs": {
+        "organisms-page-header--docs": {
+          "id": "organisms-page-header--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/organisms-page-header.json#/components/organisms-page-header/docs/organisms-page-header--docs"
+          },
+          "summary": "## Wat het doet De page header is de bovenkant van een pagina: een logo met daarnaast bijv..."
+        }
+      }
+    },
+    "organisms-combinaties": {
+      "id": "organisms-combinaties",
+      "name": "DemoCombinations",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-combinaties.json#/components/organisms-combinaties"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-combinaties.json#/components/organisms-combinaties"
+      }
+    },
+    "organisms-model": {
+      "id": "organisms-model",
+      "name": "DemoModel",
+      "description": "Een model om te lezen. De inhoud is verzonnen.",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-model.json#/components/organisms-model"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-model.json#/components/organisms-model"
+      }
+    },
+    "organisms-voorbeeld": {
+      "id": "organisms-voorbeeld",
+      "name": "organisms-voorbeeld",
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-voorbeeld.json#/components/organisms-voorbeeld"
+      }
+    },
+    "organisms-toast": {
+      "id": "organisms-toast",
+      "name": "ToastRegion",
+      "description": "Shows the toasts of `Toasts`. Put it once in the app. It never takes the focus: it only moves the\nfocus on when the toast that has it disappears.",
+      "docgen": {
+        "$ref": "../services/core/docgen/organisms-toast.json#/components/organisms-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/organisms-toast.json#/components/organisms-toast"
+      },
+      "docs": {
+        "organisms-toast--docs": {
+          "id": "organisms-toast--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/organisms-toast.json#/components/organisms-toast/docs/organisms-toast--docs"
+          },
+          "summary": "## Wat het doet Een toast is een korte melding onder in het venster, zoals \"Uw keuze is op..."
+        }
+      }
+    },
+    "templates-shell": {
+      "id": "templates-shell",
+      "name": "Shell",
+      "docgen": {
+        "$ref": "../services/core/docgen/templates-shell.json#/components/templates-shell"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/templates-shell.json#/components/templates-shell"
+      },
+      "docs": {
+        "templates-shell--docs": {
+          "id": "templates-shell--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/templates-shell.json#/components/templates-shell/docs/templates-shell--docs"
+          },
+          "summary": "## Wat het doet Shell is het skelet van een pagina. Het kent vijf plekken: header, menu (`..."
+        }
+      }
+    },
+    "hulpmiddelen-kopiëren": {
+      "id": "hulpmiddelen-kopiëren",
+      "name": "hulpmiddelen-kopiëren",
+      "stories": {
+        "$ref": "../services/core/story-docs/id-d83e14ca4d3a092d.json#/components/hulpmiddelen-kopiëren"
+      },
+      "docs": {
+        "hulpmiddelen-kopiëren--docs": {
+          "id": "hulpmiddelen-kopiëren--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/id-d83e14ca4d3a092d.json#/components/hulpmiddelen-kopiëren/docs/hulpmiddelen-kopiëren--docs"
+          },
+          "summary": "## Wat het doet Met `alef-copy` zet een knop een tekst op het klembord. Het is geen eigen ..."
+        }
+      }
+    },
+    "hulpmiddelen-scrollen": {
+      "id": "hulpmiddelen-scrollen",
+      "name": "hulpmiddelen-scrollen",
+      "stories": {
+        "$ref": "../services/core/story-docs/hulpmiddelen-scrollen.json#/components/hulpmiddelen-scrollen"
+      },
+      "docs": {
+        "hulpmiddelen-scrollen--docs": {
+          "id": "hulpmiddelen-scrollen--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hulpmiddelen-scrollen.json#/components/hulpmiddelen-scrollen/docs/hulpmiddelen-scrollen--docs"
+          },
+          "summary": "## Wat het doet Met `alef-scroll-to` scrolt een link rustig naar een plek op dezelfde pagi..."
+        }
+      }
+    },
+    "hulpmiddelen-sneltoetsen": {
+      "id": "hulpmiddelen-sneltoetsen",
+      "name": "hulpmiddelen-sneltoetsen",
+      "stories": {
+        "$ref": "../services/core/story-docs/hulpmiddelen-sneltoetsen.json#/components/hulpmiddelen-sneltoetsen"
+      },
+      "docs": {
+        "hulpmiddelen-sneltoetsen--docs": {
+          "id": "hulpmiddelen-sneltoetsen--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hulpmiddelen-sneltoetsen.json#/components/hulpmiddelen-sneltoetsen/docs/hulpmiddelen-sneltoetsen--docs"
+          },
+          "summary": "## Wat het doet Met `alef-shortcut` krijgt een knop of link een sneltoets: de toetsen indr..."
+        }
+      }
+    },
+    "storybook-demo-kit": {
+      "id": "storybook-demo-kit",
+      "name": "storybook-demo-kit",
+      "stories": {
+        "$ref": "../services/core/story-docs/storybook-demo-kit.json#/components/storybook-demo-kit"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "angular-component-meta",
+    "durationMs": 0
+  }
+}

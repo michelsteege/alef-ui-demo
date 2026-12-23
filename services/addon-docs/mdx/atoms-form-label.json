@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-form-label": {
+      "id": "atoms-form-label",
+      "name": "atoms-form-label",
+      "docs": {
+        "atoms-form-label--docs": {
+          "id": "atoms-form-label--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/form-label/src/form-label.mdx",
+          "title": "Atoms/Form label",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as FormLabelStories from './form-label.stories';\n\n<Meta of={FormLabelStories} />\n\n<Title />\n\n## Wat het doet\n\nEen formulierlabel geeft een veld zijn naam. Het component versterkt het native `label`-element met het lettertype, het gewicht en de kleur uit het thema. Het label van een vinkje of keuzerondje is lichter dan het label van een tekstveld.\n\n## Gebruik\n\n```ts\nimport { FormLabel } from 'alef-ui/form-label';\n```\n\n```html\n<label alef-form-label for=\"naam\">Naam</label>\n<input id=\"naam\" name=\"naam\" />\n\n<input type=\"checkbox\" id=\"nieuwsbrief\" name=\"nieuwsbrief\" />\n<label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label>\n```\n\n## Wanneer gebruik je het\n\n- Bij elk veld van een formulier: een tekstveld, een tekstvlak, een keuzelijst, een vinkje of een keuzerondje.\n- Met `type=\"checkbox\"` of `type=\"radio\"` als het label naast het vinkje of keuzerondje staat.\n\n## Wanneer niet\n\n- Voor de titel van een groep velden, zoals een groep keuzerondjes: gebruik een `fieldset` met een `legend`.\n- Voor tekst die niets met een veld te maken heeft: gebruik een alinea (Paragraph).\n\n## Voorbeeld\n\n<Canvas of={FormLabelStories.Standard} />\n<Controls of={FormLabelStories.Standard} />\n\n## Opties\n\n### Bij checkbox of radio\n\nMet `type=\"checkbox\"` of `type=\"radio\"` krijgt het label het gewicht en de kleur van het label naast een vinkje of keuzerondje. In dit voorbeeld staan nog gewone, onopgemaakte invoerelementen. De opgemaakte Checkbox en Radio button komen als eigen component.\n\n<Canvas of={FormLabelStories.WithChoice} />\n\n## In de praktijk\n\nHet label staat bij het veld in de voorbeelden van het tekstveld: zie Atoms/Textbox, onder In de praktijk.\n\n## Toegankelijkheid\n\n- Het element is een native `label`. Koppel het met `for` aan het `id` van het veld, of zet het veld in het label. Dan geeft het label het veld zijn toegankelijke naam.\n- Een label dat goed gekoppeld is, is ook klikbaar. Bij een vinkje of keuzerondje telt het label mee als doel van WCAG 2.5.8, zodat het klikgebied groter is dan het vinkje zelf.\n- Laat de tekst zeggen wat er ingevuld moet worden. Een placeholder is geen vervanger voor een label.\n- Een label van een uitgeschakeld veld krijgt de kleur voor uitgeschakeld.\n\n## Smal en zoom\n\nEen lang label breekt af op meerdere regels. Bij 320 px en bij 200% zoom loopt er niets over en komt er geen horizontale scrollbalk.\n\n<Canvas of={FormLabelStories.Narrow} />\n\n## Tokens\n\nHet label gebruikt deze tokens. De lijst komt uit de CSS van het component. Zet zo'n variabele op een ouder of op het label om die eigenschap te wijzigen.\n\n<Canvas of={FormLabelStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een formulierlabel geeft een veld zijn naam. Het component versterkt het n..."
+        }
+      }
+    }
+  }
+}

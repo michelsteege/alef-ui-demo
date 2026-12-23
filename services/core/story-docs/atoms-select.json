@@ -1,0 +1,102 @@
+{
+  "components": {
+    "atoms-select": {
+      "id": "atoms-select",
+      "name": "Select",
+      "path": "./projects/alef-ui/select/src/select.stories.ts",
+      "stories": {
+        "atoms-select--standard": {
+          "id": "atoms-select--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"land\">Land</label>', `<select alef-select id=\"land\" name=\"land\" autocomplete=\"country\">${options}</select>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" autocomplete=\"country\"> <option value=\"\">Kies een land</option> <option value=\"nl\">Nederland</option> <option value=\"be\">België</option> <option value=\"de\">Duitsland</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--border-contrast": {
+          "id": "atoms-select--border-contrast",
+          "name": "Contrast van de rand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"land\">Land</label>', `<select alef-select id=\"land\" name=\"land\" autocomplete=\"country\">${options}</select>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" autocomplete=\"country\"> <option value=\"nl\">Nederland</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--focus": {
+          "id": "atoms-select--focus",
+          "name": "Focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"land\">Land</label>', `<select alef-select id=\"land\" name=\"land\" autocomplete=\"country\">${options}</select>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" autocomplete=\"country\"> <option value=\"\">Kies een land</option> <option value=\"nl\">Nederland</option> <option value=\"be\">België</option> <option value=\"de\">Duitsland</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--with-optgroup": {
+          "id": "atoms-select--with-optgroup",
+          "name": "Met groepen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"provincie\">Provincie</label>', '<select alef-select id=\"provincie\" name=\"provincie\"><option value=\"\">Kies een provincie</option><optgroup label=\"Noord\"><option value=\"gr\">Groningen</option><option value=\"fr\">Friesland</option></optgroup><optgroup label=\"West\"><option value=\"nh\">Noord-Holland</option><option value=\"zh\">Zuid-Holland</option></optgroup></select>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"provincie\">Provincie</label> <select alef-select id=\"provincie\" name=\"provincie\"> <option value=\"\">Kies een provincie</option> <optgroup label=\"Noord\"> <option value=\"gr\">Groningen</option> <option value=\"fr\">Friesland</option> </optgroup> <optgroup label=\"West\"> <option value=\"nh\">Noord-Holland</option> <option value=\"zh\">Zuid-Holland</option> </optgroup> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--disabled": {
+          "id": "atoms-select--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"land\">Land</label>', '<select alef-select id=\"land\" name=\"land\" disabled><option value=\"nl\">Nederland</option></select>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" disabled> <option value=\"nl\">Nederland</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--invalid": {
+          "id": "atoms-select--invalid",
+          "name": "Ongeldig",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"land\">Land</label>', `<select alef-select id=\"land\" name=\"land\" aria-invalid=\"true\" aria-describedby=\"land-fout\">${options}</select>`, { error: '<p id=\"land-fout\" style=\"margin: 0\">Kies een land.</p>' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" aria-invalid=\"true\" aria-describedby=\"land-fout\"> <option value=\"\">Kies een land</option> <option value=\"nl\">Nederland</option> </select> <p id=\"land-fout\">Kies een land.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--with-angular-forms": {
+          "id": "atoms-select--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack, ReactiveFormsModule],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"land\">Land</label>', `<select alef-select id=\"land\" [formControl]=\"land\">${options}</select>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" [formControl]=\"land\"> <option value=\"\">Kies een land</option> <option value=\"nl\">Nederland</option> <option value=\"be\">België</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack, ReactiveFormsModule],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--practice": {
+          "id": "atoms-select--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<form style=\"margin: 0\">${demoFields( demoField( '<label alef-form-label for=\"land\">Land</label>', `<select alef-select id=\"land\" name=\"land\" autocomplete=\"country\">${options}</select>`, ), demoField( '<label alef-form-label for=\"reden\">Reden van uw bezwaar</label>', '<select alef-select id=\"reden\" name=\"reden\"><option value=\"\">Kies een reden</option><option value=\"hoogte\">De hoogte van de aanslag</option><option value=\"gegevens\">Onjuiste gegevens</option></select>', ), )}</form>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <form> <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" autocomplete=\"country\"> <option value=\"\">Kies een land</option> <option value=\"nl\">Nederland</option> <option value=\"be\">België</option> </select> <label alef-form-label for=\"reden\">Reden van uw bezwaar</label> <select alef-select id=\"reden\" name=\"reden\"> <option value=\"\">Kies een reden</option> <option value=\"hoogte\">De hoogte van de aanslag</option> <option value=\"gegevens\">Onjuiste gegevens</option> </select> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--narrow": {
+          "id": "atoms-select--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\">${demoField( '<label alef-form-label for=\"reden\">Reden van uw bezwaar</label>', '<select alef-select id=\"reden\" name=\"reden\"><option value=\"gegevens\">Onjuiste gegevens in mijn aangifte of in de aanslag</option></select>', )}</div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"reden\">Reden van uw bezwaar</label> <select alef-select id=\"reden\" name=\"reden\"> <option value=\"gegevens\">Onjuiste gegevens in mijn aangifte of in de aanslag</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-select--tokens": {
+          "id": "atoms-select--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(selectCss, { caption: 'Tokens die de CSS van de keuzelijst gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de keuzelijst gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"land\">Land</label> <select alef-select id=\"land\" name=\"land\" autocomplete=\"country\"> <option value=\"\">Kies een land</option> <option value=\"nl\">Nederland</option> <option value=\"be\">België</option> <option value=\"de\">Duitsland</option> </select> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Select } from './select';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Select, FormLabel, Stack],\n  template: `<select alef-select></select>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

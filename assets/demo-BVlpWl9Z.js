@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Cn6zMrT5.js";function init_demo(){return(init_demo=e((()=>{})))()}export{init_demo as t};

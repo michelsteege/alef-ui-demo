@@ -1,0 +1,204 @@
+{
+  "components": {
+    "atoms-textbox": {
+      "id": "atoms-textbox",
+      "name": "Textbox",
+      "path": "./projects/alef-ui/textbox/src/textbox.stories.ts",
+      "stories": {
+        "atoms-textbox--standard": {
+          "id": "atoms-textbox--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"naam\">Naam</label>', '<input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" [chars]=\"chars\" />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--border-contrast": {
+          "id": "atoms-textbox--border-contrast",
+          "name": "Contrast van de rand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"naam\">Naam</label>', '<input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" [chars]=\"chars\" />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--focus": {
+          "id": "atoms-textbox--focus",
+          "name": "Focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"naam\">Naam</label>', '<input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" [chars]=\"chars\" />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--chars": {
+          "id": "atoms-textbox--chars",
+          "name": "Breedte in tekens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( charsStory(2, 'Voorletters', 'voorletters', 'off'), charsStory(3, 'Toevoeging', 'toevoeging', 'off'), charsStory(4, 'Huisnummer', 'huisnummer', 'off'), charsStory(5, 'Postcode (4 cijfers en 2 letters)', 'postcode', 'postal-code'), charsStory(10, 'Geboortedatum', 'geboortedatum', 'bday'), charsStory(20, 'Telefoonnummer', 'telefoon', 'tel'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"huisnummer\">Huisnummer</label> <input alef-textbox id=\"huisnummer\" name=\"huisnummer\" chars=\"5\" /> <label alef-form-label for=\"postcode\">Postcode</label> <input alef-textbox id=\"postcode\" name=\"postcode\" autocomplete=\"postal-code\" chars=\"10\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--placeholder": {
+          "id": "atoms-textbox--placeholder",
+          "name": "Placeholder",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"mail\">E-mailadres</label>', '<input alef-textbox id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" placeholder=\"naam@voorbeeld.nl\" />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"mail\">E-mailadres</label> <input alef-textbox id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" placeholder=\"naam@voorbeeld.nl\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--read-only": {
+          "id": "atoms-textbox--read-only",
+          "name": "Alleen-lezen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"aangiftenummer\">Uw aangiftenummer</label>', '<input alef-textbox id=\"aangiftenummer\" name=\"aangiftenummer\" value=\"2026-0481-7732\" readonly />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bsn\">Uw aangiftenummer</label> <input alef-textbox id=\"bsn\" name=\"aangiftenummer\" value=\"2026-0481-7732\" readonly /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--disabled": {
+          "id": "atoms-textbox--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"werkgever\">Werkgever</label>', '<input alef-textbox id=\"werkgever\" name=\"werkgever\" value=\"Voorbeeld B.V.\" disabled />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"werkgever\">Werkgever</label> <input alef-textbox id=\"werkgever\" name=\"werkgever\" disabled /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--invalid": {
+          "id": "atoms-textbox--invalid",
+          "name": "Ongeldig",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"mail\">E-mailadres</label>', '<input alef-textbox id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" value=\"naam@\" aria-invalid=\"true\" aria-describedby=\"mail-fout\" />', { error: '<p id=\"mail-fout\" style=\"margin: 0\">Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.</p>', }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"mail\">E-mailadres</label> <input alef-textbox id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" value=\"naam@\" aria-invalid=\"true\" aria-describedby=\"mail-fout\" /> <p id=\"mail-fout\">Vul een geldig e-mailadres in, zoals naam@voorbeeld.nl.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--with-angular-forms": {
+          "id": "atoms-textbox--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack, ReactiveFormsModule],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"naam\">Naam</label>', '<input alef-textbox id=\"naam\" [formControl]=\"naam\" autocomplete=\"name\" />', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input alef-textbox id=\"naam\" [formControl]=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack, ReactiveFormsModule],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--practice": {
+          "id": "atoms-textbox--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<form style=\"margin: 0\">${demoFields( demoField( '<label alef-form-label for=\"naam\">Naam</label>', '<input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" />', ), demoField( '<label alef-form-label for=\"mail\">E-mailadres</label>', '<input alef-textbox id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" />', ), demoField( '<label alef-form-label for=\"postcode\">Postcode</label>', '<input alef-textbox id=\"postcode\" name=\"postcode\" autocomplete=\"postal-code\" chars=\"10\" inputmode=\"text\" />', ), demoField( '<label alef-form-label for=\"bsn\">Burgerservicenummer</label>', '<input alef-textbox id=\"bsn\" name=\"bsn\" inputmode=\"numeric\" chars=\"10\" />', ), )}</form>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <form> <label alef-form-label for=\"naam\">Naam</label> <input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" /> <label alef-form-label for=\"mail\">E-mailadres</label> <input alef-textbox id=\"mail\" name=\"mail\" type=\"email\" autocomplete=\"email\" /> <label alef-form-label for=\"postcode\">Postcode</label> <input alef-textbox id=\"postcode\" name=\"postcode\" autocomplete=\"postal-code\" chars=\"10\" inputmode=\"text\" /> <label alef-form-label for=\"bsn\">Burgerservicenummer</label> <input alef-textbox id=\"bsn\" name=\"bsn\" inputmode=\"numeric\" chars=\"10\" /> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--narrow": {
+          "id": "atoms-textbox--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\">${demoField( '<label alef-form-label for=\"telefoon\">Telefoonnummer</label>', '<input alef-textbox id=\"telefoon\" name=\"telefoon\" autocomplete=\"tel\" chars=\"20\" />', )}</div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"telefoon\">Telefoonnummer</label> <input alef-textbox id=\"telefoon\" name=\"telefoon\" autocomplete=\"tel\" chars=\"20\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textbox--tokens": {
+          "id": "atoms-textbox--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(textboxCss, { caption: 'Tokens die de CSS van het tekstveld gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het tekstveld gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"naam\">Naam</label> <input alef-textbox id=\"naam\" name=\"naam\" autocomplete=\"name\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textbox } from './textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textbox, FormLabel, Stack],\n  template: `<input alef-textbox",
+            {
+              "kind": "prop",
+              "arg": "chars",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

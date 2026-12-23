@@ -1,0 +1,130 @@
+{
+  "components": {
+    "organisms-dialog": {
+      "id": "organisms-dialog",
+      "path": "./projects/alef-ui/dialog/src/dialog.stories.ts",
+      "name": "Dialog",
+      "description": "A modal window on a native `<dialog>`: the browser keeps the focus inside, closes it with Escape and\nmakes the rest of the page unusable. The CSS locks the scroll of the page while a dialog is open.",
+      "jsDocTags": {},
+      "argTypes": {
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "The name of the close button, such as \"Sluiten\". The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "closeOnBackdrop": {
+          "name": "closeOnBackdrop",
+          "description": "Also close on a click on the backdrop. Off by default, so typed data does not get lost.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "heading": {
+          "name": "heading",
+          "description": "The visible title. It is also the accessible name. The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the dialog is open. Use `[(open)]`: Escape and the close button set it to `false`.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Where the dialog appears.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "center",
+              "start",
+              "end",
+              "bottom"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefDialogPlacement"
+            },
+            "defaultValue": {
+              "summary": "center"
+            }
+          }
+        },
+        "openChange": {
+          "name": "openChange",
+          "description": "Whether the dialog is open. Use `[(open)]`: Escape and the close button set it to `false`.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "openChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: boolean) => void"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type DialogInputs = {\n  /** The name of the close button, such as \"Sluiten\". The text comes from the app. */\n  closeLabel: string;\n  /**\n   * Also close on a click on the backdrop. Off by default, so typed data does not get lost.\n   *\n   * @default false\n   */\n  closeOnBackdrop?: boolean;\n  /** The visible title. It is also the accessible name. The text comes from the app. */\n  heading: string;\n  /**\n   * Whether the dialog is open. Use `[(open)]`: Escape and the close button set it to `false`.\n   *\n   * @default false\n   */\n  open?: boolean; // two-way: [(open)]\n  /**\n   * Where the dialog appears.\n   *\n   * @default center\n   */\n  placement?: AlefDialogPlacement;\n}\n```\n\n## Outputs\n\n```\nexport type DialogOutputs = {\n  /** Whether the dialog is open. Use `[(open)]`: Escape and the close button set it to `false`. */\n  openChange: (e: boolean) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Dialog",
+        "selector": "alef-dialog",
+        "standalone": true,
+        "inputs": [
+          "closeLabel",
+          "closeOnBackdrop",
+          "heading",
+          "open",
+          "placement"
+        ],
+        "outputs": [
+          "openChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

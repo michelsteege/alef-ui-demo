@@ -1,0 +1,129 @@
+{
+  "components": {
+    "atoms-status-badge": {
+      "id": "atoms-status-badge",
+      "name": "StatusBadge",
+      "path": "./projects/alef-ui/status-badge/src/status-badge.stories.ts",
+      "stories": {
+        "atoms-status-badge--standard": {
+          "id": "atoms-status-badge--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"status\">In behandeling</alef-status-badge>`,\n})\nexport class DemoComponent {\n  status = 'neutral';\n}",
+          "warning": "Incomplete snippet: `...usage(`<alef-status-badge>In behandeling</alef-status-badge>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"status\">In behandeling</alef-status-badge>`,\n})\nexport class DemoComponent {\n  status = ",
+            {
+              "kind": "field",
+              "arg": "status",
+              "text": "'neutral'"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-status-badge--positive": {
+          "id": "atoms-status-badge--positive",
+          "name": "Positive",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"'neutral'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `statusStory('positive', 'Goedgekeurd')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'neutral'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--negative": {
+          "id": "atoms-status-badge--negative",
+          "name": "Negative",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"'neutral'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `statusStory('negative', 'Afgewezen')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'neutral'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--warning": {
+          "id": "atoms-status-badge--warning",
+          "name": "Warning",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"'neutral'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `statusStory('warning', 'Actie nodig')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'neutral'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--informative": {
+          "id": "atoms-status-badge--informative",
+          "name": "Informative",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"'neutral'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `statusStory('informative', 'Ontvangen')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'neutral'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--all-statuses": {
+          "id": "atoms-status-badge--all-statuses",
+          "name": "Alle statussen",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `\n    <alef-row gap=\"sm\">\n      <alef-status-badge>In behandeling</alef-status-badge>\n      <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n      <alef-status-badge status=\"negative\">Afgewezen</alef-status-badge>\n      <alef-status-badge status=\"warning\">Actie nodig</alef-status-badge>\n      <alef-status-badge status=\"informative\">Ontvangen</alef-status-badge>\n    </alef-row>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-status-badge>In behandeling</alef-status-badge> <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge> <alef-status-badge status=\"negative\">Afgewezen</alef-status-badge> <alef-status-badge status=\"warning\">Actie nodig</alef-status-badge> <alef-status-badge status=\"informative\">Ontvangen</alef-status-badge> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `\n    <alef-row gap=\"sm\">\n      <alef-status-badge>In behandeling</alef-status-badge>\n      <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n      <alef-status-badge status=\"negative\">Afgewezen</alef-status-badge>\n      <alef-status-badge status=\"warning\">Actie nodig</alef-status-badge>\n      <alef-status-badge status=\"informative\">Ontvangen</alef-status-badge>\n    </alef-row>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--dark-in-dark": {
+          "id": "atoms-status-badge--dark-in-dark",
+          "name": "Donker in donker",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `\n    <div class=\"rhc-theme--light\">\n      <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n    </div>\n    <div class=\"rhc-theme--dark\">\n      <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<alef-status-badge>In behandeling</alef-status-badge>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `\n    <div class=\"rhc-theme--light\">\n      <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n    </div>\n    <div class=\"rhc-theme--dark\">\n      <alef-status-badge status=\"positive\">Goedgekeurd</alef-status-badge>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--narrow": {
+          "id": "atoms-status-badge--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `\n    <div style=\"inline-size: 160px; border: 1px dashed currentColor\">\n      <alef-status-badge>\n        Wacht op aanvullende gegevens van de belastingplichtige uit het buitenland\n      </alef-status-badge>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage( `<alef-status-badge>Wacht op aanvullende gegevens van de belastingplichtige</alef-status-badge>`, )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `\n    <div style=\"inline-size: 160px; border: 1px dashed currentColor\">\n      <alef-status-badge>\n        Wacht op aanvullende gegevens van de belastingplichtige uit het buitenland\n      </alef-status-badge>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-status-badge--tokens": {
+          "id": "atoms-status-badge--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"'neutral'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(badgeCss, { caption: 'Tokens die de CSS van de statusbadge gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de statusbadge gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-status-badge>In behandeling</alef-status-badge>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { StatusBadge } from './status-badge';\nimport { Row } from '../../row/src/row';\n\n@Component({\n  selector: 'app-demo',\n  imports: [StatusBadge, Row],\n  template: `<alef-status-badge [status]=\"",
+            {
+              "kind": "bind",
+              "arg": "status",
+              "text": "'neutral'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

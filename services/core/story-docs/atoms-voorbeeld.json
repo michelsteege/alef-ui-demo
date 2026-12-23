@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-voorbeeld": {
+      "id": "atoms-voorbeeld",
+      "name": "Voorbeeld",
+      "path": "./projects/alef-ui/src/atoms.stories.ts",
+      "stories": {
+        "atoms-voorbeeld--together": {
+          "id": "atoms-voorbeeld--together",
+          "name": "Atoms samen"
+        },
+        "atoms-voorbeeld--form": {
+          "id": "atoms-voorbeeld--form",
+          "name": "Formulier"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

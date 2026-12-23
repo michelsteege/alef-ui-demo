@@ -1,0 +1,190 @@
+{
+  "components": {
+    "molecules-pagination": {
+      "id": "molecules-pagination",
+      "path": "./projects/alef-ui/pagination/src/pagination.stories.ts",
+      "name": "Pagination",
+      "jsDocTags": {},
+      "argTypes": {
+        "align": {
+          "name": "align",
+          "description": "The place of the row. The component is as wide as its box, so a layout around it cannot do this.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefPaginationAlign"
+            },
+            "defaultValue": {
+              "summary": "start"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "The address of a page. With it the pages are links, and the component does not set `page`.",
+          "type": {
+            "name": "function"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "(page: number) => string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the navigation. The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "nextLabel": {
+          "name": "nextLabel",
+          "description": "The text of the link to the next page.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "page": {
+          "name": "page",
+          "description": "The current page, counted from 1. A value outside the range is shown as the nearest page.",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pageCount": {
+          "name": "pageCount",
+          "description": "The number of pages. With 0 or 1 nothing is shown.",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pageLabel": {
+          "name": "pageLabel",
+          "description": "The word before the number in the accessible name of a page, such as \"Pagina\".",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "previousLabel": {
+          "name": "previousLabel",
+          "description": "The text of the link to the previous page.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pageSelect": {
+          "name": "pageSelect",
+          "description": "A page other than the current one is chosen.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "pageSelect",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "AlefPageSelect"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pageChange": {
+          "name": "pageChange",
+          "description": "The current page, counted from 1. A value outside the range is shown as the nearest page.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "pageChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: number) => void"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type PaginationInputs = {\n  /**\n   * The place of the row. The component is as wide as its box, so a layout around it cannot do this.\n   *\n   * @default start\n   */\n  align?: AlefPaginationAlign;\n  /** The address of a page. With it the pages are links, and the component does not set `page`. */\n  href?: (page: number) => string;\n  /** The accessible name of the navigation. The text comes from the app. */\n  label: string;\n  /** The text of the link to the next page. */\n  nextLabel: string;\n  /** The current page, counted from 1. A value outside the range is shown as the nearest page. */\n  page: number; // two-way: [(page)]\n  /** The number of pages. With 0 or 1 nothing is shown. */\n  pageCount: number;\n  /** The word before the number in the accessible name of a page, such as \"Pagina\". */\n  pageLabel: string;\n  /** The text of the link to the previous page. */\n  previousLabel: string;\n}\n```\n\n## Outputs\n\n```\nexport type PaginationOutputs = {\n  /** A page other than the current one is chosen. */\n  pageSelect: AlefPageSelect;\n  /** The current page, counted from 1. A value outside the range is shown as the nearest page. */\n  pageChange: (e: number) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Pagination",
+        "selector": "alef-pagination",
+        "standalone": true,
+        "inputs": [
+          "align",
+          "href",
+          "label",
+          "nextLabel",
+          "page",
+          "pageCount",
+          "pageLabel",
+          "previousLabel"
+        ],
+        "outputs": [
+          "pageChange",
+          "pageSelect"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

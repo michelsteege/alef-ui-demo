@@ -1,0 +1,18 @@
+{
+  "components": {
+    "layout-stack": {
+      "id": "layout-stack",
+      "name": "layout-stack",
+      "docs": {
+        "layout-stack--docs": {
+          "id": "layout-stack--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/stack/src/stack.mdx",
+          "title": "Layout/Stack",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as StackStories from './stack.stories';\n\n<Meta of={StackStories} />\n\n<Title />\n\n## Wat het doet\n\nStack zet zijn kinderen onder elkaar, met een vaste afstand ertussen. De afstand is een trap uit `--basis-space-block-*`, standaard `md`. De aanroeper levert de inhoud.\n\n## Gebruik\n\n```ts\nimport { Stack } from 'alef-ui/stack';\n```\n\n```html\n<alef-stack gap=\"md\">\n  <p>Eerste blok</p>\n  <p>Tweede blok</p>\n</alef-stack>\n```\n\n## Wanneer gebruik je het\n\n- Velden of blokken staan onder elkaar en hebben dezelfde ruimte ertussen nodig.\n- Je wilt afstand tussen kinderen zonder marges op de kinderen zelf.\n- Je zet een pagina of kaart op uit lagen die onder elkaar komen.\n\n## Wanneer niet\n\n- De kinderen staan naast elkaar: gebruik [Row](?path=/docs/layout-row--docs).\n- De kinderen staan in gelijke kolommen: gebruik [Grid](?path=/docs/layout-grid--docs).\n\n## Voorbeeld\n\n<Canvas of={StackStories.Standard} />\n\n<Controls of={StackStories.Standard} />\n\n## Opties\n\n### Afstand\n\n`gap` kiest een trap uit de block-schaal, van `2xs` tot `6xl`. Gebruik `section` tussen de grote delen van een pagina: die ruimte wordt kleiner op een smal scherm. Het bijschrift boven elk voorbeeld noemt de waarde.\n\n<Canvas of={StackStories.Gap} />\n\n### Uitlijning\n\n`align` bepaalt de plaats van de kinderen in de breedte. Bij `stretch` vullen ze de hele breedte, de andere waarden laten ze zo smal als hun inhoud.\n\n<Canvas of={StackStories.Align} />\n\n## In de praktijk\n\nEen formulierblok: twee velden met elk een label, en daaronder een knop. De afstand tussen label en veld is `2xs`, tussen de velden en de knop `lg`.\n\n<Canvas of={StackStories.Practice} />\n\n## Toegankelijkheid\n\n- De leesvolgorde is de volgorde in de DOM. Stack verandert die niet.\n- Layout verandert geen semantiek. Stack zet geen rol en maakt geen lijst. Is de inhoud een lijst, gebruik dan `ul` of `ol`.\n- Labels en velden blijven gewone `label` en `input`. De aanroeper koppelt ze met `for` en `id`.\n\n## Smal en zoom\n\nBij 320 px en bij 200% zoom blijft de stapel binnen het vlak. De tekst wikkelt, er komt geen horizontale scrollbalk. Stack vraagt de viewport niet.\n\n<Canvas of={StackStories.Narrow} />\n\n## Tokens\n\n- `--alef-section-gap` voor `section`.\n- `--basis-space-block-2xs` tot en met `--basis-space-block-6xl` voor de afstand.\n",
+          "summary": "## Wat het doet Stack zet zijn kinderen onder elkaar, met een vaste afstand ertussen. De a..."
+        }
+      }
+    }
+  }
+}

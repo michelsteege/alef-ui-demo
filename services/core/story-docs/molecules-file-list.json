@@ -1,0 +1,297 @@
+{
+  "components": {
+    "molecules-file-list": {
+      "id": "molecules-file-list",
+      "name": "FileList",
+      "path": "./projects/alef-ui/file-list/src/file-list.stories.ts",
+      "stories": {
+        "molecules-file-list--standard": {
+          "id": "molecules-file-list--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"label\"\n      [files]=\"files\"\n      [removeLabel]=\"removeLabel\"\n      (remove)=\"remove($event)\"\n      (allRemoved)=\"allRemoved()\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Gekozen bestanden';\n  files = [{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}];\n  removeLabel = 'Verwijder';\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"label\"\n      [files]=\"files\"\n      [removeLabel]=\"removeLabel\"\n      (remove)=\"remove($event)\"\n      (allRemoved)=\"allRemoved()\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            ";\n  files = ",
+            {
+              "kind": "field",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            ";\n  removeLabel = ",
+            {
+              "kind": "field",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            ";\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--uploading": {
+          "id": "molecules-file-list--uploading",
+          "name": "Bezig met versturen",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: listStory( sending, `<alef-file-list label=\"Bijlagen\" [files]=\"files()\" removeLabel=\"Annuleer\" (remove)=\"remove($event)\" />`, )`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- files: [{ id: 'a', name: 'jaaropgave.pdf', size: 1200000, progress: 60, status: 'Bezig met versturen' }] --> <alef-file-list label=\"Bijlagen\" [files]=\"files()\" removeLabel=\"Annuleer\" (remove)=\"cancel($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--errors": {
+          "id": "molecules-file-list--errors",
+          "name": "Met fouten",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: listStory(failed, basicTemplate)`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- files: [{ id: 'b', name: 'scan.pdf', size: 14300000, error: 'Dit bestand is groter dan 10 MB. Kies een kleiner bestand.' }] --> <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--without-remove": {
+          "id": "molecules-file-list--without-remove",
+          "name": "Zonder verwijderen",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `<alef-file-list label=\"Verstuurde bestanden\" [files]=\"files\" />`,\n})\nexport class DemoComponent {\n  files = [{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}];\n}",
+          "warning": "Incomplete snippet: `remove`, `allRemoved` could not be bound, since FileList declares no such input.\nIncomplete snippet: `...usage(`<alef-file-list label=\"Verstuurde bestanden\" [files]=\"files()\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `<alef-file-list label=\"Verstuurde bestanden\" [files]=\"files\" />`,\n})\nexport class DemoComponent {\n  files = ",
+            {
+              "kind": "field",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-file-list--practice": {
+          "id": "molecules-file-list--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `practiceTemplate`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- In het component: readonly files = signal<AlefFileItem[]>([]); readonly field = viewChild.required('field', { read: ElementRef<HTMLInputElement> }); focusField() { this.field().nativeElement.focus(); } add(event: Event) { const field = event.target as HTMLInputElement; const added = Array.from(field.files ?? [], (file) => ({ id: crypto.randomUUID(), name: file.name, size: file.size, error: file.size > 10_000_000 ? 'Dit bestand is groter dan 10 MB.' : undefined, })); this.files.update((files) => [...files, ...added]); field.value = ''; } remove(file: AlefFileItem) { this.files.update((files) => files.filter((other) => other !== file)); } --> <alef-form-field label=\"Bewijsstukken\" hint=\"PDF of JPG, maximaal 10 MB per bestand.\"> <input #field alef-file-input type=\"file\" multiple dropzone accept=\".pdf,image/jpeg\" (change)=\"add($event)\" /> </alef-form-field> <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" (allRemoved)=\"focusField()\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--practice-flow": {
+          "id": "molecules-file-list--practice-flow",
+          "name": "Toevoegen, verwijderen en focus (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: Practice.render`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--late-removal": {
+          "id": "molecules-file-list--late-removal",
+          "name": "Later verwijderen (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``${basicTemplate} <button type=\"button\" data-confirm (click)=\"confirm()\">Bevestig</button> <button type=\"button\" data-drop (click)=\"drop()\">Haal weg</button>``, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--motion-test": {
+          "id": "molecules-file-list--motion-test",
+          "name": "Beweging (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``${basicTemplate}<button type=\"button\" data-add (click)=\"add()\">Voeg toe</button>``, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--in-card": {
+          "id": "molecules-file-list--in-card",
+          "name": "In een Card",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: listStory( [...sending.slice(0, 2), failed[1]], `<section alef-card appearance=\"filled\"> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Uw bijlagen</h3></header> <alef-file-list label=\"Bijlagen bij uw bezwaar\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> </section>`, )`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <section alef-card appearance=\"filled\"> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Uw bijlagen</h3></header> <alef-file-list label=\"Bijlagen bij uw bezwaar\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> </section> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--narrow": {
+          "id": "molecules-file-list--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: listStory( [{ id: 'lang', name: longName, size: 512, status: 'Verstuurd' }, sending[1], failed[1]], demoFrame(basicTemplate, { inlineSize: '320px', caption: '320px breed' }), )`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-file-list--tokens": {
+          "id": "molecules-file-list--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"'Gekozen bestanden'\"\n      [files]=\"[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]\"\n      [removeLabel]=\"'Verwijder'\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(fileListCss, { caption: 'Tokens die de CSS van de bestandenlijst gebruikt', tokenPrefix, referencedSummary: 'Andere tokens die de bestandenlijst gebruikt', }), )`, `fn()` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-file-list label=\"Gekozen bestanden\" [files]=\"files()\" removeLabel=\"Verwijder\" (remove)=\"remove($event)\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileList } from './file-list';\nimport { FileInput } from '../../file-input/src/file-input';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileList, FileInput, FormField, Card, CardHeader, Heading, Stack],\n  template: `\n    <alef-file-list\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Gekozen bestanden'"
+            },
+            "\"\n      [files]=\"",
+            {
+              "kind": "bind",
+              "arg": "files",
+              "text": "[{id: 'jaaropgave', name: 'jaaropgave.pdf', size: 1200000}, {id: 'hypotheek', name: 'overzicht-hypotheek.pdf', size: 345000}, {id: 'foto', name: 'foto-schade.jpg', size: 2480000}]"
+            },
+            "\"\n      [removeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "removeLabel",
+              "text": "'Verwijder'"
+            },
+            "\"\n      (allRemoved)=\"allRemoved($event)\"\n      (remove)=\"remove($event)\"\n    />`,\n})\nexport class DemoComponent {\n  allRemoved(event: unknown) {}\n  remove(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

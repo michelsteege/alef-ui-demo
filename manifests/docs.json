@@ -1,0 +1,59 @@
+{
+  "v": 1,
+  "docs": {
+    "alef-ui--docs": {
+      "id": "alef-ui--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/alef-ui--docs.json#/components/alef-ui--docs/docs/alef-ui--docs"
+      },
+      "title": "ALEF UI",
+      "summary": "ALEF UI ALEF UI is de publieke componentenbibliotheek voor ALEF. Het thema volgt de Rijksh..."
+    },
+    "tokens-introductie--docs": {
+      "id": "tokens-introductie--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/tokens-introductie--docs.json#/components/tokens-introductie--docs/docs/tokens-introductie--docs"
+      },
+      "title": "Tokens/Introductie",
+      "summary": "Introductie Het standaardthema is `rhc-theme`. De applicatie laadt de token-CSS één keer e..."
+    },
+    "atoms-overzicht--docs": {
+      "id": "atoms-overzicht--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/atoms-overzicht--docs.json#/components/atoms-overzicht--docs/docs/atoms-overzicht--docs"
+      },
+      "title": "Atoms/Overzicht",
+      "summary": "Atoms: overzicht Atoms zijn de kleinste bouwstenen. Ze zijn zelf geen pagina-onderdeel met..."
+    },
+    "layout-overzicht--docs": {
+      "id": "layout-overzicht--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/layout-overzicht--docs.json#/components/layout-overzicht--docs/docs/layout-overzicht--docs"
+      },
+      "title": "Layout/Overzicht",
+      "summary": "Layout: overzicht Layout rangschikt kinderen en heeft zelf geen inhoud. Er zijn zes layout..."
+    },
+    "molecules-overzicht--docs": {
+      "id": "molecules-overzicht--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/molecules-overzicht--docs.json#/components/molecules-overzicht--docs/docs/molecules-overzicht--docs"
+      },
+      "title": "Molecules/Overzicht",
+      "summary": "Molecules: overzicht Een molecule voegt een paar atoms samen tot één ding dat bij elkaar h..."
+    },
+    "organisms-overzicht--docs": {
+      "id": "organisms-overzicht--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/organisms-overzicht--docs.json#/components/organisms-overzicht--docs/docs/organisms-overzicht--docs"
+      },
+      "title": "Organisms/Overzicht",
+      "summary": "Organisms: overzicht Een organism is een herkenbaar stuk van een pagina, zoals de kop, de ..."
+    }
+  }
+}

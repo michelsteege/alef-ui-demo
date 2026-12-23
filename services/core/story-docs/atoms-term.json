@@ -1,0 +1,201 @@
+{
+  "components": {
+    "atoms-term": {
+      "id": "atoms-term",
+      "name": "Term",
+      "path": "./projects/alef-ui/term/src/term.stories.ts",
+      "stories": {
+        "atoms-term--standard": {
+          "id": "atoms-term--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"color\" [kind]=\"kind\" [showKind]=\"showKind\">lezer</span>`,\n})\nexport class DemoComponent {\n  color = 1;\n  kind = 'Persoon';\n  showKind = false;\n}",
+          "warning": "Incomplete snippet: `...usage(`<span alef-term kind=\"Persoon\" color=\"1\">lezer</span>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"color\" [kind]=\"kind\" [showKind]=\"showKind\">lezer</span>`,\n})\nexport class DemoComponent {\n  color = ",
+            {
+              "kind": "field",
+              "arg": "color",
+              "text": "1"
+            },
+            ";\n  kind = ",
+            {
+              "kind": "field",
+              "arg": "kind",
+              "text": "'Persoon'"
+            },
+            ";\n  showKind = ",
+            {
+              "kind": "field",
+              "arg": "showKind",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-term--colors": {
+          "id": "atoms-term--colors",
+          "name": "Kleuren",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"1\" [kind]=\"'Persoon'\" [showKind]=\"false\"></span>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-row gap=\"md\">${colors .map((color) => `<span alef-term kind=\"Soort\" color=\"${color}\">kleur ${color}</span>`) .join('')}</alef-row>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <span alef-term kind=\"Persoon\" color=\"1\">lezer</span> <span alef-term kind=\"Gegeven\" color=\"2\">inleverdatum</span> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"",
+            {
+              "kind": "bind",
+              "arg": "color",
+              "text": "1"
+            },
+            "\" [kind]=\"",
+            {
+              "kind": "bind",
+              "arg": "kind",
+              "text": "'Persoon'"
+            },
+            "\" [showKind]=\"",
+            {
+              "kind": "bind",
+              "arg": "showKind",
+              "text": "false"
+            },
+            "\"></span>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--with-kind": {
+          "id": "atoms-term--with-kind",
+          "name": "Met soort",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `\n    <alef-row gap=\"md\">\n      <span alef-term kind=\"Persoon\" color=\"1\" showKind>lezer</span>\n      <span alef-term kind=\"Gegeven\" color=\"2\" showKind>inleverdatum</span>\n    </alef-row>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<span alef-term kind=\"Persoon\" color=\"1\" showKind>lezer</span>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `\n    <alef-row gap=\"md\">\n      <span alef-term kind=\"Persoon\" color=\"1\" showKind>lezer</span>\n      <span alef-term kind=\"Gegeven\" color=\"2\" showKind>inleverdatum</span>\n    </alef-row>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--unknown": {
+          "id": "atoms-term--unknown",
+          "name": "Onbekende soort",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `\n    <alef-row gap=\"md\">\n      <span alef-term kind=\"Persoon\" [color]=\"colors['Persoon']\">lezer</span>\n      <span alef-term kind=\"Eenheid\" [color]=\"colors['Eenheid']\">week</span>\n      <span alef-term kind=\"Eenheid\" [color]=\"99\">dag</span>\n      <span alef-term>zonder soort</span>\n    </alef-row>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `colors` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` // In de component-class. Een soort die hier niet in staat, geeft undefined. protected readonly colors: Partial<Record<string, AlefTermColor>> = { Persoon: 1, Gegeven: 2 }; // In de template: <span alef-term [kind]=\"item.kind\" [color]=\"colors[item.kind]\">{{ item.name }}</span> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `\n    <alef-row gap=\"md\">\n      <span alef-term kind=\"Persoon\" [color]=\"colors['Persoon']\">lezer</span>\n      <span alef-term kind=\"Eenheid\" [color]=\"colors['Eenheid']\">week</span>\n      <span alef-term kind=\"Eenheid\" [color]=\"99\">dag</span>\n      <span alef-term>zonder soort</span>\n    </alef-row>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--as-link": {
+          "id": "atoms-term--as-link",
+          "name": "Als link",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `\n    <p alef-paragraph>\n      De\n      <a alef-link href=\"#lezer\">\n        <span alef-term kind=\"Persoon\" color=\"1\">lezer</span>\n      </a>\n      brengt het boek op tijd terug.\n    </p>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage( `<a alef-link href=\"/begrippen/lezer\"><span alef-term kind=\"Persoon\" color=\"1\">lezer</span></a>`, )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `\n    <p alef-paragraph>\n      De\n      <a alef-link href=\"#lezer\">\n        <span alef-term kind=\"Persoon\" color=\"1\">lezer</span>\n      </a>\n      brengt het boek op tijd terug.\n    </p>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--practice": {
+          "id": "atoms-term--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"1\" [kind]=\"'Persoon'\" [showKind]=\"false\"></span>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-stack> <alef-row gap=\"sm\"> <input alef-switch type=\"checkbox\" id=\"term-soorten\" [checked]=\"view.kinds\" (change)=\"view.kinds = !view.kinds\" /> <label alef-form-label for=\"term-soorten\">Toon soorten</label> </alef-row> <p alef-paragraph>${sentence}</p> </alef-stack>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <input alef-switch type=\"checkbox\" id=\"soorten\" [checked]=\"kinds()\" (change)=\"kinds.set(!kinds())\" /> <label alef-form-label for=\"soorten\">Toon soorten</label> <p alef-paragraph> Een <span alef-term kind=\"Persoon\" color=\"1\" [showKind]=\"kinds()\">lezer</span> betaalt een <span alef-term kind=\"Bedrag\" color=\"3\" [showKind]=\"kinds()\">boete</span>. </p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"",
+            {
+              "kind": "bind",
+              "arg": "color",
+              "text": "1"
+            },
+            "\" [kind]=\"",
+            {
+              "kind": "bind",
+              "arg": "kind",
+              "text": "'Persoon'"
+            },
+            "\" [showKind]=\"",
+            {
+              "kind": "bind",
+              "arg": "showKind",
+              "text": "false"
+            },
+            "\"></span>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--narrow": {
+          "id": "atoms-term--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"1\" [kind]=\"'Persoon'\" [showKind]=\"false\"></span>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<p alef-paragraph>De <span alef-term kind=\"Gegeven met een heel lange naam voor deze soort\" color=\"2\" showKind>uitleenovereenkomstverlengingsaanvraagdatumcontrole</span> is bekend.</p>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage( `<span alef-term kind=\"Gegeven\" color=\"2\" showKind>inleverdatum volgens de uitleenovereenkomst</span>`, )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"",
+            {
+              "kind": "bind",
+              "arg": "color",
+              "text": "1"
+            },
+            "\" [kind]=\"",
+            {
+              "kind": "bind",
+              "arg": "kind",
+              "text": "'Persoon'"
+            },
+            "\" [showKind]=\"",
+            {
+              "kind": "bind",
+              "arg": "showKind",
+              "text": "false"
+            },
+            "\"></span>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--tokens": {
+          "id": "atoms-term--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"1\" [kind]=\"'Persoon'\" [showKind]=\"false\"></span>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(termCss, { caption: 'Tokens die de CSS van Term gebruikt' }))` could not be resolved statically.\nIncomplete snippet: `...usage(`<span alef-term kind=\"Persoon\" color=\"1\">lezer</span>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"",
+            {
+              "kind": "bind",
+              "arg": "color",
+              "text": "1"
+            },
+            "\" [kind]=\"",
+            {
+              "kind": "bind",
+              "arg": "kind",
+              "text": "'Persoon'"
+            },
+            "\" [showKind]=\"",
+            {
+              "kind": "bind",
+              "arg": "showKind",
+              "text": "false"
+            },
+            "\"></span>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-term--practice-test": {
+          "id": "atoms-term--practice-test",
+          "name": "Test: soorten tonen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"1\" [kind]=\"'Persoon'\" [showKind]=\"false\"></span>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-stack> <alef-row gap=\"sm\"> <input alef-switch type=\"checkbox\" id=\"term-soorten\" [checked]=\"view.kinds\" (change)=\"view.kinds = !view.kinds\" /> <label alef-form-label for=\"term-soorten\">Toon soorten</label> </alef-row> <p alef-paragraph>${sentence}</p> </alef-stack>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <input alef-switch type=\"checkbox\" id=\"soorten\" [checked]=\"kinds()\" (change)=\"kinds.set(!kinds())\" /> <label alef-form-label for=\"soorten\">Toon soorten</label> <p alef-paragraph> Een <span alef-term kind=\"Persoon\" color=\"1\" [showKind]=\"kinds()\">lezer</span> betaalt een <span alef-term kind=\"Bedrag\" color=\"3\" [showKind]=\"kinds()\">boete</span>. </p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Term } from './term';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Term, FormLabel, Link, Paragraph, Row, Stack, Switch],\n  template: `<span alef-term [color]=\"",
+            {
+              "kind": "bind",
+              "arg": "color",
+              "text": "1"
+            },
+            "\" [kind]=\"",
+            {
+              "kind": "bind",
+              "arg": "kind",
+              "text": "'Persoon'"
+            },
+            "\" [showKind]=\"",
+            {
+              "kind": "bind",
+              "arg": "showKind",
+              "text": "false"
+            },
+            "\"></span>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "molecules-empty-state": {
+      "id": "molecules-empty-state",
+      "path": "./projects/alef-ui/empty-state/src/empty-state.stories.ts",
+      "name": "EmptyState",
+      "description": "Says that there is nothing to show, and what the visitor can do now. The app gives the heading, the text\nand the actions. No role: the app decides whether this is announced.\nThe template fixes the order (icon, content, actions), so the reading order is the visual order.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "EmptyState",
+        "selector": "alef-empty-state",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

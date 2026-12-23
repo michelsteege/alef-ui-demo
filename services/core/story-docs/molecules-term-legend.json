@@ -1,0 +1,90 @@
+{
+  "components": {
+    "molecules-term-legend": {
+      "id": "molecules-term-legend",
+      "name": "TermLegend",
+      "path": "./projects/alef-ui/term-legend/src/term-legend.stories.ts",
+      "stories": {
+        "molecules-term-legend--standard": {
+          "id": "molecules-term-legend--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `<alef-term-legend [label]=\"label\" [items]=\"items\" />`,\n})\nexport class DemoComponent {\n  label = 'Soorten';\n  items = [{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}];\n}",
+          "warning": "Incomplete snippet: `...usage(` // In de component-class: protected readonly kinds: AlefTermKind[] = [ { kind: 'Persoon', color: 1 }, { kind: 'Gegeven', color: 2 }, ]; // In de template: <alef-term-legend label=\"Soorten\" [items]=\"kinds\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `<alef-term-legend [label]=\"label\" [items]=\"items\" />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Soorten'"
+            },
+            ";\n  items = ",
+            {
+              "kind": "field",
+              "arg": "items",
+              "text": "[{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}]"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-term-legend--practice": {
+          "id": "molecules-term-legend--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `\n    <alef-stack>\n      <alef-term-legend label=\"Soorten in deze tekst\" [items]=\"items\" />\n      <p alef-paragraph>\n        Een\n        <span alef-term kind=\"Persoon\" color=\"1\">lezer</span>\n        betaalt een\n        <span alef-term kind=\"Bedrag\" color=\"3\">boete</span>\n        als de\n        <span alef-term kind=\"Gegeven\" color=\"2\">inleverdatum</span>\n        voorbij is.\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  items = [{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}];\n}",
+          "warning": "Incomplete snippet: `...usage(` // In de component-class: protected readonly kinds: AlefTermKind[] = [ { kind: 'Persoon', color: 1 }, { kind: 'Gegeven', color: 2 }, ]; // In de template: <alef-term-legend label=\"Soorten\" [items]=\"kinds\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `\n    <alef-stack>\n      <alef-term-legend label=\"Soorten in deze tekst\" [items]=\"items\" />\n      <p alef-paragraph>\n        Een\n        <span alef-term kind=\"Persoon\" color=\"1\">lezer</span>\n        betaalt een\n        <span alef-term kind=\"Bedrag\" color=\"3\">boete</span>\n        als de\n        <span alef-term kind=\"Gegeven\" color=\"2\">inleverdatum</span>\n        voorbij is.\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  items = ",
+            {
+              "kind": "field",
+              "arg": "items",
+              "text": "[{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}]"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-term-legend--narrow": {
+          "id": "molecules-term-legend--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `\n    <alef-term-legend\n      [label]=\"'Soorten'\"\n      [items]=\"[{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}]\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(`<alef-term-legend label=\"Soorten\" [items]=\"items\" />`, { inlineSize: '320px', caption: '320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly kinds: AlefTermKind[] = [ { kind: 'Persoon', color: 1 }, { kind: 'Gegeven', color: 2 }, ]; // In de template: <alef-term-legend label=\"Soorten\" [items]=\"kinds\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `\n    <alef-term-legend\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Soorten'"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}]"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-term-legend--tokens": {
+          "id": "molecules-term-legend--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `\n    <alef-term-legend\n      [label]=\"'Soorten'\"\n      [items]=\"[{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}]\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(legendCss, { caption: 'Tokens die de CSS van de legenda gebruikt' }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly kinds: AlefTermKind[] = [ { kind: 'Persoon', color: 1 }, { kind: 'Gegeven', color: 2 }, ]; // In de template: <alef-term-legend label=\"Soorten\" [items]=\"kinds\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TermLegend } from './term-legend';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Term } from '../../term/src/term';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TermLegend, Paragraph, Stack, Term],\n  template: `\n    <alef-term-legend\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Soorten'"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{kind: 'Persoon', color: 1}, {kind: 'Gegeven', color: 2}, {kind: 'Bedrag', color: 3}]"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

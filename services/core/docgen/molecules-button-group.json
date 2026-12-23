@@ -1,0 +1,41 @@
+{
+  "components": {
+    "molecules-button-group": {
+      "id": "molecules-button-group",
+      "path": "./projects/alef-ui/button-group/src/button-group.stories.ts",
+      "name": "ButtonGroup",
+      "description": "Buttons next to each other, or attached to each other. It is only style: every button keeps its own\nTab stop and the app handles the clicks.",
+      "jsDocTags": {},
+      "argTypes": {
+        "attached": {
+          "name": "attached",
+          "description": "No room between the buttons: they share their borders and only the outer corners are round.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ButtonGroupInputs = {\n  /**\n   * No room between the buttons: they share their borders and only the outer corners are round.\n   *\n   * @default false\n   */\n  attached?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "ButtonGroup",
+        "selector": "[alef-button-group]",
+        "standalone": true,
+        "inputs": [
+          "attached"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "components": {
+    "organisms-voorbeeld": {
+      "id": "organisms-voorbeeld",
+      "name": "Voorbeeld",
+      "path": "./projects/alef-ui/src/organisms.stories.ts",
+      "stories": {
+        "organisms-voorbeeld--page": {
+          "id": "organisms-voorbeeld--page",
+          "name": "Een hele pagina"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,300 @@
+{
+  "components": {
+    "molecules-tree": {
+      "id": "molecules-tree",
+      "path": "./projects/alef-ui/tree/src/tree.stories.ts",
+      "name": "Tree",
+      "description": "A tree view with single selection, after the WAI-ARIA tree view pattern. The focus moves apart from\nthe selection. The visible lines are one flat list, so the tree can be virtualized later.",
+      "jsDocTags": {},
+      "argTypes": {
+        "iconTemplate": {
+          "name": "iconTemplate",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<AlefTreeIcon<T> | undefined>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "markerTemplate": {
+          "name": "markerTemplate",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<AlefTreeMarker<T> | undefined>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<TreeRow<T>[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "tabStop": {
+          "name": "tabStop",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "description": "The ids of the open branches. The tree always sets a new set.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "ReadonlySet<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the tree.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "loadingLabel": {
+          "name": "loadingLabel",
+          "description": "Shown in the line of a node while its children are missing.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "nodes": {
+          "name": "nodes",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly T[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "The id of the selected node.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "toggleOnClick": {
+          "name": "toggleOnClick",
+          "description": "A click on the whole line of a branch, or Enter, also opens or closes it. Not only the arrow.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "activate": {
+          "name": "activate",
+          "description": "A node was opened with Enter or a click.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "activate",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "T"
+            },
+            "defaultValue": {}
+          }
+        },
+        "loadChildren": {
+          "name": "loadChildren",
+          "description": "A node with `hasChildren` and without `children` was opened.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "loadChildren",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "T"
+            },
+            "defaultValue": {}
+          }
+        },
+        "expandedChange": {
+          "name": "expandedChange",
+          "description": "The ids of the open branches. The tree always sets a new set.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "expandedChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: ReadonlySet<string>) => void"
+            }
+          }
+        },
+        "selectedChange": {
+          "name": "selectedChange",
+          "description": "The id of the selected node.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "selectedChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string) => void"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: MouseEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "onFocusin": {
+          "name": "onFocusin",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: FocusEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "onFocusout": {
+          "name": "onFocusout",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: FocusEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "onKeydown": {
+          "name": "onKeydown",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: KeyboardEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TreeInputs = {\n  /** The ids of the open branches. The tree always sets a new set. */\n  expanded?: ReadonlySet<string>; // two-way: [(expanded)]\n  /** The accessible name of the tree. */\n  label: string;\n  /**\n   * Shown in the line of a node while its children are missing.\n   *\n   * @default ''\n   */\n  loadingLabel?: string;\n  nodes: readonly T[];\n  /** The id of the selected node. */\n  selected?: string; // two-way: [(selected)]\n  /**\n   * A click on the whole line of a branch, or Enter, also opens or closes it. Not only the arrow.\n   *\n   * @default false\n   */\n  toggleOnClick?: boolean;\n}\n```\n\n## Outputs\n\n```\nexport type TreeOutputs = {\n  /** A node was opened with Enter or a click. */\n  activate: T;\n  /** A node with `hasChildren` and without `children` was opened. */\n  loadChildren: T;\n  /** The ids of the open branches. The tree always sets a new set. */\n  expandedChange: (e: ReadonlySet<string>) => void;\n  /** The id of the selected node. */\n  selectedChange: (e: string) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Tree",
+        "selector": "alef-tree",
+        "standalone": true,
+        "inputs": [
+          "expanded",
+          "label",
+          "loadingLabel",
+          "nodes",
+          "selected",
+          "toggleOnClick"
+        ],
+        "outputs": [
+          "activate",
+          "expandedChange",
+          "loadChildren",
+          "selectedChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

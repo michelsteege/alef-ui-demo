@@ -1,0 +1,66 @@
+{
+  "components": {
+    "molecules-figure": {
+      "id": "molecules-figure",
+      "name": "Figure",
+      "path": "./projects/alef-ui/figure/src/figure.stories.ts",
+      "stories": {
+        "molecules-figure--standard": {
+          "id": "molecules-figure--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `figure(caption)` could not be resolved statically.\nIncomplete snippet: `...usage(` <figure alef-figure> <img alef-image src=\"/kantoor.jpg\" alt=\"Kantoorgebouw met de ingang in het midden\" width=\"800\" height=\"450\" /> <figcaption alef-figure-caption>De ingang zit aan de voorkant. Foto: naam van de maker.</figcaption> </figure> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-figure--long-caption": {
+          "id": "molecules-figure--long-caption",
+          "name": "Lang bijschrift",
+          "snippet": "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `figure(longCaption)` could not be resolved statically.\nIncomplete snippet: `...usage(` <figure alef-figure> <img alef-image src=\"/kantoor.jpg\" alt=\"…\" width=\"800\" height=\"450\" /> <figcaption alef-figure-caption>Zo ziet het kantoor eruit als u vanaf het station komt lopen. …</figcaption> </figure> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-figure--with-table": {
+          "id": "molecules-figure--with-table",
+          "name": "Met een tabel",
+          "snippet": "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `figure(\"Bedragen in hele euro's, stand van 1 januari.\", table)` could not be resolved statically.\nIncomplete snippet: `...usage(` <figure alef-figure> <alef-table-container label=\"Tabel met uw aanslagen per jaar\"> <table alef-table> <caption>Uw aanslagen per jaar</caption> … </table> </alef-table-container> <figcaption alef-figure-caption>Bedragen in hele euro's, stand van 1 januari.</figcaption> </figure> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-figure--practice": {
+          "id": "molecules-figure--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-stack gap=\"md\"> <h2 alef-heading>Langskomen</h2> <p alef-paragraph>Maak eerst een afspraak. Neem uw uitnodiging en een identiteitsbewijs mee.</p> ${figure(caption, `<img alef-image src=\"${building}\" alt=\"${alt}\" width=\"800\" height=\"450\" rounded />`)} </alef-stack>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <h2 alef-heading>Langskomen</h2> <p alef-paragraph>Maak eerst een afspraak. Neem uw uitnodiging en een identiteitsbewijs mee.</p> <figure alef-figure> <img alef-image src=\"/kantoor.jpg\" alt=\"Kantoorgebouw met de ingang in het midden\" width=\"800\" height=\"450\" rounded /> <figcaption alef-figure-caption>De ingang zit aan de voorkant.</figcaption> </figure> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-figure--narrow": {
+          "id": "molecules-figure--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-stack gap=\"lg\">${figure(longCaption)}${figure( \"Bedragen in hele euro's.\", table.replace('per jaar\">', 'per jaar, smal\">'), )}</alef-stack>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <figure alef-figure>…</figure> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-figure--tokens": {
+          "id": "molecules-figure--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(figureCss, { caption: 'Tokens die de CSS van de figure gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de figure gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <figure alef-figure> <img alef-image src=\"/kantoor.jpg\" alt=\"Kantoorgebouw met de ingang in het midden\" width=\"800\" height=\"450\" /> <figcaption alef-figure-caption>De ingang zit aan de voorkant. Foto: naam van de maker.</figcaption> </figure> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Figure } from './figure';\nimport { FigureCaption } from './figure';\nimport { Image } from '../../image/src/image';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Figure, FigureCaption, Image, Heading, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `<figure alef-figure></figure>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,53 @@
+{
+  "components": {
+    "layout-container": {
+      "id": "layout-container",
+      "path": "./projects/alef-ui/container/src/container.stories.ts",
+      "name": "Container",
+      "jsDocTags": {},
+      "argTypes": {
+        "padding": {
+          "name": "padding",
+          "type": {
+            "name": "enum",
+            "value": [
+              "2xs",
+              "xs",
+              "sm",
+              "md",
+              "lg",
+              "xl",
+              "2xl",
+              "3xl",
+              "4xl",
+              "5xl",
+              "6xl",
+              "page"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefContainerPadding"
+            },
+            "defaultValue": {
+              "summary": "page"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ContainerInputs = {\n  /** @default page */\n  padding?: AlefContainerPadding;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Container",
+        "selector": "alef-container",
+        "standalone": true,
+        "inputs": [
+          "padding"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

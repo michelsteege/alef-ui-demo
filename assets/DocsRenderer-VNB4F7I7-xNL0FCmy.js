@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Cn6zMrT5.js";import{c as t,u as n}from"./iframe-D7y_odCd.js";function init_DocsRenderer_VNB4F7I7(){return(init_DocsRenderer_VNB4F7I7=e((()=>{n()})))()}init_DocsRenderer_VNB4F7I7();export{t as DocsRenderer};

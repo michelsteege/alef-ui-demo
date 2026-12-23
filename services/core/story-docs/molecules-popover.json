@@ -1,0 +1,124 @@
+{
+  "components": {
+    "molecules-popover": {
+      "id": "molecules-popover",
+      "name": "Popover",
+      "path": "./projects/alef-ui/popover/src/popover.stories.ts",
+      "stories": {
+        "molecules-popover--standard": {
+          "id": "molecules-popover--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `simple` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">Uitleg</button> <alef-popover #uitleg label=\"Uitleg\"> <p alef-paragraph>U kunt een boek twee keer verlengen.</p> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-popover--practice": {
+          "id": "molecules-popover--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `sources` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"bronnen\"> Bronnen <alef-icon name=\"chevron-down\" /> </button> <alef-popover #bronnen label=\"Bronnen\"> <ul alef-unordered-list> <li><a alef-link href=\"/reglement\">Reglement van de bibliotheek, artikel 4</a></li> </ul> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-popover--narrow": {
+          "id": "molecules-popover--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(sources, { inlineSize: '320px', caption: '320 px' })` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">Uitleg</button> <alef-popover #uitleg label=\"Uitleg\"> <p alef-paragraph>U kunt een boek twee keer verlengen.</p> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-popover--tokens": {
+          "id": "molecules-popover--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(popoverCss, { caption: 'Tokens die de CSS van Popover gebruikt' }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">Uitleg</button> <alef-popover #uitleg label=\"Uitleg\"> <p alef-paragraph>U kunt een boek twee keer verlengen.</p> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-popover--keyboard-test": {
+          "id": "molecules-popover--keyboard-test",
+          "name": "Test: openen, sluiten en focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-row>${simple}<button alef-button type=\"button\">Volgende</button></alef-row>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">Uitleg</button> <alef-popover #uitleg label=\"Uitleg\"> <p alef-paragraph>U kunt een boek twee keer verlengen.</p> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-popover--dialog-test": {
+          "id": "molecules-popover--dialog-test",
+          "name": "Test: in een Dialog",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<button alef-button type=\"button\" (click)=\"dialog.open = true\">Openen</button> <alef-dialog heading=\"Boek\" closeLabel=\"Sluiten\" [(open)]=\"dialog.open\">${simple}</alef-dialog>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">Uitleg</button> <alef-popover #uitleg label=\"Uitleg\"> <p alef-paragraph>U kunt een boek twee keer verlengen.</p> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-popover--place-test": {
+          "id": "molecules-popover--place-test",
+          "name": "Test: plaats, schuiven en verdwijnen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div data-scroll style=\"block-size: 200px; overflow: auto\" tabindex=\"0\" role=\"region\" aria-label=\"Lijst\"> <div style=\"block-size: 600px; padding-block-start: 100px\"> @if (view.shown) { <button alef-button type=\"button\" [alef-popover-trigger]=\"lang\">Lang</button> } <alef-popover #lang label=\"Lang\"> <p alef-paragraph>${'Een lange uitleg over het lenen van boeken. '.repeat(120)}</p> <button alef-button type=\"button\" (click)=\"view.shown = false\">Haal weg</button> </alef-popover> </div> </div>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" type=\"button\" [alef-popover-trigger]=\"uitleg\">Uitleg</button> <alef-popover #uitleg label=\"Uitleg\"> <p alef-paragraph>U kunt een boek twee keer verlengen.</p> </alef-popover> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Popover } from './popover';\nimport { Button } from '../../button/src/button';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Heading } from '../../heading/src/heading';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { PopoverTrigger } from './popover';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Popover, Button, Dialog, Heading, Icon, Link, Paragraph, PopoverTrigger, Row, Stack, UnorderedList],\n  template: `<alef-popover",
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

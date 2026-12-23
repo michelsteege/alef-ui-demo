@@ -1,0 +1,582 @@
+{
+  "components": {
+    "molecules-date-input": {
+      "id": "molecules-date-input",
+      "name": "DateInput",
+      "path": "./projects/alef-ui/date-input/src/date-input.stories.ts",
+      "stories": {
+        "molecules-date-input--standard": {
+          "id": "molecules-date-input--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [dayLabel]=\"dayLabel\"\n      [monthLabel]=\"monthLabel\"\n      [yearLabel]=\"yearLabel\"\n      [pickerLabel]=\"pickerLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  legend = 'Wat is uw geboortedatum?';\n  hint = 'Bijvoorbeeld 31 3 1980';\n  error = '';\n  dayLabel = 'Dag';\n  monthLabel = 'Maand';\n  yearLabel = 'Jaar';\n  pickerLabel = '';\n  disabled = false;\n  required = false;\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-date-input legend=\"Wat is uw geboortedatum?\" hint=\"Bijvoorbeeld 31 3 1980\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [dayLabel]=\"dayLabel\"\n      [monthLabel]=\"monthLabel\"\n      [yearLabel]=\"yearLabel\"\n      [pickerLabel]=\"pickerLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  legend = ",
+            {
+              "kind": "field",
+              "arg": "legend",
+              "text": "'Wat is uw geboortedatum?'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'Bijvoorbeeld 31 3 1980'"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "''"
+            },
+            ";\n  dayLabel = ",
+            {
+              "kind": "field",
+              "arg": "dayLabel",
+              "text": "'Dag'"
+            },
+            ";\n  monthLabel = ",
+            {
+              "kind": "field",
+              "arg": "monthLabel",
+              "text": "'Maand'"
+            },
+            ";\n  yearLabel = ",
+            {
+              "kind": "field",
+              "arg": "yearLabel",
+              "text": "'Jaar'"
+            },
+            ";\n  pickerLabel = ",
+            {
+              "kind": "field",
+              "arg": "pickerLabel",
+              "text": "''"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-date-input--with-picker": {
+          "id": "molecules-date-input--with-picker",
+          "name": "Met kalenderknop",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [dayLabel]=\"dayLabel\"\n      [monthLabel]=\"monthLabel\"\n      [yearLabel]=\"yearLabel\"\n      [pickerLabel]=\"pickerLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  legend = 'Op welke dag wilt u langskomen?';\n  hint = '';\n  error = '';\n  dayLabel = 'Dag';\n  monthLabel = 'Maand';\n  yearLabel = 'Jaar';\n  pickerLabel = 'Kies een datum';\n  disabled = false;\n  required = false;\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-date-input legend=\"Op welke dag wilt u langskomen?\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" pickerLabel=\"Kies een datum\" min=\"2026-01-05\" max=\"2026-03-31\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [dayLabel]=\"dayLabel\"\n      [monthLabel]=\"monthLabel\"\n      [yearLabel]=\"yearLabel\"\n      [pickerLabel]=\"pickerLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  legend = ",
+            {
+              "kind": "field",
+              "arg": "legend",
+              "text": "'Op welke dag wilt u langskomen?'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "''"
+            },
+            ";\n  dayLabel = ",
+            {
+              "kind": "field",
+              "arg": "dayLabel",
+              "text": "'Dag'"
+            },
+            ";\n  monthLabel = ",
+            {
+              "kind": "field",
+              "arg": "monthLabel",
+              "text": "'Maand'"
+            },
+            ";\n  yearLabel = ",
+            {
+              "kind": "field",
+              "arg": "yearLabel",
+              "text": "'Jaar'"
+            },
+            ";\n  pickerLabel = ",
+            {
+              "kind": "field",
+              "arg": "pickerLabel",
+              "text": "'Kies een datum'"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-date-input--unavailable": {
+          "id": "molecules-date-input--unavailable",
+          "name": "Niet-beschikbare datums",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      #date\n      legend=\"Welke werkdag past u?\"\n      hint=\"Van maandag tot en met vrijdag, tot en met 31 maart 2026.\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n      pickerLabel=\"Kies een datum\"\n      min=\"2026-01-05\"\n      max=\"2026-03-31\"\n      [dateDisabled]=\"isWeekend\"\n      [(value)]=\"value\"\n      [error]=\"date.state() === 'unavailable' ? 'Kies een werkdag tot en met 31 maart 2026.' : ''\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `isWeekend`, `value` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-date-input #date legend=\"Op welke dag wilt u langskomen?\" hint=\"Van maandag tot en met vrijdag, tot en met 31 maart 2026.\" min=\"2026-01-05\" max=\"2026-03-31\" [dateDisabled]=\"isWeekend\" [error]=\"date.state() === 'unavailable' ? 'Kies een werkdag tot en met 31 maart 2026.' : ''\" … /> // isWeekend = (date: string): boolean => //   [0, 6].includes(new Date(date + 'T00:00Z').getUTCDay()); `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      #date\n      legend=\"Welke werkdag past u?\"\n      hint=\"Van maandag tot en met vrijdag, tot en met 31 maart 2026.\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n      pickerLabel=\"Kies een datum\"\n      min=\"2026-01-05\"\n      max=\"2026-03-31\"\n      [dateDisabled]=\"isWeekend\"\n      [(value)]=\"value\"\n      [error]=\"date.state() === 'unavailable' ? 'Kies een werkdag tot en met 31 maart 2026.' : ''\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-date-input--with-error": {
+          "id": "molecules-date-input--with-error",
+          "name": "Met fout",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n      value=\"2090-03-31\"\n    />`,\n})\nexport class DemoComponent {\n  legend = 'Wat is uw geboortedatum?';\n  hint = 'Bijvoorbeeld 31 3 1980';\n  error = 'Uw geboortedatum moet in het verleden liggen.';\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-date-input legend=\"Wat is uw geboortedatum?\" error=\"Uw geboortedatum moet in het verleden liggen.\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n      value=\"2090-03-31\"\n    />`,\n})\nexport class DemoComponent {\n  legend = ",
+            {
+              "kind": "field",
+              "arg": "legend",
+              "text": "'Wat is uw geboortedatum?'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'Bijvoorbeeld 31 3 1980'"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "'Uw geboortedatum moet in het verleden liggen.'"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-date-input--error-per-field": {
+          "id": "molecules-date-input--error-per-field",
+          "name": "Fout per veld",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      legend=\"Wat is uw geboortedatum?\"\n      error=\"Vul het jaar in met vier cijfers.\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-date-input #date legend=\"Wat is uw geboortedatum?\" [error]=\"date.state() === 'incomplete' ? 'Vul het jaar in met vier cijfers.' : ''\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      legend=\"Wat is uw geboortedatum?\"\n      error=\"Vul het jaar in met vier cijfers.\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-date-input--birthday": {
+          "id": "molecules-date-input--birthday",
+          "name": "Geboortedatum",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      legend=\"Wat is uw geboortedatum?\"\n      hint=\"Bijvoorbeeld 31 3 1980\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n      autocomplete=\"bday\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-date-input legend=\"Wat is uw geboortedatum?\" hint=\"Bijvoorbeeld 31 3 1980\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" autocomplete=\"bday\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      legend=\"Wat is uw geboortedatum?\"\n      hint=\"Bijvoorbeeld 31 3 1980\"\n      dayLabel=\"Dag\"\n      monthLabel=\"Maand\"\n      yearLabel=\"Jaar\"\n      autocomplete=\"bday\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-date-input--disabled": {
+          "id": "molecules-date-input--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [dayLabel]=\"dayLabel\"\n      [monthLabel]=\"monthLabel\"\n      [yearLabel]=\"yearLabel\"\n      [pickerLabel]=\"pickerLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  legend = 'Op welke dag wilt u langskomen?';\n  hint = '';\n  error = '';\n  dayLabel = 'Dag';\n  monthLabel = 'Maand';\n  yearLabel = 'Jaar';\n  pickerLabel = 'Kies een datum';\n  disabled = true;\n  required = false;\n}",
+          "warning": "Incomplete snippet: `...usage(` <alef-date-input legend=\"Op welke dag wilt u langskomen?\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" pickerLabel=\"Kies een datum\" disabled /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"legend\"\n      [hint]=\"hint\"\n      [error]=\"error\"\n      [dayLabel]=\"dayLabel\"\n      [monthLabel]=\"monthLabel\"\n      [yearLabel]=\"yearLabel\"\n      [pickerLabel]=\"pickerLabel\"\n      [disabled]=\"disabled\"\n      [required]=\"required\"\n    />`,\n})\nexport class DemoComponent {\n  legend = ",
+            {
+              "kind": "field",
+              "arg": "legend",
+              "text": "'Op welke dag wilt u langskomen?'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  error = ",
+            {
+              "kind": "field",
+              "arg": "error",
+              "text": "''"
+            },
+            ";\n  dayLabel = ",
+            {
+              "kind": "field",
+              "arg": "dayLabel",
+              "text": "'Dag'"
+            },
+            ";\n  monthLabel = ",
+            {
+              "kind": "field",
+              "arg": "monthLabel",
+              "text": "'Maand'"
+            },
+            ";\n  yearLabel = ",
+            {
+              "kind": "field",
+              "arg": "yearLabel",
+              "text": "'Jaar'"
+            },
+            ";\n  pickerLabel = ",
+            {
+              "kind": "field",
+              "arg": "pickerLabel",
+              "text": "'Kies een datum'"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "true"
+            },
+            ";\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-date-input--typing-and-paste": {
+          "id": "molecules-date-input--typing-and-paste",
+          "name": "Typen en plakken",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <form>\n      <alef-date-input\n        #component\n        legend=\"Wat is uw geboortedatum?\"\n        dayLabel=\"Dag\"\n        monthLabel=\"Maand\"\n        yearLabel=\"Jaar\"\n        idPrefix=\"geboorte\"\n        required\n        [error]=\"host.error()\"\n        [(value)]=\"host.date\"\n      />\n      <button\n        alef-button\n        appearance=\"secondary\"\n        (click)=\"host.component = component\"\n      >\n        Koppel\n      </button>\n    </form>`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `host` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-date-input legend=\"Wat is uw geboortedatum?\" hint=\"Bijvoorbeeld 31 3 1980\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <form>\n      <alef-date-input\n        #component\n        legend=\"Wat is uw geboortedatum?\"\n        dayLabel=\"Dag\"\n        monthLabel=\"Maand\"\n        yearLabel=\"Jaar\"\n        idPrefix=\"geboorte\"\n        required\n        [error]=\"host.error()\"\n        [(value)]=\"host.date\"\n      />\n      <button\n        alef-button\n        appearance=\"secondary\"\n        (click)=\"host.component = component\"\n      >\n        Koppel\n      </button>\n    </form>`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-date-input--picker": {
+          "id": "molecules-date-input--picker",
+          "name": "Kiezer",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <form>\n      <alef-date-input\n        legend=\"Op welke dag wilt u langskomen?\"\n        dayLabel=\"Dag\"\n        monthLabel=\"Maand\"\n        yearLabel=\"Jaar\"\n        pickerLabel=\"Kies een datum\"\n        min=\"2026-01-05\"\n        max=\"2026-03-31\"\n        [(value)]=\"host.date\"\n      />\n    </form>`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `host` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-date-input legend=\"Wat is uw geboortedatum?\" hint=\"Bijvoorbeeld 31 3 1980\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <form>\n      <alef-date-input\n        legend=\"Op welke dag wilt u langskomen?\"\n        dayLabel=\"Dag\"\n        monthLabel=\"Maand\"\n        yearLabel=\"Jaar\"\n        pickerLabel=\"Kies een datum\"\n        min=\"2026-01-05\"\n        max=\"2026-03-31\"\n        [(value)]=\"host.date\"\n      />\n    </form>`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-date-input--with-angular-forms": {
+          "id": "molecules-date-input--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack, ReactiveFormsModule],\n  template: `\n    <alef-stack gap=\"md\">\n      <alef-date-input\n        #date\n        legend=\"Op welke dag wilt u langskomen?\"\n        dayLabel=\"Dag\"\n        monthLabel=\"Maand\"\n        yearLabel=\"Jaar\"\n        [error]=\"control.invalid && control.touched ? 'Vul een bestaande datum in.' : ''\"\n        [value]=\"control.value\"\n        (valueChange)=\"control.setValue($event)\"\n      />\n      <div>\n        <button alef-button (click)=\"control.markAsTouched()\">Verstuur</button>\n        <button\n          alef-button\n          appearance=\"secondary\"\n          (click)=\"control.setValue('2026-03-01')\"\n        >\n          Eerste vrije dag\n        </button>\n        <button\n          alef-button\n          appearance=\"subtle\"\n          (click)=\"control.reset(); date.clear()\"\n        >\n          Wissen\n        </button>\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `control` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-date-input #date legend=\"Op welke dag wilt u langskomen?\" [error]=\"control.invalid && control.touched ? 'Vul een bestaande datum in.' : ''\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" [value]=\"control.value\" (valueChange)=\"control.setValue($event)\" /> <button alef-button appearance=\"subtle\" (click)=\"control.reset(); date.clear()\">Wissen</button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack, ReactiveFormsModule],\n  template: `\n    <alef-stack gap=\"md\">\n      <alef-date-input\n        #date\n        legend=\"Op welke dag wilt u langskomen?\"\n        dayLabel=\"Dag\"\n        monthLabel=\"Maand\"\n        yearLabel=\"Jaar\"\n        [error]=\"control.invalid && control.touched ? 'Vul een bestaande datum in.' : ''\"\n        [value]=\"control.value\"\n        (valueChange)=\"control.setValue($event)\"\n      />\n      <div>\n        <button alef-button (click)=\"control.markAsTouched()\">Verstuur</button>\n        <button\n          alef-button\n          appearance=\"secondary\"\n          (click)=\"control.setValue('2026-03-01')\"\n        >\n          Eerste vrije dag\n        </button>\n        <button\n          alef-button\n          appearance=\"subtle\"\n          (click)=\"control.reset(); date.clear()\"\n        >\n          Wissen\n        </button>\n      </div>\n    </alef-stack>`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-date-input--practice": {
+          "id": "molecules-date-input--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"'Wat is uw geboortedatum?'\"\n      [hint]=\"'Bijvoorbeeld 31 3 1980'\"\n      [error]=\"''\"\n      [dayLabel]=\"'Dag'\"\n      [monthLabel]=\"'Maand'\"\n      [yearLabel]=\"'Jaar'\"\n      [pickerLabel]=\"''\"\n      [disabled]=\"false\"\n      [required]=\"false\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <form novalidate style=\"margin: 0\" (submit)=\"$event.preventDefault(); form.bornState.set(born.state()); form.visitState.set(visit.state()); form.sent.set(true)\"> ${demoFields( `<alef-error-summary [errors]=\"form.errors()\"><h2 alef-heading appearance=\"level-4\">Controleer uw antwoorden</h2></alef-error-summary>`, `<alef-date-input #born idPrefix=\"afspraak-geboorte\" legend=\"${birthday}\" hint=\"Bijvoorbeeld 31 3 1980\" ${labels} autocomplete=\"bday\" [error]=\"form.bornError()\" [(value)]=\"form.born\" />`, `<alef-date-input #visit idPrefix=\"afspraak-bezoek\" legend=\"${appointment}\" hint=\"U kunt terecht tot en met 31 maart.\" ${labels} ${picker} min=\"2026-01-05\" max=\"2026-03-31\" [error]=\"form.visitError()\" [(value)]=\"form.visit\" />`, `<div><button alef-button type=\"submit\">Afspraak maken</button></div>`, )} </form> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <form novalidate (submit)=\"submit($event)\"> <alef-error-summary [errors]=\"errors()\"> <h2 alef-heading appearance=\"level-4\">Controleer uw antwoorden</h2> </alef-error-summary> <alef-date-input idPrefix=\"birth\" legend=\"Wat is uw geboortedatum?\" [error]=\"birthError()\" … /> <alef-date-input idPrefix=\"visit\" legend=\"Op welke dag wilt u langskomen?\" pickerLabel=\"Kies een datum\" … /> <button alef-button type=\"submit\">Afspraak maken</button> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Wat is uw geboortedatum?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Bijvoorbeeld 31 3 1980'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "''"
+            },
+            "\"\n      [dayLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "dayLabel",
+              "text": "'Dag'"
+            },
+            "\"\n      [monthLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "monthLabel",
+              "text": "'Maand'"
+            },
+            "\"\n      [yearLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "yearLabel",
+              "text": "'Jaar'"
+            },
+            "\"\n      [pickerLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pickerLabel",
+              "text": "''"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "autocomplete",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "dateDisabled",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "idPrefix",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-date-input--narrow": {
+          "id": "molecules-date-input--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"'Wat is uw geboortedatum?'\"\n      [hint]=\"'Bijvoorbeeld 31 3 1980'\"\n      [error]=\"''\"\n      [dayLabel]=\"'Dag'\"\n      [monthLabel]=\"'Maand'\"\n      [yearLabel]=\"'Jaar'\"\n      [pickerLabel]=\"''\"\n      [disabled]=\"false\"\n      [required]=\"false\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-date-input legend=\"Op welke dag wilt u langskomen op ons kantoor?\" hint=\"U kunt dit later nog wijzigen, ook als u verhinderd bent.\" error=\"Vul een bestaande datum in.\" ${labels} ${picker} />`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-date-input legend=\"Op welke dag wilt u langskomen op ons kantoor?\" pickerLabel=\"Kies een datum\" … /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Wat is uw geboortedatum?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Bijvoorbeeld 31 3 1980'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "''"
+            },
+            "\"\n      [dayLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "dayLabel",
+              "text": "'Dag'"
+            },
+            "\"\n      [monthLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "monthLabel",
+              "text": "'Maand'"
+            },
+            "\"\n      [yearLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "yearLabel",
+              "text": "'Jaar'"
+            },
+            "\"\n      [pickerLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pickerLabel",
+              "text": "''"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "autocomplete",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "dateDisabled",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "idPrefix",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-date-input--tokens": {
+          "id": "molecules-date-input--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"'Wat is uw geboortedatum?'\"\n      [hint]=\"'Bijvoorbeeld 31 3 1980'\"\n      [error]=\"''\"\n      [dayLabel]=\"'Dag'\"\n      [monthLabel]=\"'Maand'\"\n      [yearLabel]=\"'Jaar'\"\n      [pickerLabel]=\"''\"\n      [disabled]=\"false\"\n      [required]=\"false\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(dateInputCss, { caption: 'Tokens die de CSS van de date input gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-date-input legend=\"Wat is uw geboortedatum?\" hint=\"Bijvoorbeeld 31 3 1980\" dayLabel=\"Dag\" monthLabel=\"Maand\" yearLabel=\"Jaar\" [(value)]=\"date\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { DateInput } from './date-input';\nimport { Button } from '../../button/src/button';\nimport { ErrorSummary } from '../../error-summary/src/error-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [DateInput, Button, ErrorSummary, Heading, Stack],\n  template: `\n    <alef-date-input\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Wat is uw geboortedatum?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Bijvoorbeeld 31 3 1980'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "''"
+            },
+            "\"\n      [dayLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "dayLabel",
+              "text": "'Dag'"
+            },
+            "\"\n      [monthLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "monthLabel",
+              "text": "'Maand'"
+            },
+            "\"\n      [yearLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "yearLabel",
+              "text": "'Jaar'"
+            },
+            "\"\n      [pickerLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pickerLabel",
+              "text": "''"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "autocomplete",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "dateDisabled",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "idPrefix",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "max",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "min",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "value",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  valueChange(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

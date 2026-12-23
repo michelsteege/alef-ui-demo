@@ -1,0 +1,84 @@
+{
+  "components": {
+    "molecules-breadcrumb": {
+      "id": "molecules-breadcrumb",
+      "name": "Breadcrumb",
+      "path": "./projects/alef-ui/breadcrumb/src/breadcrumb.stories.ts",
+      "stories": {
+        "molecules-breadcrumb--standard": {
+          "id": "molecules-breadcrumb--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `path('Kruimelpad', items)` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--focused": {
+          "id": "molecules-breadcrumb--focused",
+          "name": "Met focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `path('Kruimelpad met focus', items)` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--without-current-link": {
+          "id": "molecules-breadcrumb--without-current-link",
+          "name": "Zonder link voor de huidige pagina",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `path('Pad met de huidige pagina als tekst', items, 'text') + path('Pad zonder de huidige pagina', items.slice(0, -1), 'none')` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- De huidige pagina als tekst --> <nav alef-breadcrumb aria-label=\"Kruimelpad\"> <ol> <li><a alef-breadcrumb-link href=\"/\">Home</a></li> <li><span aria-current=\"page\">Aanslagen</span></li> </ol> </nav> <!-- Zonder de huidige pagina --> <nav alef-breadcrumb aria-label=\"Kruimelpad\"> <ol> <li><a alef-breadcrumb-link href=\"/\">Home</a></li> <li><a alef-breadcrumb-link href=\"/aanslagen\">Aanslagen</a></li> </ol> </nav> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--practice": {
+          "id": "molecules-breadcrumb--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `path('Kruimelpad van het bezwaar', ['Home', 'Aanslagen', 'Aanslag 2025', 'Bezwaar maken']) + '<h3>Bezwaar maken</h3><p>U maakt bezwaar tegen de aanslag inkomstenbelasting 2025.</p>'` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--long-path": {
+          "id": "molecules-breadcrumb--long-path",
+          "name": "Lang pad",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( path('Lang kruimelpad', [ 'Home', 'Mijn gegevens', 'Inkomstenbelasting', 'Aanslagen', 'Aanslag 2025', 'Bezwaar tegen de voorlopige aanslag inkomstenbelasting en premie volksverzekeringen', ]), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--right-to-left": {
+          "id": "molecules-breadcrumb--right-to-left",
+          "name": "Rechts naar links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div dir=\"rtl\" lang=\"ar\">${path('مسار التنقل', ['الرئيسية', 'التقييمات', '2025'])}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(`<nav alef-breadcrumb aria-label=\"Kruimelpad\" dir=\"rtl\">…</nav>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--narrow": {
+          "id": "molecules-breadcrumb--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( path('Smal kruimelpad', [ 'Home', 'Voorlopigeaanslaginkomstenbelastingherinneringsbericht', 'Aanslag 2025', ]), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-breadcrumb--tokens": {
+          "id": "molecules-breadcrumb--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(breadcrumbCss, { caption: 'Tokens die de CSS van het component gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het component gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<nav alef-breadcrumb aria-label=\"Kruimelpad\">…</nav>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Breadcrumb } from './breadcrumb';\nimport { BreadcrumbLink } from './breadcrumb';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Breadcrumb, BreadcrumbLink],\n  template: `<nav alef-breadcrumb></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

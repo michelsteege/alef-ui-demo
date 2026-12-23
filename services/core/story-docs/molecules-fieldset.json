@@ -1,0 +1,372 @@
+{
+  "components": {
+    "molecules-fieldset": {
+      "id": "molecules-fieldset",
+      "name": "Fieldset",
+      "path": "./projects/alef-ui/fieldset/src/fieldset.stories.ts",
+      "stories": {
+        "molecules-fieldset--standard": {
+          "id": "molecules-fieldset--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset [legend]=\"legend\" [hint]=\"hint\" [error]=\"error\"> ${radios()} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"> <div> <input type=\"radio\" alef-radio-button id=\"post\" name=\"bericht\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> </div> <div> <input type=\"radio\" alef-radio-button id=\"email\" name=\"bericht\" value=\"email\" /> <label alef-form-label type=\"radio\" for=\"email\">Per e-mail</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--with-hint": {
+          "id": "molecules-fieldset--with-hint",
+          "name": "Met hint",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"'U kunt dit later nog wijzigen.'\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset [legend]=\"legend\" [hint]=\"hint\" [error]=\"error\"> ${radios()} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" hint=\"U kunt dit later nog wijzigen.\"> … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'U kunt dit later nog wijzigen.'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--with-error": {
+          "id": "molecules-fieldset--with-error",
+          "name": "Met foutmelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"'Kies hoe u bericht wilt ontvangen.'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset [legend]=\"legend\" [hint]=\"hint\" [error]=\"error\"> ${radios()} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" error=\"Kies hoe u bericht wilt ontvangen.\"> … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "'Kies hoe u bericht wilt ontvangen.'"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--with-hint-and-error": {
+          "id": "molecules-fieldset--with-hint-and-error",
+          "name": "Hint en foutmelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"'U kunt dit later nog wijzigen.'\"\n      [error]=\"'Kies hoe u bericht wilt ontvangen.'\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset [legend]=\"legend\" [hint]=\"hint\" [error]=\"error\"> ${radios()} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" hint=\"U kunt dit later nog wijzigen.\" error=\"Kies hoe u bericht wilt ontvangen.\" > … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'U kunt dit later nog wijzigen.'"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "'Kies hoe u bericht wilt ontvangen.'"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--error-contrast": {
+          "id": "molecules-fieldset--error-contrast",
+          "name": "Contrast van de foutmelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" error=\"${errorText}\"> ${radios()} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" error=\"Kies hoe u bericht wilt ontvangen.\"> … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--radio-group": {
+          "id": "molecules-fieldset--radio-group",
+          "name": "Radiogroep",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"> ${radios('radiogroep')} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"> <div> <input type=\"radio\" alef-radio-button id=\"post\" name=\"bericht\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> </div> <div> <input type=\"radio\" alef-radio-button id=\"email\" name=\"bericht\" value=\"email\" /> <label alef-form-label type=\"radio\" for=\"email\">Per e-mail</label> </div> <div> <input type=\"radio\" alef-radio-button id=\"app\" name=\"bericht\" value=\"app\" /> <label alef-form-label type=\"radio\" for=\"app\">Via de app</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--checkbox-group": {
+          "id": "molecules-fieldset--checkbox-group",
+          "name": "Checkboxgroep",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset legend=\"Welke berichten wilt u ontvangen?\" hint=\"U mag er meer dan één kiezen.\"> ${check('nieuws', 'Nieuwsbrief')} ${check('aanslag', 'Herinnering aan een aanslag')} ${check('storing', 'Melding bij een storing')} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Welke berichten wilt u ontvangen?\" hint=\"U mag er meer dan één kiezen.\"> <div> <input type=\"checkbox\" alef-checkbox id=\"nieuws\" name=\"nieuws\" /> <label alef-form-label type=\"checkbox\" for=\"nieuws\">Nieuwsbrief</label> </div> <div> <input type=\"checkbox\" alef-checkbox id=\"aanslag\" name=\"aanslag\" /> <label alef-form-label type=\"checkbox\" for=\"aanslag\">Herinnering aan een aanslag</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--filter": {
+          "id": "molecules-fieldset--filter",
+          "name": "Filterlijst",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `<alef-demo-filter />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-fieldset legend=\"Soort belasting\"> <div> <input type=\"checkbox\" alef-checkbox id=\"alle\" [alef-check-all]=\"zichtbareSoorten()\" [(chosen)]=\"gekozen\" /> <label alef-form-label type=\"checkbox\" for=\"alle\">Alle soorten</label> </div> @for (soort of zichtbareSoorten(); track soort) { <div> <input type=\"checkbox\" alef-checkbox [id]=\"soort\" [checked]=\"gekozen().includes(soort)\" (change)=\"kies(soort)\" /> <label alef-form-label type=\"checkbox\" [for]=\"soort\">{{ soort }}</label> </div> } </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `<alef-demo-filter />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--check-all-empty": {
+          "id": "molecules-fieldset--check-all-empty",
+          "name": "Test: alles kiezen zonder waarden",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\nimport { CheckAll } from '../../checkbox/src/check-all';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch, CheckAll],\n  template: `\n    <alef-fieldset legend=\"Leeg\">\n      <div>\n        <input type=\"checkbox\" alef-checkbox id=\"leeg\" [alef-check-all]=\"none\" />\n        <label alef-form-label type=\"checkbox\" for=\"leeg\">Alles</label>\n      </div>\n    </alef-fieldset>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `none` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"> <div> <input type=\"radio\" alef-radio-button id=\"post\" name=\"bericht\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> </div> <div> <input type=\"radio\" alef-radio-button id=\"email\" name=\"bericht\" value=\"email\" /> <label alef-form-label type=\"radio\" for=\"email\">Per e-mail</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\nimport { CheckAll } from '../../checkbox/src/check-all';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch, CheckAll],\n  template: `\n    <alef-fieldset legend=\"Leeg\">\n      <div>\n        <input type=\"checkbox\" alef-checkbox id=\"leeg\" [alef-check-all]=\"none\" />\n        <label alef-form-label type=\"checkbox\" for=\"leeg\">Alles</label>\n      </div>\n    </alef-fieldset>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--switch-group": {
+          "id": "molecules-fieldset--switch-group",
+          "name": "Schakelaars",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset legend=\"Berichten\">\n      <div style=\"display: flex; align-items: center\">\n        <input type=\"checkbox\" alef-switch id=\"s-email\" checked />\n        <label\n          alef-form-label\n          type=\"checkbox\"\n          for=\"s-email\"\n        >\n          E-mail bij een nieuw bericht\n        </label>\n      </div>\n      <div style=\"display: flex; align-items: center\">\n        <input type=\"checkbox\" alef-switch id=\"s-betaling\" />\n        <label\n          alef-form-label\n          type=\"checkbox\"\n          for=\"s-betaling\"\n        >\n          Herinnering voor een betaling\n        </label>\n      </div>\n    </alef-fieldset>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-fieldset legend=\"Berichten\"> <div> <input type=\"checkbox\" alef-switch id=\"email\" checked /> <label alef-form-label type=\"checkbox\" for=\"email\">E-mail bij een nieuw bericht</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset legend=\"Berichten\">\n      <div style=\"display: flex; align-items: center\">\n        <input type=\"checkbox\" alef-switch id=\"s-email\" checked />\n        <label\n          alef-form-label\n          type=\"checkbox\"\n          for=\"s-email\"\n        >\n          E-mail bij een nieuw bericht\n        </label>\n      </div>\n      <div style=\"display: flex; align-items: center\">\n        <input type=\"checkbox\" alef-switch id=\"s-betaling\" />\n        <label\n          alef-form-label\n          type=\"checkbox\"\n          for=\"s-betaling\"\n        >\n          Herinnering voor een betaling\n        </label>\n      </div>\n    </alef-fieldset>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--single-checkbox-with-error": {
+          "id": "molecules-fieldset--single-checkbox-with-error",
+          "name": "Eén vinkje met fout",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset legend=\"Voorwaarden\" error=\"${termsError}\"> ${check('voorwaarden', 'Ik ga akkoord met de voorwaarden')} </alef-fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Voorwaarden\" error=\"U moet akkoord gaan met de voorwaarden.\"> <div> <input type=\"checkbox\" alef-checkbox id=\"voorwaarden\" name=\"voorwaarden\" /> <label alef-form-label type=\"checkbox\" for=\"voorwaarden\">Ik ga akkoord met de voorwaarden</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--with-angular-forms": {
+          "id": "molecules-fieldset--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch, ReactiveFormsModule],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" [error]=\"keuze.invalid && keuze.touched ? '${errorText}' : ''\"> ${option('post', 'Per post')}${option('email', 'Per e-mail')} </alef-fieldset> <button alef-button type=\"button\" (click)=\"keuze.markAsTouched()\">Verstuur</button> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" [error]=\"keuze.invalid && keuze.touched ? 'Kies hoe u bericht wilt ontvangen.' : ''\" > <div> <input type=\"radio\" alef-radio-button id=\"post\" name=\"bericht\" value=\"post\" [formControl]=\"keuze\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> </div> … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch, ReactiveFormsModule],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--practice": {
+          "id": "molecules-fieldset--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<form style=\"margin: 0\">${demoFields( `<alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\">${radios('praktijk')}</alef-fieldset>`, `<alef-fieldset legend=\"Welke berichten wilt u ontvangen?\" hint=\"U mag er meer dan één kiezen.\" error=\"Kies er minstens één.\"> ${check('p-nieuws', 'Nieuwsbrief')}${check('p-aanslag', 'Herinnering aan een aanslag')} </alef-fieldset>`, `<alef-fieldset legend=\"Voorwaarden\" error=\"${termsError}\"> ${check('p-voorwaarden', 'Ik ga akkoord met de voorwaarden')} </alef-fieldset>`, )}</form>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <form> <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\">…</alef-fieldset> <alef-fieldset legend=\"Welke berichten wilt u ontvangen?\" error=\"Kies er minstens één.\">…</alef-fieldset> <alef-fieldset legend=\"Voorwaarden\" error=\"U moet akkoord gaan met de voorwaarden.\">…</alef-fieldset> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--narrow": {
+          "id": "molecules-fieldset--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\"> <alef-fieldset legend=\"Hoe wilt u dat wij uw aanslag en andere berichten aan u sturen?\" hint=\"U kunt dit later nog wijzigen, ook als u verhuist.\" error=\"${errorText}\"> ${radios('smal')} </alef-fieldset> </div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u dat wij uw aanslag en andere berichten aan u sturen?\" hint=\"U kunt dit later nog wijzigen, ook als u verhuist.\" error=\"Kies hoe u bericht wilt ontvangen.\" > … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--without-options": {
+          "id": "molecules-fieldset--without-options",
+          "name": "Zonder opties (melding in dev-modus)",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `<alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"></alef-fieldset>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"> <div> <input type=\"radio\" alef-radio-button id=\"post\" name=\"bericht\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> </div> <div> <input type=\"radio\" alef-radio-button id=\"email\" name=\"bericht\" value=\"email\" /> <label alef-form-label type=\"radio\" for=\"email\">Per e-mail</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `<alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"></alef-fieldset>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-fieldset--tokens": {
+          "id": "molecules-fieldset--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"'Hoe wilt u bericht ontvangen?'\"\n      [hint]=\"undefined\"\n      [error]=\"undefined\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(fieldsetCss, { caption: 'Tokens die de CSS van de fieldset gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de fieldset gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\"> <div> <input type=\"radio\" alef-radio-button id=\"post\" name=\"bericht\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"post\">Per post</label> </div> <div> <input type=\"radio\" alef-radio-button id=\"email\" name=\"bericht\" value=\"email\" /> <label alef-form-label type=\"radio\" for=\"email\">Per e-mail</label> </div> </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Fieldset } from './fieldset';\nimport { Button } from '../../button/src/button';\nimport { Checkbox } from '../../checkbox/src/checkbox';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { Switch } from '../../switch/src/switch';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Fieldset, Button, Checkbox, RadioButton, FormLabel, Stack, Switch],\n  template: `\n    <alef-fieldset\n      [legend]=\"",
+            {
+              "kind": "bind",
+              "arg": "legend",
+              "text": "'Hoe wilt u bericht ontvangen?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "undefined"
+            },
+            "\"\n      [error]=\"",
+            {
+              "kind": "bind",
+              "arg": "error",
+              "text": "undefined"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

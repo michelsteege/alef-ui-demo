@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-number-badge": {
+      "id": "atoms-number-badge",
+      "name": "atoms-number-badge",
+      "docs": {
+        "atoms-number-badge--docs": {
+          "id": "atoms-number-badge--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/number-badge/src/number-badge.mdx",
+          "title": "Atoms/Number badge",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as BadgeStories from './number-badge.stories';\n\n<Meta of={BadgeStories} />\n\n<Title />\n\n## Wat het doet\n\nEen getalbadge toont een klein getal, zoals het aantal ongelezen berichten, vaak naast een link of een knop. Het component geeft het getal de kleur, de ronding en de minimale maat uit het thema.\n\n## Gebruik\n\n```ts\nimport { NumberBadge } from 'alef-ui/number-badge';\n```\n\n```html\n<alef-number-badge [value]=\"3\" label=\"3 nieuwe berichten\" />\n```\n\n## Wanneer gebruik je het\n\n- Om een aantal bij iets anders te tonen, zoals ongelezen berichten of openstaande taken.\n- Wanneer het getal zelf het zichtbare deel is, en een zin de volledige betekenis geeft.\n\n## Wanneer niet\n\n- Om een status te tonen: gebruik de statusbadge (Status badge).\n- Voor een getal in lopende tekst of een tabel. Dat is gewone tekst.\n- Zonder `label`. Een los getal zegt een schermlezer niets.\n\n## Voorbeeld\n\n<Canvas of={BadgeStories.Standard} />\n<Controls of={BadgeStories.Standard} />\n\n## Opties\n\n### Groot getal\n\nDe badge groeit mee met het getal en blijft leesbaar.\n\n<Canvas of={BadgeStories.Large} />\n\n## In de praktijk\n\nZet de badge in de link of knop waar het getal bij hoort. Zo wordt de toegankelijke naam van de link de linktekst plus het label, bijvoorbeeld \"Berichten 3 nieuwe berichten\". Het zichtbare getal telt dan niet nog eens mee.\n\n<Canvas of={BadgeStories.Practice} />\n\n## Toegankelijkheid\n\n- Het getal is zichtbaar en voor hulpmiddelen verborgen (`aria-hidden`). In plaats daarvan staat de tekst van `label` in een visueel verborgen element. Een schermlezer hoort dus de hele zin, zoals \"3 nieuwe berichten\", nooit alleen \"3\".\n- We kozen een visueel verborgen tekst boven `<data>` en `aria-label`. Die tekst is gewone inhoud, werkt zo in een link of knop, en `aria-label` op een element zonder rol wordt door schermlezers niet betrouwbaar voorgelezen.\n- Zet `label` altijd op de volledige zin met het getal erin, in de taal van de pagina.\n- Het contrast van het getal op de achtergrond klopt in licht en in donker.\n\n## Smal en zoom\n\nDe badge is klein en loopt niet uit zijn plek. Een groot getal maakt hem breder, niet hoger.\n\n## Tokens\n\nDe badge gebruikt deze tokens. De lijst komt uit de CSS van de badge. Zet zo'n variabele op een ouder of op de badge om die eigenschap te wijzigen.\n\n<Canvas of={BadgeStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een getalbadge toont een klein getal, zoals het aantal ongelezen berichten..."
+        }
+      }
+    }
+  }
+}

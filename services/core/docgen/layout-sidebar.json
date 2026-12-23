@@ -1,0 +1,71 @@
+{
+  "components": {
+    "layout-sidebar": {
+      "id": "layout-sidebar",
+      "path": "./projects/alef-ui/sidebar/src/sidebar.stories.ts",
+      "name": "Sidebar",
+      "description": "A page with a column at the start (`[alef-sidebar-start]`), at the end (`[alef-sidebar-end]`), or\nboth. The page scrolls, and with `sticky` the columns stay in view. With a label, a column that does not\nfit beside the content starts closed behind a button with that text.",
+      "jsDocTags": {},
+      "argTypes": {
+        "endLabel": {
+          "name": "endLabel",
+          "description": "The text of the button for the end column, shown only when the column is above the content.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "startLabel": {
+          "name": "startLabel",
+          "description": "The text of the button for the start column, shown only when the column is above the content.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "sticky": {
+          "name": "sticky",
+          "description": "Keeps the columns in view while the page scrolls, at `--alef-sticky-offset` from the top.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type SidebarInputs = {\n  /** The text of the button for the end column, shown only when the column is above the content. */\n  endLabel?: string;\n  /** The text of the button for the start column, shown only when the column is above the content. */\n  startLabel?: string;\n  /**\n   * Keeps the columns in view while the page scrolls, at `--alef-sticky-offset` from the top.\n   *\n   * @default false\n   */\n  sticky?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Sidebar",
+        "selector": "alef-sidebar",
+        "standalone": true,
+        "inputs": [
+          "endLabel",
+          "startLabel",
+          "sticky"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

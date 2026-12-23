@@ -1,0 +1,92 @@
+{
+  "components": {
+    "molecules-tabs": {
+      "id": "molecules-tabs",
+      "path": "./projects/alef-ui/tabs/src/tabs.stories.ts",
+      "name": "Tabs",
+      "description": "Tabs after the WAI-ARIA tabs pattern: a list of tabs with one panel shown.",
+      "jsDocTags": {},
+      "argTypes": {
+        "activation": {
+          "name": "activation",
+          "type": {
+            "name": "enum",
+            "value": [
+              "auto",
+              "manual"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefTabsActivation"
+            },
+            "defaultValue": {
+              "summary": "auto"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the list of tabs.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "The value of the selected tab. Empty, unknown or disabled: the first enabled tab is shown and\nthe value stays as it is.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "selectedChange": {
+          "name": "selectedChange",
+          "description": "The value of the selected tab. Empty, unknown or disabled: the first enabled tab is shown and\nthe value stays as it is.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "selectedChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string) => void"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TabsInputs = {\n  /** @default auto */\n  activation?: AlefTabsActivation;\n  /** The accessible name of the list of tabs. */\n  label: string;\n  /**\n   * The value of the selected tab. Empty, unknown or disabled: the first enabled tab is shown and\n   * the value stays as it is.\n   */\n  selected?: string; // two-way: [(selected)]\n}\n```\n\n## Outputs\n\n```\nexport type TabsOutputs = {\n  /**\n   * The value of the selected tab. Empty, unknown or disabled: the first enabled tab is shown and\n   * the value stays as it is.\n   */\n  selectedChange: (e: string) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Tabs",
+        "selector": "alef-tabs",
+        "standalone": true,
+        "inputs": [
+          "activation",
+          "label",
+          "selected"
+        ],
+        "outputs": [
+          "selectedChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

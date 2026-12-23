@@ -1,0 +1,327 @@
+{
+  "components": {
+    "molecules-menu": {
+      "id": "molecules-menu",
+      "name": "Menu",
+      "path": "./projects/alef-ui/menu/src/menu.stories.ts",
+      "stories": {
+        "molecules-menu--standard": {
+          "id": "molecules-menu--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `standard.replace('label=\"Acties\"', '[label]=\"label\"')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--standard-test": {
+          "id": "molecules-menu--standard-test",
+          "name": "Test: standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `standard.replace('label=\"Acties\"', '[label]=\"label\"')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--context": {
+          "id": "molecules-menu--context",
+          "name": "Contextmenu",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `contextArea` could not be resolved statically.\nIncomplete snippet: `...usage(` <div [alef-context-menu]=\"acties\" (contextOpen)=\"selected = $event.element\">…</div> <alef-menu #acties label=\"Acties\"> <button alef-menu-item (click)=\"view()\">Bekijken</button> <button alef-menu-item (click)=\"download()\">Downloaden</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--context-test": {
+          "id": "molecules-menu--context-test",
+          "name": "Test: contextmenu",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `contextArea` could not be resolved statically.\nIncomplete snippet: `...usage(` <div [alef-context-menu]=\"acties\" (contextOpen)=\"selected = $event.element\">…</div> <alef-menu #acties label=\"Acties\"> <button alef-menu-item (click)=\"view()\">Bekijken</button> <button alef-menu-item (click)=\"download()\">Downloaden</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--icons-and-shortcuts": {
+          "id": "molecules-menu--icons-and-shortcuts",
+          "name": "Met iconen en sneltekst",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `icons` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-menu #acties label=\"Bewerken\"> <button alef-menu-item aria-keyshortcuts=\"F2\"> <alef-icon>…</alef-icon> Naam wijzigen <alef-menu-shortcut>F2</alef-menu-shortcut> </button> <hr alef-menu-separator /> <a alef-menu-item href=\"/hulp\">Hulp bij deze gegevens</a> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--icons-test": {
+          "id": "molecules-menu--icons-test",
+          "name": "Test: iconen en links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `icons` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-menu #acties label=\"Bewerken\"> <button alef-menu-item aria-keyshortcuts=\"F2\"> <alef-icon>…</alef-icon> Naam wijzigen <alef-menu-shortcut>F2</alef-menu-shortcut> </button> <hr alef-menu-separator /> <a alef-menu-item href=\"/hulp\">Hulp bij deze gegevens</a> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--keys": {
+          "id": "molecules-menu--keys",
+          "name": "Sneltoets",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Shortcut } from '../../shortcuts/src/shortcut';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox, Shortcut],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack> <alef-row>${trigger()}</alef-row> <alef-menu #acties label=\"Acties\"> ${item('Downloaden', 'alef-shortcut=\"alt+shift+d\"')} ${item('Naam wijzigen', 'alef-shortcut=\"f2\"')} </alef-menu> ${result} </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button type=\"button\" [alef-menu-trigger]=\"acties\">Acties</button> <alef-menu #acties label=\"Acties\"> <button alef-menu-item alef-shortcut=\"alt+shift+d\" (click)=\"download()\">Downloaden</button> <button alef-menu-item alef-shortcut=\"f2\" (click)=\"rename()\">Naam wijzigen</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Shortcut } from '../../shortcuts/src/shortcut';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox, Shortcut],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--options": {
+          "id": "molecules-menu--options",
+          "name": "Aanvinken en kiezen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `options` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-menu #weergave label=\"Weergave\"> <button alef-menu-item [checked]=\"grid\" (click)=\"grid = !grid\">Raster tonen</button> <hr alef-menu-separator /> <div role=\"group\" aria-label=\"Sorteren\"> <button alef-menu-item radio [checked]=\"sort === 'date'\" (click)=\"sort = 'date'\">Op datum</button> <button alef-menu-item radio [checked]=\"sort === 'amount'\" (click)=\"sort = 'amount'\">Op bedrag</button> </div> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--options-test": {
+          "id": "molecules-menu--options-test",
+          "name": "Test: aanvinken",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `options` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-menu #weergave label=\"Weergave\"> <button alef-menu-item [checked]=\"grid\" (click)=\"grid = !grid\">Raster tonen</button> <hr alef-menu-separator /> <div role=\"group\" aria-label=\"Sorteren\"> <button alef-menu-item radio [checked]=\"sort === 'date'\" (click)=\"sort = 'date'\">Op datum</button> <button alef-menu-item radio [checked]=\"sort === 'amount'\" (click)=\"sort = 'amount'\">Op bedrag</button> </div> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--disabled": {
+          "id": "molecules-menu--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `disabled` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-menu #acties label=\"Acties\"> <button alef-menu-item (click)=\"view()\">Bekijken</button> <button alef-menu-item disabled>Wijzigen</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--disabled-test": {
+          "id": "molecules-menu--disabled-test",
+          "name": "Test: uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `disabled` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-menu #acties label=\"Acties\"> <button alef-menu-item (click)=\"view()\">Bekijken</button> <button alef-menu-item disabled>Wijzigen</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--in-dialog": {
+          "id": "molecules-menu--in-dialog",
+          "name": "In een Dialog",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `inDialog` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Uw gegevens\" closeLabel=\"Sluiten\"> <button alef-button [alef-menu-trigger]=\"acties\">Acties</button> <alef-menu #acties label=\"Acties\">…</alef-menu> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--in-dialog-test": {
+          "id": "molecules-menu--in-dialog-test",
+          "name": "Test: in een dialog",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `inDialog` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Uw gegevens\" closeLabel=\"Sluiten\"> <button alef-button [alef-menu-trigger]=\"acties\">Acties</button> <alef-menu #acties label=\"Acties\">…</alef-menu> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--practice": {
+          "id": "molecules-menu--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `practice` could not be resolved statically.\nIncomplete snippet: `...usage(` <table alef-table> <tbody> @for (assessment of assessments; track assessment.id) { <tr [alef-context-menu]=\"actions\" (contextOpen)=\"selected = assessment\"> <th scope=\"row\">{{ assessment.name }}</th> <td> <button alef-button appearance=\"subtle\" [alef-menu-trigger]=\"actions\" [attr.aria-label]=\"'Acties voor ' + assessment.name\" (click)=\"selected = assessment\" (keydown.arrowdown)=\"selected = assessment\" (keydown.arrowup)=\"selected = assessment\"> Acties </button> </td> </tr> } </tbody> </table> <alef-menu #actions [label]=\"'Acties voor ' + selected?.name\"> <button alef-menu-item (click)=\"view(selected)\">Bekijken</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--practice-test": {
+          "id": "molecules-menu--practice-test",
+          "name": "Test: in de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `practice` could not be resolved statically.\nIncomplete snippet: `...usage(` <table alef-table> <tbody> @for (assessment of assessments; track assessment.id) { <tr [alef-context-menu]=\"actions\" (contextOpen)=\"selected = assessment\"> <th scope=\"row\">{{ assessment.name }}</th> <td> <button alef-button appearance=\"subtle\" [alef-menu-trigger]=\"actions\" [attr.aria-label]=\"'Acties voor ' + assessment.name\" (click)=\"selected = assessment\" (keydown.arrowdown)=\"selected = assessment\" (keydown.arrowup)=\"selected = assessment\"> Acties </button> </td> </tr> } </tbody> </table> <alef-menu #actions [label]=\"'Acties voor ' + selected?.name\"> <button alef-menu-item (click)=\"view(selected)\">Bekijken</button> </alef-menu> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--cleanup-test": {
+          "id": "molecules-menu--cleanup-test",
+          "name": "Test: opruimen en focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `cleanup` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--hidden-test": {
+          "id": "molecules-menu--hidden-test",
+          "name": "Test: verborgen item",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Shortcut } from '../../shortcuts/src/shortcut';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox, Shortcut],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div>${trigger()}</div> <alef-menu #acties label=\"Acties\"> ${item('Archiveren', 'hidden')} ${item('Downloaden', 'alef-shortcut=\"alt+shift+d\"')} ${item('Delen', 'hidden')} ${item('Verwijderen')} ${item('Herstellen', 'hidden')} </alef-menu> `` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { Shortcut } from '../../shortcuts/src/shortcut';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox, Shortcut],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--motion-test": {
+          "id": "molecules-menu--motion-test",
+          "name": "Test: beweging",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `standard` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--narrow": {
+          "id": "molecules-menu--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(narrow, { inlineSize: '320px', caption: '320 px breed' })` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--narrow-test": {
+          "id": "molecules-menu--narrow-test",
+          "name": "Test: smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(narrow, { inlineSize: '320px', caption: '320 px breed' })` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-menu--tokens": {
+          "id": "molecules-menu--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"'Acties'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(menuCss, { caption: 'Tokens van Menu', tokenPrefix: '--utrecht-listbox-', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Menu } from './menu';\nimport { Button } from '../../button/src/button';\nimport { ContextMenu, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger } from './menu';\nimport { Dialog } from '../../dialog/src/dialog';\nimport { Icon } from '../../icon/src/icon';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Row } from '../../row/src/row';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Menu, Button, ContextMenu, Dialog, Icon, Link, MenuItem, MenuSeparator, MenuShortcut, MenuTrigger, Paragraph, Row, Stack, Table, TableCell, TableContainer, Textbox],\n  template: `<alef-menu [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Acties'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,133 @@
+{
+  "components": {
+    "molecules-table-of-contents": {
+      "id": "molecules-table-of-contents",
+      "name": "TableOfContents",
+      "path": "./projects/alef-ui/table-of-contents/src/table-of-contents.stories.ts",
+      "stories": {
+        "molecules-table-of-contents--standard": {
+          "id": "molecules-table-of-contents--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `page('toc')` could not be resolved statically.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly parts: AlefContentsItem[] = [ { id: 'lenen', label: 'Lenen' }, { id: 'terug', label: 'Terugbrengen', children: [{ id: 'boete', label: 'Boete' }] }, ]; // In de template: <alef-table-of-contents label=\"Op deze pagina\" [items]=\"parts\" sticky /> <h2 alef-heading id=\"lenen\">Lenen</h2> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents",
+            {
+              "kind": "prop",
+              "arg": "items",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table-of-contents--narrow": {
+          "id": "molecules-table-of-contents--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(`<alef-table-of-contents label=\"Op deze pagina\" [items]=\"items\" />`, { inlineSize: '320px', caption: '320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly parts: AlefContentsItem[] = [ { id: 'lenen', label: 'Lenen' }, { id: 'terug', label: 'Terugbrengen', children: [{ id: 'boete', label: 'Boete' }] }, ]; // In de template: <alef-table-of-contents label=\"Op deze pagina\" [items]=\"parts\" sticky /> <h2 alef-heading id=\"lenen\">Lenen</h2> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents",
+            {
+              "kind": "prop",
+              "arg": "items",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table-of-contents--tokens": {
+          "id": "molecules-table-of-contents--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(contentsCss, { caption: 'Tokens die de CSS van de inhoudsopgave gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly parts: AlefContentsItem[] = [ { id: 'lenen', label: 'Lenen' }, { id: 'terug', label: 'Terugbrengen', children: [{ id: 'boete', label: 'Boete' }] }, ]; // In de template: <alef-table-of-contents label=\"Op deze pagina\" [items]=\"parts\" sticky /> <h2 alef-heading id=\"lenen\">Lenen</h2> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents",
+            {
+              "kind": "prop",
+              "arg": "items",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table-of-contents--spy-test": {
+          "id": "molecules-table-of-contents--spy-test",
+          "name": "Test: meelopen en scrollen",
+          "snippet": "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `page('test')` could not be resolved statically.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly parts: AlefContentsItem[] = [ { id: 'lenen', label: 'Lenen' }, { id: 'terug', label: 'Terugbrengen', children: [{ id: 'boete', label: 'Boete' }] }, ]; // In de template: <alef-table-of-contents label=\"Op deze pagina\" [items]=\"parts\" sticky /> <h2 alef-heading id=\"lenen\">Lenen</h2> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `<alef-table-of-contents",
+            {
+              "kind": "prop",
+              "arg": "items",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "label",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "sticky",
+              "text": "",
+              "space": " "
+            },
+            " />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table-of-contents--closed-test": {
+          "id": "molecules-table-of-contents--closed-test",
+          "name": "Test: in een dichte sectie",
+          "snippet": "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `\n    <alef-table-of-contents label=\"Op deze pagina\" [items]=\"items\" />\n    <details>\n      <summary>Meer</summary>\n      <h2 alef-heading id=\"dicht-kop\">Techniek</h2>\n    </details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `items` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` // In de component-class: protected readonly parts: AlefContentsItem[] = [ { id: 'lenen', label: 'Lenen' }, { id: 'terug', label: 'Terugbrengen', children: [{ id: 'boete', label: 'Boete' }] }, ]; // In de template: <alef-table-of-contents label=\"Op deze pagina\" [items]=\"parts\" sticky /> <h2 alef-heading id=\"lenen\">Lenen</h2> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TableOfContents } from './table-of-contents';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TableOfContents, Heading, Paragraph, Stack],\n  template: `\n    <alef-table-of-contents label=\"Op deze pagina\" [items]=\"items\" />\n    <details>\n      <summary>Meer</summary>\n      <h2 alef-heading id=\"dicht-kop\">Techniek</h2>\n    </details>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

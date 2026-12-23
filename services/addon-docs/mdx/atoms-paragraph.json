@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-paragraph": {
+      "id": "atoms-paragraph",
+      "name": "atoms-paragraph",
+      "docs": {
+        "atoms-paragraph--docs": {
+          "id": "atoms-paragraph--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/paragraph/src/paragraph.mdx",
+          "title": "Atoms/Paragraph",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as ParagraphStories from './paragraph.stories';\n\n<Meta of={ParagraphStories} />\n\n<Title />\n\n## Wat het doet\n\nEen alinea toont lopende tekst. Het component versterkt een native `p` met de kleur, het lettertype, de grootte en de regelhoogte uit het thema. Met `lead` wordt het een grotere inleidende alinea.\n\n## Gebruik\n\n```ts\nimport { Paragraph } from 'alef-ui/paragraph';\n```\n\n```html\n<p alef-paragraph>Een alinea tekst.</p>\n<p alef-paragraph lead>Een inleiding.</p>\n```\n\n## Wanneer gebruik je het\n\n- Voor lopende tekst op een pagina.\n- Met `lead` voor de inleiding direct onder de kop van een pagina of sectie.\n\n## Wanneer niet\n\n- Voor een titel: gebruik een kop (zie Heading).\n- Voor een opsomming: gebruik een lijst.\n- Meerdere `lead`-alinea's op één plek: de inleiding is er één, de rest is gewone tekst.\n\n## Voorbeeld\n\n<Canvas of={ParagraphStories.Standard} />\n<Controls of={ParagraphStories.Standard} />\n\n## Opties\n\n### Lead\n\nEen grotere alinea voor de inleiding.\n\n<Canvas of={ParagraphStories.Lead} />\n\n## In de praktijk\n\nEen paginakop met een inleiding en een gewone alinea. De afstand tussen de blokken komt van de stack, niet van de alinea.\n\n<Canvas of={ParagraphStories.Practice} />\n\n## Toegankelijkheid\n\n- Het element is een native `p`. De tekst is van de aanroeper, in de taal van de pagina.\n- `lead` is alleen uiterlijk. Het verandert de betekenis niet.\n- De tekstkleur houdt contrast in licht en in donker.\n- De alinea heeft geen eigen marge. De themawaarden voor `margin-block-start` en `margin-block-end` zijn nul en vervangen de marge van de browser. De afstand tussen blokken regelt de layout, bijvoorbeeld de stack.\n\n## Smal en zoom\n\nEen lange alinea wikkelt over meer regels. Bij 320 px en bij 200% zoom loopt er niets over en komt er geen horizontale scrollbalk.\n\n<Canvas of={ParagraphStories.Narrow} />\n\n## Tokens\n\nDe alinea gebruikt deze tokens. De lijst komt uit de CSS van de alinea. Zet zo'n variabele op een ouder of op de alinea om die eigenschap te wijzigen.\n\n<Canvas of={ParagraphStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een alinea toont lopende tekst. Het component versterkt een native `p` met..."
+        }
+      }
+    }
+  }
+}

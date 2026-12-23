@@ -1,0 +1,670 @@
+{
+  "components": {
+    "molecules-table": {
+      "id": "molecules-table",
+      "name": "Table",
+      "path": "./projects/alef-ui/table/src/table.stories.ts",
+      "stories": {
+        "molecules-table--standard": {
+          "id": "molecules-table--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `container('Uw aanslagen', simpleTable)` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Soort</th><th scope=\"col\">Aanslag</th></tr> </thead> <tbody> <tr><th scope=\"row\">2025</th><td>Inkomstenbelasting</td><td>Definitief</td></tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--amounts": {
+          "id": "molecules-table--amounts",
+          "name": "Bedragen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `container('Te betalen in 2025', amountsTable)` could not be resolved statically.\nIncomplete snippet: `...usage(` <table alef-table> <caption>Te betalen in 2025</caption> <thead> <tr> <th scope=\"col\">Soort belasting</th> <th scope=\"col\" alef-table-cell align=\"end\">Bedrag</th> </tr> </thead> <tbody> <tr> <th scope=\"row\">Inkomstenbelasting</th> <td alef-table-cell align=\"end\">€&nbsp;1.284,00</td> </tr> </tbody> <tfoot> <tr> <th scope=\"row\">Totaal</th> <td alef-table-cell align=\"end\">€&nbsp;1.284,00</td> </tr> </tfoot> </table> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--with-status": {
+          "id": "molecules-table--with-status",
+          "name": "Met status",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `container('Status van uw aanslagen', statusTable('Status van uw aanslagen'))` could not be resolved statically.\nIncomplete snippet: `...usage(` <tr> <th scope=\"row\">2024</th> <td><alef-status-badge status=\"warning\">Nog te betalen</alef-status-badge></td> <td><a alef-link href=\"/aanslagen/2024\">Bekijk aanslag 2024</a></td> </tr> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--wide": {
+          "id": "molecules-table--wide",
+          "name": "Breed",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(container('Aanslagen per jaar', statusTable('Aanslagen per jaar')), { inlineSize: '320px', caption: '320 px: de tabel past niet', }) + demoFrame(container('Kort overzicht', simpleTable), { inlineSize: '40rem', caption: '40 rem: de tabel past', })` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Aanslagen per jaar\"> <table alef-table>…</table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--hover": {
+          "id": "molecules-table--hover",
+          "name": "Met hover",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => demo('caption=\"Aanslagen met hover\" hoverable links')` could not be resolved statically.\nIncomplete snippet: `...usage(` <table alef-table hoverable> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Details</th></tr> </thead> <tbody> <tr> <th scope=\"row\">2025</th> <td><a alef-link href=\"/aanslagen/2025\">Bekijk aanslag 2025</a></td> </tr> </tbody> </table> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--sorting": {
+          "id": "molecules-table--sorting",
+          "name": "Sorteren",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => demo('caption=\"Aanslagen om te sorteren\" sortable')` could not be resolved statically.\nIncomplete snippet: `...usage(` <th alef-table-cell scope=\"col\" [sort]=\"sortOf('year')\"> <button alef-table-sort (click)=\"sortBy('year')\">Jaar</button> </th> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--selection": {
+          "id": "molecules-table--selection",
+          "name": "Rijen kiezen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => demo('caption=\"Aanslagen om te kiezen\" selectable hoverable')` could not be resolved statically.\nIncomplete snippet: `...usage(` <table alef-table> <thead> <tr> <th scope=\"col\"> <input type=\"checkbox\" alef-checkbox aria-label=\"Kies alle aanslagen\" [alef-check-all]=\"ids\" [(chosen)]=\"chosen\" /> </th> <th scope=\"col\">Jaar</th> </tr> </thead> <tbody> <tr alef-table-row [selected]=\"isChosen(row)\"> <td> <input type=\"checkbox\" alef-checkbox aria-label=\"Kies aanslag 2025\" [checked]=\"isChosen(row)\" (change)=\"choose(row)\" /> </td> <th scope=\"row\">2025</th> </tr> </tbody> </table> <p alef-paragraph role=\"status\">{{ aantalGekozen() }} van {{ totaal }} gekozen</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--groups": {
+          "id": "molecules-table--groups",
+          "name": "Met groepen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `groups('', 'Uitleen')` could not be resolved statically.\nIncomplete snippet: `...usage(` <table alef-table> <caption>Uitleen</caption> <thead> <tr><th scope=\"col\">Naam</th><th scope=\"col\">Type</th></tr> </thead> <tbody> <tr><th colspan=\"2\" scope=\"rowgroup\">Gegevens</th></tr> <tr><th scope=\"row\">Inleverdatum</th><td>Datum</td></tr> </tbody> </table> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--compact": {
+          "id": "molecules-table--compact",
+          "name": "Compact",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `groups('density=\"compact\"', 'Uitleen, compact')` could not be resolved statically.\nIncomplete snippet: `...usage(`<table alef-table density=\"compact\">…</table>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--sticky-header": {
+          "id": "molecules-table--sticky-header",
+          "name": "Vaste kop",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `scrollBox(stickyTable('Boeken'))` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Boeken\"> <table alef-table stickyHeader> <caption>Boeken</caption> <thead>…</thead> <tbody>…</tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--sticky-header-test": {
+          "id": "molecules-table--sticky-header-test",
+          "name": "Test: vaste kop",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div style=\"--alef-sticky-offset: 20px\">${scrollBox(stickyTable('Boeken'), '40rem')}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Soort</th><th scope=\"col\">Aanslag</th></tr> </thead> <tbody> <tr><th scope=\"row\">2025</th><td>Inkomstenbelasting</td><td>Definitief</td></tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--stack-narrow": {
+          "id": "molecules-table--stack-narrow",
+          "name": "Onder elkaar",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `['320px', '44rem'] .map((inlineSize) => demoFrame(stackTable, { inlineSize, caption: inlineSize })) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Boeken\"> <table alef-table stackNarrow> <caption>Boeken</caption> <thead>…</thead> <tbody> <tr> <th scope=\"row\">De lange winter</th> <td data-label=\"Lezer\">A. Voorbeeld</td> </tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--nested": {
+          "id": "molecules-table--nested",
+          "name": "Genest",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `\n    <table alef-table hoverable>\n      <caption>Buiten</caption>\n      <tbody>\n        <tr alef-table-row selected>\n          <td>\n            <table alef-table>\n              <caption>Binnen</caption>\n              <tbody>\n                <tr>\n                  <td>Niet gekozen</td>\n                </tr>\n              </tbody>\n            </table>\n          </td>\n        </tr>\n      </tbody>\n    </table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Soort</th><th scope=\"col\">Aanslag</th></tr> </thead> <tbody> <tr><th scope=\"row\">2025</th><td>Inkomstenbelasting</td><td>Definitief</td></tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `\n    <table alef-table hoverable>\n      <caption>Buiten</caption>\n      <tbody>\n        <tr alef-table-row selected>\n          <td>\n            <table alef-table>\n              <caption>Binnen</caption>\n              <tbody>\n                <tr>\n                  <td>Niet gekozen</td>\n                </tr>\n              </tbody>\n            </table>\n          </td>\n        </tr>\n      </tbody>\n    </table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--practice": {
+          "id": "molecules-table--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => demo('caption=\"Uw aanslagen van de laatste jaren\" hoverable sortable selectable links')` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen van de laatste jaren\"> <table alef-table hoverable> <caption>Uw aanslagen van de laatste jaren</caption> <thead> <tr> <th scope=\"col\"> <input type=\"checkbox\" alef-checkbox aria-label=\"Kies alle aanslagen\" /> </th> <th alef-table-cell scope=\"col\" [sort]=\"sortOf('jaar')\"> <button alef-table-sort (click)=\"sortBy('jaar')\">Jaar</button> </th> <th alef-table-cell scope=\"col\" align=\"end\" [sort]=\"sortOf('bedrag')\"> <button alef-table-sort (click)=\"sortBy('bedrag')\">Bedrag</button> </th> <th scope=\"col\">Details</th> </tr> </thead> <tbody> @for (aanslag of gesorteerd(); track aanslag.id) { <tr alef-table-row [selected]=\"isChosen(aanslag)\"> <td> <input type=\"checkbox\" alef-checkbox [attr.aria-label]=\"'Kies aanslag ' + aanslag.jaar + ' ' + aanslag.soort\" [checked]=\"isChosen(aanslag)\" (change)=\"choose(aanslag)\" /> </td> <th scope=\"row\">{{ aanslag.jaar }}</th> <td alef-table-cell align=\"end\">{{ aanslag.bedrag }}</td> <td><a alef-link [href]=\"aanslag.url\">Bekijk aanslag {{ aanslag.jaar }}</a></td> </tr> } </tbody> </table> </alef-table-container> <p alef-paragraph role=\"status\">{{ aantalGekozen() }} van {{ totaal }} gekozen</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--narrow": {
+          "id": "molecules-table--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( container('Aanslagen op een smal scherm', statusTable('Aanslagen op een smal scherm')), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Aanslagen op een smal scherm\"> <table alef-table>…</table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--narrow-full": {
+          "id": "molecules-table--narrow-full",
+          "name": "Smal met sorteren en kiezen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( '<alef-demo-assessments caption=\"Aanslagen smal\" hoverable sortable selectable links />', { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Soort</th><th scope=\"col\">Aanslag</th></tr> </thead> <tbody> <tr><th scope=\"row\">2025</th><td>Inkomstenbelasting</td><td>Definitief</td></tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--right-to-left": {
+          "id": "molecules-table--right-to-left",
+          "name": "Rechts naar links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `\n    <div dir=\"rtl\">\n      <alef-demo-assessments caption=\"Aanslagen rtl\" sortable selectable />\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Soort</th><th scope=\"col\">Aanslag</th></tr> </thead> <tbody> <tr><th scope=\"row\">2025</th><td>Inkomstenbelasting</td><td>Definitief</td></tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `\n    <div dir=\"rtl\">\n      <alef-demo-assessments caption=\"Aanslagen rtl\" sortable selectable />\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-table--tokens": {
+          "id": "molecules-table--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table></table>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(tableCss, { caption: 'Tokens die de CSS van de tabel gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de tabel gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr><th scope=\"col\">Jaar</th><th scope=\"col\">Soort</th><th scope=\"col\">Aanslag</th></tr> </thead> <tbody> <tr><th scope=\"row\">2025</th><td>Inkomstenbelasting</td><td>Definitief</td></tr> </tbody> </table> </alef-table-container> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Table } from './table';\nimport { TableCell, TableContainer } from './table';\nimport { Link } from '../../link/src/link';\nimport { StatusBadge } from '../../status-badge/src/status-badge';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Table, TableCell, TableContainer, Link, StatusBadge],\n  template: `<table alef-table",
+            {
+              "kind": "prop",
+              "arg": "density",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hideCaption",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "hoverable",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stackNarrow",
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "prop",
+              "arg": "stickyHeader",
+              "text": "",
+              "space": " "
+            },
+            "></table>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

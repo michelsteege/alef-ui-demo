@@ -1,0 +1,76 @@
+{
+  "components": {
+    "atoms-tooltip": {
+      "id": "atoms-tooltip",
+      "name": "Tooltip",
+      "path": "./projects/alef-ui/tooltip/src/tooltip.stories.ts",
+      "stories": {
+        "atoms-tooltip--standard": {
+          "id": "atoms-tooltip--standard",
+          "name": "Standaard"
+        },
+        "atoms-tooltip--standard-test": {
+          "id": "atoms-tooltip--standard-test",
+          "name": "Test: standaard"
+        },
+        "atoms-tooltip--icon-label": {
+          "id": "atoms-tooltip--icon-label",
+          "name": "Als naam van een icoonknop"
+        },
+        "atoms-tooltip--icon-label-test": {
+          "id": "atoms-tooltip--icon-label-test",
+          "name": "Test: als naam van een icoonknop"
+        },
+        "atoms-tooltip--keys": {
+          "id": "atoms-tooltip--keys",
+          "name": "Sneltoets"
+        },
+        "atoms-tooltip--sides": {
+          "id": "atoms-tooltip--sides",
+          "name": "Kanten"
+        },
+        "atoms-tooltip--sides-test": {
+          "id": "atoms-tooltip--sides-test",
+          "name": "Test: kanten"
+        },
+        "atoms-tooltip--long-text": {
+          "id": "atoms-tooltip--long-text",
+          "name": "Lange tekst"
+        },
+        "atoms-tooltip--long-text-test": {
+          "id": "atoms-tooltip--long-text-test",
+          "name": "Test: lange tekst"
+        },
+        "atoms-tooltip--in-dialog": {
+          "id": "atoms-tooltip--in-dialog",
+          "name": "In een Dialog"
+        },
+        "atoms-tooltip--in-dialog-test": {
+          "id": "atoms-tooltip--in-dialog-test",
+          "name": "Test: in een dialog"
+        },
+        "atoms-tooltip--cleanup": {
+          "id": "atoms-tooltip--cleanup",
+          "name": "Test: opruimen en wijzigen"
+        },
+        "atoms-tooltip--practice": {
+          "id": "atoms-tooltip--practice",
+          "name": "In de praktijk"
+        },
+        "atoms-tooltip--narrow": {
+          "id": "atoms-tooltip--narrow",
+          "name": "Smal"
+        },
+        "atoms-tooltip--narrow-test": {
+          "id": "atoms-tooltip--narrow-test",
+          "name": "Test: smal"
+        },
+        "atoms-tooltip--tokens": {
+          "id": "atoms-tooltip--tokens",
+          "name": "Tokens"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

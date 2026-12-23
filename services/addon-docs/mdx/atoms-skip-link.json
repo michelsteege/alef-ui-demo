@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-skip-link": {
+      "id": "atoms-skip-link",
+      "name": "atoms-skip-link",
+      "docs": {
+        "atoms-skip-link--docs": {
+          "id": "atoms-skip-link--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/skip-link/src/skip-link.mdx",
+          "title": "Atoms/Skip link",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as SkipLinkStories from './skip-link.stories';\n\n<Meta of={SkipLinkStories} />\n\n<Title />\n\n## Wat het doet\n\nDe skiplink laat een toetsenbordgebruiker het menu en de kop van een pagina overslaan. Hij is onzichtbaar tot hij focus krijgt. Dan verschijnt hij linksboven, boven de inhoud. De aanroeper levert de tekst en de `href`.\n\n## Gebruik\n\n```ts\nimport { SkipLink } from 'alef-ui/skip-link';\n```\n\n```html\n<a alef-skip-link href=\"#inhoud\">Naar de inhoud</a>\n<nav>...</nav>\n<main id=\"inhoud\" tabindex=\"-1\">...</main>\n```\n\nDe link staat als eerste focusbare element op de pagina. Het doel krijgt `tabindex=\"-1\"`, zodat de focus er na het volgen van de link echt naartoe gaat.\n\n## Wanneer gebruik je het\n\n- Elke pagina met herhaalde blokken voor de inhoud, zoals een menu of een kop (WCAG 2.4.1, Blokken omzeilen).\n- Als eerste element in de `body` of aan het begin van de shell.\n\n## Wanneer niet\n\n- Een pagina zonder herhaald blok voor de inhoud heeft geen skiplink nodig.\n- Navigatie binnen de pagina voor iedereen, zoals een inhoudsopgave: gebruik een gewone link.\n\n## Voorbeeld\n\nIn rust is de link niet te zien. Een schermlezer leest hem wel voor.\n\n<Canvas of={SkipLinkStories.Standard} />\n\n## Opties\n\n### Met focus\n\nZo ziet een toetsenbordgebruiker de link na de eerste druk op Tab: de focuslook van het thema (geel vlak), met de focusrand eromheen.\n\n<Canvas of={SkipLinkStories.Focused} />\n\n## Toegankelijkheid\n\n- Het is een gewone `a` met `href`. De rol is link en Enter volgt hem.\n- De link is verborgen met `clip-path` en een maat van 1 px, niet met `display: none`. Daardoor blijft hij bereikbaar met Tab en leest een schermlezer hem voor.\n- Met focus staat hij linksboven in de leesrichting. In een taal die van rechts naar links leest staat hij rechtsboven.\n- De positie is relatief aan het dichtstbijzijnde element met een `position`. Zonder zo'n element is dat de pagina.\n- De tekst is van de aanroeper, in de taal van de pagina.\n- De focuskleuren houden contrast in licht en in donker.\n\n## Tokens\n\n- `--nl-skip-link-*` uit het thema voor de ruimte rond de tekst, de lettergrootte, de regelhoogte, de minimale maat en de streep onder de tekst.\n- `--basis-focus-background-color` en `--basis-focus-color` voor het vlak en de tekstkleur met focus.\n- `--basis-focus-outline-*` voor de focusrand.\n- `--basis-text-font-family-default` en `--basis-text-font-weight-bold` voor het lettertype en het gewicht, omdat het thema daar geen skiplink-token voor heeft.\n",
+          "summary": "## Wat het doet De skiplink laat een toetsenbordgebruiker het menu en de kop van een pagin..."
+        }
+      }
+    }
+  }
+}

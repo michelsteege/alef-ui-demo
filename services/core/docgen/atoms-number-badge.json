@@ -1,0 +1,55 @@
+{
+  "components": {
+    "atoms-number-badge": {
+      "id": "atoms-number-badge",
+      "path": "./projects/alef-ui/number-badge/src/number-badge.stories.ts",
+      "name": "NumberBadge",
+      "jsDocTags": {},
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The full text for assistive technology, such as \"3 new messages\".",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The number that is shown.",
+          "type": {
+            "name": "number",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type NumberBadgeInputs = {\n  /** The full text for assistive technology, such as \"3 new messages\". */\n  label: string;\n  /** The number that is shown. */\n  value: number;\n}\n```",
+      "angularComponentMeta": {
+        "name": "NumberBadge",
+        "selector": "alef-number-badge",
+        "standalone": true,
+        "inputs": [
+          "label",
+          "value"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

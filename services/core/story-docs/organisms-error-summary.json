@@ -1,0 +1,167 @@
+{
+  "components": {
+    "organisms-error-summary": {
+      "id": "organisms-error-summary",
+      "name": "ErrorSummary",
+      "path": "./projects/alef-ui/error-summary/src/error-summary.stories.ts",
+      "stories": {
+        "organisms-error-summary--standard": {
+          "id": "organisms-error-summary--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> ${summary('[errors]=\"errors\"')} ${fields('es-standaard')} </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--single-error": {
+          "id": "organisms-error-summary--single-error",
+          "name": "Eén fout",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> ${summary('[errors]=\"errors\"')} ${field('es-een-naam', 'Naam', nameError)} </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--no-errors": {
+          "id": "organisms-error-summary--no-errors",
+          "name": "Zonder fouten",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> ${summary('[errors]=\"errors\"')} <p alef-paragraph>Zonder fouten staat hier boven niets.</p> </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--focused": {
+          "id": "organisms-error-summary--focused",
+          "name": "Met focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> <alef-error-summary #summary [errors]=\"errors\"> <h2 alef-heading appearance=\"level-4\">${heading}</h2> </alef-error-summary> ${fields('es-focus')} <div><button alef-button type=\"button\" (click)=\"summary.focus()\">Zet de focus op de samenvatting</button></div> </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-error-summary #summary [errors]=\"errors\">…</alef-error-summary> <!-- Na een mislukte verzending, als de fouten zijn gerenderd: summary.focus() --> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--keyboard": {
+          "id": "organisms-error-summary--keyboard",
+          "name": "Toetsenbord en klikken",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> ${summary('[errors]=\"errors\"')} <div data-spacer></div> ${field('es-toets-naam', 'Naam', nameError)} </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--group": {
+          "id": "organisms-error-summary--group",
+          "name": "Naar een groep",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> ${summary('[errors]=\"errors\"')} <div data-spacer></div> <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" error=\"${choiceError}\"> ${radio('es-groep-post', 'es-groep', 'post', 'Per post')} ${radio('es-groep-email', 'es-groep', 'email', 'Per e-mail')} </alef-fieldset> </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- errors: [{ fieldId: 'bericht-post', message: 'Kies hoe u bericht wilt ontvangen.' }] --> <alef-error-summary [errors]=\"errors\">…</alef-error-summary> <alef-fieldset legend=\"Hoe wilt u bericht ontvangen?\" error=\"Kies hoe u bericht wilt ontvangen.\"> <div> <input type=\"radio\" alef-radio-button id=\"bericht-post\" name=\"bericht\" value=\"post\" /> <label alef-form-label type=\"radio\" for=\"bericht-post\">Per post</label> </div> … </alef-fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--missing-field": {
+          "id": "organisms-error-summary--missing-field",
+          "name": "Ontbrekend veld",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `summary('[errors]=\"errors\"')`, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--with-angular-forms": {
+          "id": "organisms-error-summary--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "private readonly injector = inject(Injector);\nprivate readonly summary = viewChild.required(ErrorSummary);\nprotected readonly errors = signal<AlefFormError[]>([]);\n\nprotected submit(): void {\n  const errors: AlefFormError[] = [];\n\n  // Dezelfde volgorde als in het formulier.\n  if (this.form.controls.naam.invalid) {\n    errors.push({ fieldId: 'naam', message: 'Vul uw naam in.' });\n  }\n\n  this.errors.set(errors);\n\n  if (errors.length) {\n    afterNextRender(() => this.summary().focus(), { injector: this.injector });\n  }\n}"
+        },
+        "organisms-error-summary--practice": {
+          "id": "organisms-error-summary--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> <h1 alef-heading>Uw rekeningnummer doorgeven</h1> ${summary('[errors]=\"errors\"')} ${field('es-praktijk-rekening', 'Rekeningnummer', 'Vul uw rekeningnummer in, zoals NL00 BANK 0123 4567 89.')} ${field('es-praktijk-naam', 'Naam van de rekeninghouder', 'Vul de naam van de rekeninghouder in.')} <div><button alef-button type=\"button\">Versturen</button></div> </alef-stack> ``, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--narrow": {
+          "id": "organisms-error-summary--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<alef-stack gap=\"lg\"> <alef-error-summary [errors]=\"errors\"> <h2 alef-heading appearance=\"level-4\">Controleer uw voorlopigeaanslaginkomstenbelasting</h2> </alef-error-summary> ${field('es-smal-kenmerk', 'Kenmerk', `Vul het kenmerk van uw ${longWord} in.`)} ${field('es-smal-naam', 'Naam', nameError)} </alef-stack>`, { inlineSize: '320px', caption: '320 px' }, )`, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-error-summary--tokens": {
+          "id": "organisms-error-summary--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"fieldsErrors('es-standaard')\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(errorSummaryCss, { caption: 'Tokens die de CSS van de error summary gebruikt', }), )`, `fieldsErrors`, `fieldsErrors('es-standaard')` could not be resolved statically.\nIncomplete snippet: `...usage(usageCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ErrorSummary } from './error-summary';\nimport { Button } from '../../button/src/button';\nimport { Fieldset } from '../../fieldset/src/fieldset';\nimport { FormField } from '../../form-field/src/form-field';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { RadioButton } from '../../radio-button/src/radio-button';\nimport { Stack } from '../../stack/src/stack';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ErrorSummary, Button, Fieldset, FormField, FormLabel, Heading, Paragraph, RadioButton, Stack, Textbox],\n  template: `<alef-error-summary [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "fieldsErrors('es-standaard')"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

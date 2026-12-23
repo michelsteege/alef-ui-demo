@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-Cn6zMrT5.js";import{B as t,F as n,P as r,Qt as i,S as a,Y as o,k as s,rn as c,x as l}from"./angular-platform-BIeuJyZU.js";import{i as u,n as d}from"./matches-B_Y6kZwN.js";var f;function init_highlight(){return(init_highlight=e((()=>{f=`.alef-highlight__mark{background-color:var(--basis-color-highlight-bg-active);color:var(--basis-color-highlight-color-document)}@media (forced-colors:active){.alef-highlight__mark{color:marktext;background-color:mark}}`})))()}var p;function init_highlight$1(){return(init_highlight$1=e((()=>{c(),init_highlight(),l(),d(),p=class Highlight{text=a.required();query=a(``);parts=s(()=>u(this.text(),this.query()));static propDecorators={text:[{type:t,args:[{isSignal:!0,alias:`text`,required:!0}]}],query:[{type:t,args:[{isSignal:!0,alias:`query`,required:!1}]}]}},p=i([n({selector:`alef-highlight`,standalone:!0,changeDetection:r.OnPush,encapsulation:o.None,template:`@for (part of parts(); track $index) {
+    @if (part.match) {
+      <mark class="alef-highlight__mark">{{ part.text }}</mark>
+    } @else {
+      <ng-container>{{ part.text }}</ng-container>
+    }
+  }`,host:{class:`alef-highlight`},styles:[f]})],p)})))()}export{init_highlight$1 as n,p as t};

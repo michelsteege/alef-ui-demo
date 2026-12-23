@@ -1,0 +1,385 @@
+{
+  "components": {
+    "atoms-button": {
+      "id": "atoms-button",
+      "name": "Button",
+      "path": "./projects/alef-ui/button/src/button.stories.ts",
+      "stories": {
+        "atoms-button--primary": {
+          "id": "atoms-button--primary",
+          "name": "Primair",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = 'primary';\n  block = false;\n  disabled = false;\n}",
+          "warning": "Incomplete snippet: `usage(`<button alef-button appearance=\"primary\">Doorgaan</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = ",
+            {
+              "kind": "field",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            ";\n  block = ",
+            {
+              "kind": "field",
+              "arg": "block",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-button--secondary": {
+          "id": "atoms-button--secondary",
+          "name": "Secundair",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = 'secondary';\n  block = false;\n  disabled = false;\n}",
+          "warning": "Incomplete snippet: `...usage(`<button alef-button appearance=\"secondary\">Doorgaan</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = ",
+            {
+              "kind": "field",
+              "arg": "appearance",
+              "text": "'secondary'"
+            },
+            ";\n  block = ",
+            {
+              "kind": "field",
+              "arg": "block",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-button--subtle": {
+          "id": "atoms-button--subtle",
+          "name": "Subtiel",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = 'subtle';\n  block = false;\n  disabled = false;\n}",
+          "warning": "Incomplete snippet: `...usage(`<button alef-button appearance=\"subtle\">Annuleren</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = ",
+            {
+              "kind": "field",
+              "arg": "appearance",
+              "text": "'subtle'"
+            },
+            ";\n  block = ",
+            {
+              "kind": "field",
+              "arg": "block",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-button--disabled": {
+          "id": "atoms-button--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = 'primary';\n  block = false;\n  disabled = true;\n}",
+          "warning": "Incomplete snippet: `...usage(`<button alef-button [disabled]=\"true\">Doorgaan</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      [appearance]=\"appearance\"\n      [block]=\"block\"\n      [disabled]=\"disabled\"\n    >\n      Doorgaan\n    </button>`,\n})\nexport class DemoComponent {\n  appearance = ",
+            {
+              "kind": "field",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            ";\n  block = ",
+            {
+              "kind": "field",
+              "arg": "block",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "true"
+            },
+            ";\n}"
+          ]
+        },
+        "atoms-button--with-icon": {
+          "id": "atoms-button--with-icon",
+          "name": "Met icoon",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row(` <button alef-button><alef-icon name=\"menu\" />Menu</button> <button alef-button appearance=\"secondary\"><alef-icon name=\"close\" />Sluiten</button> <button alef-button appearance=\"subtle\">Meer<alef-icon name=\"chevron-down\" /></button> <button alef-button appearance=\"secondary\">Zonder icoon</button> `)` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\"> <alef-icon name=\"menu\" /> Menu </button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--icon-only": {
+          "id": "atoms-button--icon-only",
+          "name": "Alleen icoon",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row( appearances .map( (appearance) => `<button alef-button iconOnly appearance=\"${appearance}\" aria-label=\"Sluiten (${appearance})\"><alef-icon name=\"close\" /></button>`, ) .join(''), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button iconOnly aria-label=\"Sluiten\"> <alef-icon name=\"close\" /> </button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--name-check": {
+          "id": "atoms-button--name-check",
+          "name": "Naamcontrole",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div hidden><button alef-button iconOnly><alef-icon name=\"close\" /></button></div> ${row(` <button alef-button iconOnly aria-label=\"Sluiten\"><alef-icon name=\"close\" /></button> <span id=\"alef-button-name-check\" style=\"color: var(--basis-color-default-color-document)\">Menu</span> <button alef-button iconOnly aria-labelledby=\"alef-button-name-check\"><alef-icon name=\"menu\" /></button> <button alef-button iconOnly><alef-icon name=\"chevron-down\" label=\"Uitklappen\" /></button> `)} `` could not be resolved statically.\nIncomplete snippet: `...usage(`<button alef-button iconOnly aria-label=\"Sluiten\">…</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--block": {
+          "id": "atoms-button--block",
+          "name": "Volle breedte",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\nimport { Card, CardFooter, CardHeader } from '../../card/src/card';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon, Card, CardFooter, CardHeader, Paragraph],\n  template: `\n    <article alef-card style=\"max-inline-size: 20rem\">\n      <header alef-card-header>\n        <strong>Aanslag 2025</strong>\n      </header>\n      <p alef-paragraph>U betaalt 120 euro.</p>\n      <footer alef-card-footer>\n        <button alef-button block>Betaal de aanslag</button>\n        <button alef-button appearance=\"secondary\" block>\n          <alef-icon name=\"chevron-down\" />\n          Bekijk de details\n        </button>\n      </footer>\n    </article>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <article alef-card> <header alef-card-header>…</header> <p alef-paragraph>…</p> <footer alef-card-footer> <button alef-button block>Betaal de aanslag</button> <button alef-button appearance=\"secondary\" block>Bekijk de details</button> </footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\nimport { Card, CardFooter, CardHeader } from '../../card/src/card';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon, Card, CardFooter, CardHeader, Paragraph],\n  template: `\n    <article alef-card style=\"max-inline-size: 20rem\">\n      <header alef-card-header>\n        <strong>Aanslag 2025</strong>\n      </header>\n      <p alef-paragraph>U betaalt 120 euro.</p>\n      <footer alef-card-footer>\n        <button alef-button block>Betaal de aanslag</button>\n        <button alef-button appearance=\"secondary\" block>\n          <alef-icon name=\"chevron-down\" />\n          Bekijk de details\n        </button>\n      </footer>\n    </article>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--pressed": {
+          "id": "atoms-button--pressed",
+          "name": "Aan en uit",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row( appearances .map( (appearance) => `<button alef-button appearance=\"${appearance}\" [attr.aria-pressed]=\"on.${appearance}\" (click)=\"on.${appearance} = !on.${appearance}\">Vastzetten (${appearance})</button>`, ) .join(''), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" [attr.aria-pressed]=\"showAmounts\" (click)=\"showAmounts = !showAmounts\" > Toon bedragen </button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--pressed-contrast": {
+          "id": "atoms-button--pressed-contrast",
+          "name": "Contrast van aan",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `['light', 'dark'] .map( (scheme) => `<div class=\"rhc-theme--${scheme}\" data-scheme=\"${scheme}\" style=\"background-color: var(--basis-color-default-bg-document); padding: var(--basis-space-block-md)\">${row( appearances .map( (appearance) => `<button alef-button appearance=\"${appearance}\" aria-pressed=\"true\">Aan (${appearance})</button>`, ) .join(''), )}</div>`, ) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(`<button alef-button [attr.aria-pressed]=\"true\">Toon bedragen</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--expanded": {
+          "id": "atoms-button--expanded",
+          "name": "Open en dicht",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      aria-controls=\"alef-button-explanation\"\n      [attr.aria-expanded]=\"open\"\n      (click)=\"open = !open\"\n    >\n      Toelichting\n      <alef-icon [name]=\"open ? 'chevron-up' : 'chevron-down'\" />\n    </button>\n    <div\n      id=\"alef-button-explanation\"\n      [hidden]=\"!open\"\n      style=\"color: var(--basis-color-default-color-document); font-family: var(--basis-text-font-family-default)\"\n    >\n      <p>\n        Uw voorlopige aanslag is een schatting. Na uw aangifte volgt de definitieve aanslag.\n      </p>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `open` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <button alef-button appearance=\"secondary\" aria-controls=\"toelichting\" [attr.aria-expanded]=\"open\" (click)=\"open = !open\" > Toelichting <alef-icon [name]=\"open ? 'chevron-up' : 'chevron-down'\" /> </button> <div id=\"toelichting\" [hidden]=\"!open\">…</div> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button\n      alef-button\n      appearance=\"secondary\"\n      aria-controls=\"alef-button-explanation\"\n      [attr.aria-expanded]=\"open\"\n      (click)=\"open = !open\"\n    >\n      Toelichting\n      <alef-icon [name]=\"open ? 'chevron-up' : 'chevron-down'\" />\n    </button>\n    <div\n      id=\"alef-button-explanation\"\n      [hidden]=\"!open\"\n      style=\"color: var(--basis-color-default-color-document); font-family: var(--basis-text-font-family-default)\"\n    >\n      <p>\n        Uw voorlopige aanslag is een schatting. Na uw aangifte volgt de definitieve aanslag.\n      </p>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--practice": {
+          "id": "atoms-button--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <form\n      style=\"display: flex; flex-wrap: wrap; gap: var(--basis-space-inline-md)\"\n      (submit)=\"$event.preventDefault()\"\n    >\n      <button alef-button type=\"submit\">Verstuur</button>\n      <button alef-button appearance=\"subtle\">Annuleren</button>\n    </form>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <form> <button alef-button type=\"submit\">Verstuur</button> <button alef-button appearance=\"subtle\">Annuleren</button> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <form\n      style=\"display: flex; flex-wrap: wrap; gap: var(--basis-space-inline-md)\"\n      (submit)=\"$event.preventDefault()\"\n    >\n      <button alef-button type=\"submit\">Verstuur</button>\n      <button alef-button appearance=\"subtle\">Annuleren</button>\n    </form>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--narrow": {
+          "id": "atoms-button--narrow",
+          "name": "Lang label",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(`<button alef-button>${longLabel}</button>`, { inlineSize: '320px', caption: 'Vlak van 320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(`<button alef-button>${longLabel}</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-button--tokens": {
+          "id": "atoms-button--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"'primary'\"\n      [block]=\"false\"\n      [disabled]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(buttonCss, { caption: 'Tokens die de CSS van de knop gebruikt', tokenPrefix: buttonTokenPrefix, referencedSummary: 'Basis-tokens die de knop gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<button alef-button appearance=\"primary\">Doorgaan</button>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button';\nimport { Icon } from '../../icon/src/icon';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button, Icon],\n  template: `\n    <button alef-button\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'primary'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "iconOnly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "layout-container": {
+      "id": "layout-container",
+      "name": "layout-container",
+      "docs": {
+        "layout-container--docs": {
+          "id": "layout-container--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/container/src/container.mdx",
+          "title": "Layout/Container",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as ContainerStories from './container.stories';\n\n<Meta of={ContainerStories} />\n\n<Title />\n\n## Wat het doet\n\nContainer begrenst de inhoud op de maximale paginabreedte, `--basis-page-max-inline-size` (84rem), en centreert die. Rondom de inhoud zit binnenruimte. De standaard, `page`, lijnt uit met de page header en footer en wordt kleiner op een smal scherm. De aanroeper levert de inhoud.\n\n## Gebruik\n\n```ts\nimport { Container } from 'alef-ui/container';\n```\n\n```html\n<alef-container>\n  <p>Inhoud van de pagina.</p>\n</alef-container>\n```\n\n## Wanneer gebruik je het\n\n- Een pagina of sectie mag op een brede scherm niet over de hele breedte lopen.\n- De inhoud moet gecentreerd staan met vaste binnenruimte aan de zijkanten.\n- Je zet de container in main van een shell, rond de inhoud van de pagina.\n\n## Wanneer niet\n\n- Niet om het menu en de zijbalk van een shell: zet de container in main, rond de inhoud.\n- Je wilt alleen ruimte tussen blokken onder elkaar: gebruik [Stack](?path=/docs/layout-stack--docs).\n- Je wilt blokken naast elkaar of in kolommen: gebruik [Row](?path=/docs/layout-row--docs) of [Grid](?path=/docs/layout-grid--docs), eventueel binnen de container.\n\n## Voorbeeld\n\nHet vlak met streeppatroon is de pagina. Het vakje stelt de inhoud voor. De ruimte tussen vlak en vakje is de binnenruimte van de container.\n\n<Canvas of={ContainerStories.Standard} />\n\n<Controls of={ContainerStories.Standard} />\n\n## Opties\n\n### Maximale breedte\n\nDe grens is `--basis-page-max-inline-size`, 84rem. Dat is breder dan dit voorbeeld, daarom staat de grens hier op 24rem. Zo zie je dat de container niet breder wordt dan de grens en in het midden van het vlak blijft staan.\n\n<Canvas of={ContainerStories.MaxWidth} />\n\n### Ruimte\n\n`padding` kiest de binnenruimte rondom de inhoud: `page` (de standaard), of een trap van `2xs` tot `6xl`, voor blok en inline dezelfde. Het bijschrift boven elk voorbeeld noemt de waarde.\n\n<Canvas of={ContainerStories.Padding} />\n\n## In de praktijk\n\nEen paginakop en een alinea in een container.\n\n<Canvas of={ContainerStories.Practice} />\n\n## Toegankelijkheid\n\n- De leesvolgorde is de volgorde in de DOM. Container verandert die niet.\n- Layout verandert geen semantiek. Container zet geen rol en is geen landmark. Gebruik zelf `main`, `section` of `article` waar dat past.\n- Houd de regels leesbaar: de maximale breedte voorkomt dat tekstregels op een breed scherm te lang worden.\n\n## Smal en zoom\n\nBij 320 px en bij 200% zoom vult de container het vlak. De maximale breedte maakt hem nooit breder dan het vlak, de tekst wikkelt en er komt geen horizontale scrollbalk.\n\n<Canvas of={ContainerStories.Narrow} />\n\n## Tokens\n\n- `--basis-page-max-inline-size` voor de maximale breedte.\n- `--alef-page-padding-block` en `--alef-page-padding-inline` voor `page`.\n- `--basis-space-block-2xs` tot en met `--basis-space-block-6xl` voor de binnenruimte boven en onder.\n- `--basis-space-inline-2xs` tot en met `--basis-space-inline-6xl` voor de binnenruimte links en rechts.\n",
+          "summary": "## Wat het doet Container begrenst de inhoud op de maximale paginabreedte, `--basis-page-m..."
+        }
+      }
+    }
+  }
+}

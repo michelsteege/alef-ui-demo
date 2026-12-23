@@ -1,0 +1,69 @@
+{
+  "components": {
+    "molecules-form-field": {
+      "id": "molecules-form-field",
+      "path": "./projects/alef-ui/form-field/src/form-field.stories.ts",
+      "name": "FormField",
+      "jsDocTags": {},
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "The error message. While it is filled in, the field is invalid (`aria-invalid`). Empty means no error.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "A short help text that is read with the field, such as the form of the input.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The visible label. It is linked to the field. The text is from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type FormFieldInputs = {\n  /** The error message. While it is filled in, the field is invalid (`aria-invalid`). Empty means no error. */\n  error?: string;\n  /** A short help text that is read with the field, such as the form of the input. */\n  hint?: string;\n  /** The visible label. It is linked to the field. The text is from the app. */\n  label: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "FormField",
+        "selector": "alef-form-field",
+        "standalone": true,
+        "inputs": [
+          "error",
+          "hint",
+          "label"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

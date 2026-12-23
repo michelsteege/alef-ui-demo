@@ -1,0 +1,18 @@
+{
+  "components": {
+    "alef-ui--docs": {
+      "id": "alef-ui--docs",
+      "name": "alef-ui--docs",
+      "docs": {
+        "alef-ui--docs": {
+          "id": "alef-ui--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/src/alef-ui.mdx",
+          "title": "ALEF UI",
+          "content": "import { Meta, Title } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"ALEF UI\" />\n\n<Title>ALEF UI</Title>\n\nALEF UI is de publieke componentenbibliotheek voor ALEF. Het thema volgt de Rijkshuisstijl via design tokens.\n\nDe [Playground](?path=/story/playground-bibliotheek--app) is een kleine app van een verzonnen bibliotheek. Daarin ziet u de componenten samen werken.\n\nElk component is een eigen entry point. Er is geen import die de hele bibliotheek binnenhaalt.\n\n- Atoms (kies er een op [Atoms: overzicht](?path=/docs/atoms-overzicht--docs)): `alef-ui/button`, `alef-ui/icon`, `alef-ui/image`, `alef-ui/loading-indicator`, `alef-ui/progress`, `alef-ui/skeleton`, `alef-ui/file-input`, `alef-ui/switch`, `alef-ui/tooltip`, `alef-ui/skip-link`, `alef-ui/heading`, `alef-ui/paragraph`, `alef-ui/link`, `alef-ui/unordered-list`, `alef-ui/ordered-list`, `alef-ui/status-badge`, `alef-ui/number-badge`, `alef-ui/separator`, `alef-ui/form-label`, `alef-ui/textbox`, `alef-ui/textarea`, `alef-ui/select`, `alef-ui/checkbox`, `alef-ui/radio-button`, `alef-ui/code`, `alef-ui/term`, `alef-ui/highlight`.\n- Layout: `alef-ui/container`, `alef-ui/stack`, `alef-ui/row`, `alef-ui/grid`, `alef-ui/split-panel`, `alef-ui/sidebar`. Kies er een op [Layout: overzicht](?path=/docs/layout-overzicht--docs).\n- Molecules: `alef-ui/form-field`, `alef-ui/fieldset`, `alef-ui/date-input`, `alef-ui/combobox`, `alef-ui/button-group`, `alef-ui/alert`, `alef-ui/table`, `alef-ui/filter-bar`, `alef-ui/navigation-bar`, `alef-ui/breadcrumb`, `alef-ui/pagination`, `alef-ui/data-summary`, `alef-ui/accordion`, `alef-ui/tree`, `alef-ui/card`, `alef-ui/figure`, `alef-ui/tabs`, `alef-ui/menu`, `alef-ui/file-list`, `alef-ui/steps`, `alef-ui/empty-state`, `alef-ui/popover`, `alef-ui/section`, `alef-ui/term-legend`, `alef-ui/table-of-contents`.\n- Organisms (kies er een op [Organisms: overzicht](?path=/docs/organisms-overzicht--docs)): `alef-ui/error-summary`, `alef-ui/dialog`, `alef-ui/toast`, `alef-ui/page-header`, `alef-ui/page-footer`.\n- Templates: `alef-ui/shell`.\n- Hulpmiddelen: `alef-ui/shortcuts` voor sneltoetsen, `alef-ui/copy` voor een kopieerknop, `alef-ui/scroll` om naar een plek op de pagina te scrollen.\n- Tokens: `alef-ui/tokens`, `alef-ui/tokens/theme.css`.\n\nDe applicatie laadt het thema één keer en zet de class `rhc-theme` op een ouder-element. Zichtbare tekst geeft de aanroeper mee.\n\nDe lat is WCAG 2.2, niveau A en AA. Kleuren, maten en lettertypen staan onder Tokens.\n",
+          "summary": "ALEF UI ALEF UI is de publieke componentenbibliotheek voor ALEF. Het thema volgt de Rijksh..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "components": {
+    "organisms-page-footer": {
+      "id": "organisms-page-footer",
+      "name": "PageFooter",
+      "path": "./projects/alef-ui/page-footer/src/page-footer.stories.ts",
+      "stories": {
+        "organisms-page-footer--standard": {
+          "id": "organisms-page-footer--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `footer(columns + bottom)` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-footer--without-bottom": {
+          "id": "organisms-page-footer--without-bottom",
+          "name": "Zonder onderste regel",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `footer(columns)` could not be resolved statically.\nIncomplete snippet: `...usage(` <footer alef-page-footer> <section alef-page-footer-column>...</section> </footer> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-footer--without-columns": {
+          "id": "organisms-page-footer--without-columns",
+          "name": "Zonder kolommen",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `footer(bottom)` could not be resolved statically.\nIncomplete snippet: `...usage(` <footer alef-page-footer> <div alef-page-footer-bottom>...</div> </footer> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-footer--practice": {
+          "id": "organisms-page-footer--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Shell } from '../../shell/src/shell';\nimport { SkipLink } from '../../skip-link/src/skip-link';\nimport { PageHeader } from '../../page-header/src/page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Container } from '../../container/src/container';\nimport { Stack } from '../../stack/src/stack';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link, Shell, SkipLink, PageHeader, NavigationBar, NavigationLink, Container, Stack, Paragraph],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-shell> <a alef-skip-link href=\"#inhoud-voet\" (click)=\"$event.preventDefault(); inhoud.focus()\">Naar de inhoud</a> <header alef-page-header alef-shell-header>${logo}${navigation('Menu boven de pagina')}</header> <div #inhoud alef-shell-main id=\"inhoud-voet\" tabindex=\"-1\"> <alef-container> <alef-stack> <h1 alef-heading>Aangifte inkomstenbelasting</h1> <p alef-paragraph>Vul de gegevens in en controleer ze voordat u verstuurt. U kunt uw aangifte doen vanaf 1 maart.</p> <p alef-paragraph><a alef-link href=\"#meer\">Lees meer over de aangifte</a></p> </alef-stack> </alef-container> </div> <footer alef-page-footer alef-shell-footer>${columns}${bottom}</footer> </alef-shell> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <a alef-skip-link href=\"#inhoud\">Naar de inhoud</a> <header alef-page-header alef-shell-header>...</header> <main alef-shell-main id=\"inhoud\" tabindex=\"-1\"> <alef-container>...</alef-container> </main> <footer alef-page-footer alef-shell-footer>...</footer> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Shell } from '../../shell/src/shell';\nimport { SkipLink } from '../../skip-link/src/skip-link';\nimport { PageHeader } from '../../page-header/src/page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Container } from '../../container/src/container';\nimport { Stack } from '../../stack/src/stack';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link, Shell, SkipLink, PageHeader, NavigationBar, NavigationLink, Container, Stack, Paragraph],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-footer--narrow": {
+          "id": "organisms-page-footer--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( footer( column('Voorlopigeaanslaginkomstenbelasting', [ 'Voorlopigeaanslaginkomstenbelastingherinneringsbericht', 'Bel ons', ]) + column('Contact', ['Stel uw vraag online']) + bottom, ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-footer--tokens": {
+          "id": "organisms-page-footer--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(pageFooterCss, { caption: 'Tokens die de CSS van het component gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het component gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<footer alef-page-footer>…</footer>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageFooter } from './page-footer';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageFooter, Heading, Link],\n  template: `<footer alef-page-footer></footer>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

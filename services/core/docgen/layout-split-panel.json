@@ -1,0 +1,280 @@
+{
+  "components": {
+    "layout-split-panel": {
+      "id": "layout-split-panel",
+      "path": "./projects/alef-ui/split-panel/src/split-panel.stories.ts",
+      "name": "SplitPanel",
+      "description": "Two panes with a movable divider, after the WAI-ARIA window splitter pattern. The app owns `size`:\na container that is too small only limits what is shown, only the user sets a new size.",
+      "jsDocTags": {},
+      "argTypes": {
+        "hidden": {
+          "name": "hidden",
+          "description": "Stacked panes have no divider to open them again, so then both stay visible.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "collapsed": {
+          "name": "collapsed",
+          "description": "Whether the primary pane is closed.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "collapsible": {
+          "name": "collapsible",
+          "description": "The user can close the primary pane with Enter or by dragging.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "endLabel": {
+          "name": "endLabel",
+          "description": "The name of the end pane, used when it scrolls and has nothing to focus.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the divider. The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "The largest size of the primary pane in rem.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 40
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "The smallest size of the primary pane in rem.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 10
+            }
+          }
+        },
+        "minOther": {
+          "name": "minOther",
+          "description": "The room in rem that the other pane keeps.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 20
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Side by side or one above the other.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefSplitPanelOrientation"
+            },
+            "defaultValue": {
+              "summary": "horizontal"
+            }
+          }
+        },
+        "primary": {
+          "name": "primary",
+          "description": "The pane with the fixed size.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "start",
+              "end"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefSplitPanelPrimary"
+            },
+            "defaultValue": {
+              "summary": "start"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the primary pane in rem. Only the user changes it.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 16
+            }
+          }
+        },
+        "startLabel": {
+          "name": "startLabel",
+          "description": "The name of the start pane, used when it scrolls and has nothing to focus.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "collapsedChange": {
+          "name": "collapsedChange",
+          "description": "Whether the primary pane is closed.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "collapsedChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: boolean) => void"
+            }
+          }
+        },
+        "sizeChange": {
+          "name": "sizeChange",
+          "description": "The size of the primary pane in rem. Only the user changes it.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "sizeChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: number) => void"
+            }
+          }
+        },
+        "ngOnInit": {
+          "name": "ngOnInit",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type SplitPanelInputs = {\n  /**\n   * Whether the primary pane is closed.\n   *\n   * @default false\n   */\n  collapsed?: boolean; // two-way: [(collapsed)]\n  /**\n   * The user can close the primary pane with Enter or by dragging.\n   *\n   * @default false\n   */\n  collapsible?: boolean;\n  /**\n   * The name of the end pane, used when it scrolls and has nothing to focus.\n   *\n   * @default ''\n   */\n  endLabel?: string;\n  /** The accessible name of the divider. The text comes from the app. */\n  label: string;\n  /**\n   * The largest size of the primary pane in rem.\n   *\n   * @default 40\n   */\n  max?: number;\n  /**\n   * The smallest size of the primary pane in rem.\n   *\n   * @default 10\n   */\n  min?: number;\n  /**\n   * The room in rem that the other pane keeps.\n   *\n   * @default 20\n   */\n  minOther?: number;\n  /**\n   * Side by side or one above the other.\n   *\n   * @default horizontal\n   */\n  orientation?: AlefSplitPanelOrientation;\n  /**\n   * The pane with the fixed size.\n   *\n   * @default start\n   */\n  primary?: AlefSplitPanelPrimary;\n  /**\n   * The size of the primary pane in rem. Only the user changes it.\n   *\n   * @default 16\n   */\n  size?: number; // two-way: [(size)]\n  /**\n   * The name of the start pane, used when it scrolls and has nothing to focus.\n   *\n   * @default ''\n   */\n  startLabel?: string;\n}\n```\n\n## Outputs\n\n```\nexport type SplitPanelOutputs = {\n  /** Whether the primary pane is closed. */\n  collapsedChange: (e: boolean) => void;\n  /** The size of the primary pane in rem. Only the user changes it. */\n  sizeChange: (e: number) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "SplitPanel",
+        "selector": "alef-split-panel",
+        "standalone": true,
+        "inputs": [
+          "collapsed",
+          "collapsible",
+          "endLabel",
+          "label",
+          "max",
+          "min",
+          "minOther",
+          "orientation",
+          "primary",
+          "size",
+          "startLabel"
+        ],
+        "outputs": [
+          "collapsedChange",
+          "sizeChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

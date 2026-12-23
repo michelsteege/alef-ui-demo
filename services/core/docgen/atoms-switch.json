@@ -1,0 +1,21 @@
+{
+  "components": {
+    "atoms-switch": {
+      "id": "atoms-switch",
+      "path": "./projects/alef-ui/switch/src/switch.stories.ts",
+      "name": "Switch",
+      "description": "A setting that is on or off and works at once. It stays a real checkbox, so forms and the space bar\nwork without extra code. The role tells a screen reader that it is a switch.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Switch",
+        "selector": "input[type=checkbox][alef-switch]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

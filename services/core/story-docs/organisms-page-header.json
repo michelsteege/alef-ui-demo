@@ -1,0 +1,180 @@
+{
+  "components": {
+    "organisms-page-header": {
+      "id": "organisms-page-header",
+      "name": "PageHeader",
+      "path": "./projects/alef-ui/page-header/src/page-header.stories.ts",
+      "stories": {
+        "organisms-page-header--standard": {
+          "id": "organisms-page-header--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `header('Hoofdmenu', '[logoAlign]=\"logoAlign\" [sticky]=\"sticky\"')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--logo-center": {
+          "id": "organisms-page-header--logo-center",
+          "name": "Logo in het midden",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `header('Menu bij een logo in het midden', 'logoAlign=\"center\"')` could not be resolved statically.\nIncomplete snippet: `...usage(`<header alef-page-header logoAlign=\"center\">...</header>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--logo-only": {
+          "id": "organisms-page-header--logo-only",
+          "name": "Alleen logo",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<section><header alef-page-header>${logo}</header></section>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <header alef-page-header> <a alef-page-header-logo href=\"/\"><img src=\"logo.svg\" alt=\"...\" /></a> </header> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--practice": {
+          "id": "organisms-page-header--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Shell } from '../../shell/src/shell';\nimport { SkipLink } from '../../skip-link/src/skip-link';\nimport { Container } from '../../container/src/container';\nimport { Stack } from '../../stack/src/stack';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink, Shell, SkipLink, Container, Stack, Heading, Paragraph],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-shell> <a alef-skip-link href=\"#inhoud-kop\" (click)=\"$event.preventDefault(); inhoud.focus()\">Naar de inhoud</a> <header alef-page-header alef-shell-header>${logo}${navigation('Menu in de shell')}</header> <div #inhoud alef-shell-main id=\"inhoud-kop\" tabindex=\"-1\"> <alef-container> <alef-stack> <h1 alef-heading>Aangifte inkomstenbelasting</h1> <p alef-paragraph>Vul de gegevens in en controleer ze voordat u verstuurt.</p> </alef-stack> </alef-container> </div> </alef-shell> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-shell> <a alef-skip-link href=\"#inhoud\">Naar de inhoud</a> <header alef-page-header alef-shell-header>...</header> <main alef-shell-main id=\"inhoud\" tabindex=\"-1\"> <alef-container>...</alef-container> </main> </alef-shell> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Shell } from '../../shell/src/shell';\nimport { SkipLink } from '../../skip-link/src/skip-link';\nimport { Container } from '../../container/src/container';\nimport { Stack } from '../../stack/src/stack';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink, Shell, SkipLink, Container, Stack, Heading, Paragraph],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--sticky": {
+          "id": "organisms-page-header--sticky",
+          "name": "In beeld blijven",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Container } from '../../container/src/container';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink, Container, Heading, Paragraph],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `scrollPage('scroll-up')` could not be resolved statically.\nIncomplete snippet: `...usage(`<header alef-page-header alef-shell-header sticky=\"scroll-up\">...</header>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Container } from '../../container/src/container';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink, Container, Heading, Paragraph],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--sticky-test": {
+          "id": "organisms-page-header--sticky-test",
+          "name": "Test: in beeld blijven",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Container } from '../../container/src/container';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink, Container, Heading, Paragraph],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `scrollPage('scroll-up') + scrollPage('always') + scrollPage('always', '8rem')` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\nimport { Container } from '../../container/src/container';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink, Container, Heading, Paragraph],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--narrow": {
+          "id": "organisms-page-header--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(header('Smal menu in de header', 'logoAlign=\"center\"'), { inlineSize: '320px', caption: '320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-page-header--tokens": {
+          "id": "organisms-page-header--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"'start'\" [sticky]=\"'none'\"></header>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(pageHeaderCss, { caption: 'Tokens die de CSS van het component gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het component gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<header alef-page-header>…</header>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PageHeader } from './page-header';\nimport { NavigationBar, NavigationLink } from '../../navigation-bar/src/navigation-bar';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PageHeader, NavigationBar, NavigationLink],\n  template: `<header alef-page-header [logoAlign]=\"",
+            {
+              "kind": "bind",
+              "arg": "logoAlign",
+              "text": "'start'"
+            },
+            "\" [sticky]=\"",
+            {
+              "kind": "bind",
+              "arg": "sticky",
+              "text": "'none'"
+            },
+            "\"></header>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

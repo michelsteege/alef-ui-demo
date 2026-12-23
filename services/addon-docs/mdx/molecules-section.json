@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-section": {
+      "id": "molecules-section",
+      "name": "molecules-section",
+      "docs": {
+        "molecules-section--docs": {
+          "id": "molecules-section--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/section/src/section.mdx",
+          "title": "Molecules/Section",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as SectionStories from './section.stories';\n\n<Meta of={SectionStories} />\n\n<Title />\n\n## Wat het doet\n\nEen sectie is een kop met ingesprongen inhoud. Secties mogen in elkaar: de inspringing laat dan zien wat waarbij hoort. Op een `details` is de sectie ook in te klappen.\n\n## Gebruik\n\n```ts\nimport { Section } from 'alef-ui/section';\n```\n\n```html\n<section alef-section>\n  <h2 alef-heading appearance=\"level-4\">Uitleen</h2>\n  <p alef-paragraph>Een lezer leent een boek voor drie weken.</p>\n</section>\n```\n\nZet de kop, of de `summary`, als direct kind in de sectie. Staat hij in een `@if` samen met iets anders, dan springt hij in als gewone inhoud.\n\n## Wanneer gebruik je het\n\n- Voor gegevens met een structuur van twee tot vier niveaus, die iemand als geheel leest.\n\n## Wanneer niet\n\n- Voor losse vragen of onderwerpen onder elkaar: gebruik [Accordion](?path=/docs/molecules-accordion--docs).\n- Om door een grote structuur te bladeren: gebruik [Tree](?path=/docs/molecules-tree--docs).\n- Alleen voor ruimte tussen onderdelen: gebruik [Stack](?path=/docs/layout-stack--docs).\n\n## Voorbeeld\n\n<Canvas of={SectionStories.Standard} />\n\n## Opties\n\n### Genest\n\n<Canvas of={SectionStories.Nested} />\n\n### Inklapbaar\n\nGebruik `details` met een `summary`. Met `open` staat de sectie open. De app hoeft niets bij te houden.\n\n<Canvas of={SectionStories.Collapsible} />\n\n## In de praktijk\n\nEen inklapbare sectie met daarin een sectie en een compacte Data summary.\n\n<Canvas of={SectionStories.Practice} />\n\n## Toegankelijkheid\n\n- Inspringen ziet niet iedereen. Geef elke sectie een echte kop en laat het niveau de nesting volgen: `h2`, dan `h3`. De maat kiest u los daarvan met `appearance`.\n- Het inklappen is van de browser: Enter en spatie werken, en een schermlezer meldt of de sectie open is.\n- Sommige schermlezers melden een kop in een `summary` niet als kop. Laat hoofdonderdelen van een pagina daarom niet inklappen.\n- Zet geen link of knop in de `summary`.\n\n## Smal en zoom\n\nDe inspringing is klein, zodat vier niveaus passen bij 320 px en bij 200% zoom.\n\n<Canvas of={SectionStories.Narrow} />\n\n## Tokens\n\n<Canvas of={SectionStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een sectie is een kop met ingesprongen inhoud. Secties mogen in elkaar: de..."
+        }
+      }
+    }
+  }
+}

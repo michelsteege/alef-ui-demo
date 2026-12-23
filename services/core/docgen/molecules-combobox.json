@@ -1,0 +1,348 @@
+{
+  "components": {
+    "molecules-combobox": {
+      "id": "molecules-combobox",
+      "path": "./projects/alef-ui/combobox/src/combobox.stories.ts",
+      "name": "Combobox",
+      "description": "A text field with a list of suggestions, after the WAI-ARIA pattern \"editable combobox with list\nautocomplete\". The focus stays in the field. Only a choice from the list gives a `value`.",
+      "jsDocTags": {},
+      "argTypes": {
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "emptyText": {
+          "name": "emptyText",
+          "description": "The text when no option matches.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "The error message. While it is filled in, the field is invalid (`aria-invalid`).",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "filter": {
+          "name": "filter",
+          "description": "`contains` ignores upper case and accents. Use `none` when the app filters.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "contains",
+              "none"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefComboboxFilter"
+            },
+            "defaultValue": {
+              "summary": "contains"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "A short help text that is read with the field.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "inputId": {
+          "name": "inputId",
+          "description": "The id of the text field, for a link from an error summary.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The visible label of the field. It also names the list. The text is from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "While `true` the list shows `loadingText` instead of the options.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "loadingText": {
+          "name": "loadingText",
+          "description": "The text while loading, such as \"Zoeken…\".",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "maxOptions": {
+          "name": "maxOptions",
+          "description": "The most options that are in the list at once. The visitor types to find the others.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 50
+            }
+          }
+        },
+        "moreText": {
+          "name": "moreText",
+          "description": "Below the list when there are more options than `maxOptions`, such as \"Typ verder voor meer\".",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "The choices.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly AlefComboboxOption[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "query": {
+          "name": "query",
+          "description": "The text in the field. Listen to it to search on a server.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "resultText": {
+          "name": "resultText",
+          "description": "The number of results in words, for a screen reader, such as \"3 gemeenten gevonden\".",
+          "type": {
+            "name": "function",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "(count: number) => string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "toggleLabel": {
+          "name": "toggleLabel",
+          "description": "The name of the button that opens the list. Without it there is no button.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The `value` of the chosen option, or `null` when nothing is chosen.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "queryChange": {
+          "name": "queryChange",
+          "description": "The text in the field. Listen to it to search on a server.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "queryChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string) => void"
+            }
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The `value` of the chosen option, or `null` when nothing is chosen.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string | null) => void"
+            }
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Puts the focus in the text field.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ComboboxInputs = {\n  /** @default false */\n  disabled?: boolean;\n  /** The text when no option matches. */\n  emptyText: string;\n  /** The error message. While it is filled in, the field is invalid (`aria-invalid`). */\n  error?: string;\n  /**\n   * `contains` ignores upper case and accents. Use `none` when the app filters.\n   *\n   * @default contains\n   */\n  filter?: AlefComboboxFilter;\n  /** A short help text that is read with the field. */\n  hint?: string;\n  /** The id of the text field, for a link from an error summary. */\n  inputId?: string;\n  /** The visible label of the field. It also names the list. The text is from the app. */\n  label: string;\n  /**\n   * While `true` the list shows `loadingText` instead of the options.\n   *\n   * @default false\n   */\n  loading?: boolean;\n  /** The text while loading, such as \"Zoeken…\". */\n  loadingText?: string;\n  /**\n   * The most options that are in the list at once. The visitor types to find the others.\n   *\n   * @default 50\n   */\n  maxOptions?: number;\n  /** Below the list when there are more options than `maxOptions`, such as \"Typ verder voor meer\". */\n  moreText?: string;\n  /** The choices. */\n  options: readonly AlefComboboxOption[];\n  /**\n   * The text in the field. Listen to it to search on a server.\n   *\n   * @default ''\n   */\n  query?: string; // two-way: [(query)]\n  /** @default false */\n  required?: boolean;\n  /** The number of results in words, for a screen reader, such as \"3 gemeenten gevonden\". */\n  resultText: (count: number) => string;\n  /** The name of the button that opens the list. Without it there is no button. */\n  toggleLabel?: string;\n  /**\n   * The `value` of the chosen option, or `null` when nothing is chosen.\n   *\n   * @default null\n   */\n  value?: string | null; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type ComboboxOutputs = {\n  /** The text in the field. Listen to it to search on a server. */\n  queryChange: (e: string) => void;\n  /** The `value` of the chosen option, or `null` when nothing is chosen. */\n  valueChange: (e: string | null) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Combobox",
+        "selector": "alef-combobox",
+        "standalone": true,
+        "inputs": [
+          "disabled",
+          "emptyText",
+          "error",
+          "filter",
+          "hint",
+          "inputId",
+          "label",
+          "loading",
+          "loadingText",
+          "maxOptions",
+          "moreText",
+          "options",
+          "query",
+          "required",
+          "resultText",
+          "toggleLabel",
+          "value"
+        ],
+        "outputs": [
+          "queryChange",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

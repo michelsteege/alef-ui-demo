@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-steps": {
+      "id": "molecules-steps",
+      "name": "molecules-steps",
+      "docs": {
+        "molecules-steps--docs": {
+          "id": "molecules-steps--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/steps/src/steps.mdx",
+          "title": "Molecules/Steps",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as StepsStories from './steps.stories';\n\n<Meta of={StepsStories} />\n\n<Title />\n\n## Wat het doet\n\nSteps laat de stappen van een formulier of proces zien: welke klaar zijn, waar de bezoeker is en wat nog komt. Het toont alleen. De inhoud van een stap en de knoppen Vorige en Volgende zijn van de app.\n\n## Gebruik\n\n```ts\nimport { Steps, type AlefStep } from 'alef-ui/steps';\n```\n\n```html\n<alef-steps label=\"Voortgang\" [steps]=\"steps\" current=\"gegevens\" completedLabel=\"Klaar\" />\n```\n\nEen `AlefStep` is `{ id, label, href?, completed? }`. `current` is de `id` van de huidige stap. Zet \"Stap 2 van 4\" ook in de kop of in de titel van de pagina, zodat de bezoeker en een schermlezer na het wisselen weten waar ze zijn.\n\nAlleen een stap met `href` is een link. Bij een klik meldt `stepSelect` de stap en de klik. Met een router roept de app `event.preventDefault()` aan en navigeert ze zelf. Een klik met Ctrl, Cmd, Shift of Alt laat de browser met rust, en een klik op de huidige stap doet niets.\n\n## Wanneer gebruik je het\n\n- Bij een formulier of proces van een paar stappen in een vaste volgorde, zoals een aangifte of een aanvraag.\n\n## Wanneer niet\n\n- Voor de plaats van een pagina in de site: gebruik de [Breadcrumb](?path=/docs/molecules-breadcrumb--docs).\n- Voor onderdelen die de bezoeker in elke volgorde bekijkt: gebruik [Tabs](?path=/docs/molecules-tabs--docs).\n- Om te tonen hoe ver een taak van het systeem is: gebruik [Progress](?path=/docs/atoms-progress--docs).\n- Bij veel stappen: splits het proces of toon alleen \"Stap 7 van 12\".\n\n## Voorbeeld\n\n<Canvas of={StepsStories.Standard} />\n<Controls of={StepsStories.Standard} />\n\n## Opties\n\n### Met links\n\nMet `href` op een stap is die stap een link en staat de lijst in een `<nav>`. Geef alleen een adres aan stappen waar de bezoeker heen mag.\n\n<Canvas of={StepsStories.WithLinks} />\n\n### Lange labels\n\n<Canvas of={StepsStories.LongLabels} />\n\n### Rechts naar links\n\n<Canvas of={StepsStories.RightToLeft} />\n\n## In de praktijk\n\nVorige en Volgende zijn gewone knoppen van de app. De kop noemt de stap.\n\n<Canvas of={StepsStories.Practice} />\n\n## Toegankelijkheid\n\n- De stappen zijn een genummerde lijst. Met links staat die in een `<nav>` met de naam uit `label`; zonder links heeft de lijst zelf die naam.\n- De huidige stap heeft `aria-current=\"step\"`.\n- Een klare stap heeft een vinkje en de tekst uit `completedLabel` voor een schermlezer.\n- Het zichtbare nummer wordt niet voorgelezen: de lijst geeft de plaats al.\n- Niet alleen kleur: de huidige stap heeft een vet label en een gevuld nummer, een klare stap een vinkje, een link een streep.\n- Verschijnt na een stap nieuwe inhoud zonder dat de pagina laadt, dan verplaatst de app de focus, bijvoorbeeld naar de kop.\n\n## Smal en zoom\n\nVanaf 40rem staan de stappen naast elkaar, smaller onder elkaar. Het gaat om de breedte van de plek, niet van het venster. Bij 320 px en bij 200% zoom loopt er niets over.\n\n<Canvas of={StepsStories.Narrow} />\n\n## Tokens\n\n<Canvas of={StepsStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Steps laat de stappen van een formulier of proces zien: welke klaar zijn, ..."
+        }
+      }
+    }
+  }
+}

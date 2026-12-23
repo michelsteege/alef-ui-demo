@@ -1,0 +1,18 @@
+{
+  "components": {
+    "tokens-introductie--docs": {
+      "id": "tokens-introductie--docs",
+      "name": "tokens-introductie--docs",
+      "docs": {
+        "tokens-introductie--docs": {
+          "id": "tokens-introductie--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/tokens/src/introduction.mdx",
+          "title": "Tokens/Introductie",
+          "content": "import { Meta, Title } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Tokens/Introductie\" />\n\n<Title>Introductie</Title>\n\nHet standaardthema is `rhc-theme`. De applicatie laadt de token-CSS één keer en zet die class op een ouder-element. Componenten verwijzen naar variabelen en bevatten zelf geen kleur, lettertype of maat.\n\n## De lagen\n\nEen token hoort bij één laag. De keten loopt van component naar basis naar rhc.\n\n1. **rhc** (`--rhc-*`): de ruwe waarden van de Rijkshuisstijl, zoals `--rhc-color-lintblauw-500`. Een component kiest hier niet rechtstreeks uit.\n2. **basis** (`--basis-*`): de semantische laag, zoals `--basis-color-action-1-bg-default`. Een component zonder eigen token gebruikt deze laag.\n3. **component** (`--nl-button-*` en dergelijke): de tokens van één component. Ze verwijzen naar basis-tokens.\n4. **alef** (`--alef-*`): de basiswaarden waar afstand, lettergrootte, radius en schaduw een veelvoud van zijn. Een app zet die waarden zelf, in CSS op het element met `rhc-theme`.\n\n## Waar vind je wat\n\n- **Kleur**: de hoofdkleuren van het thema, de rollen (ook op donkere vlakken), het contrast per rol en het palet, in licht en donker.\n- **Typografie**: lettertype, grootte, regelafstand en gewicht.\n- **Afstand en maat**: alle afstandsschalen, de maten, de kolombreedtes en de raakgrootte.\n- **Radius en schaduw**: hoeken, randdikte en schaduwen.\n- **Alle tokens**: alle tokens uit `tokens.json`, met een filter op laag.\n\nElke tabel toont het voorbeeld, de naam (met een knop om hem te kopiëren), waar het token naar verwijst en de waarde in licht en donker. De waarden zijn gemeten in de browser.\n\nAgents en tools lezen `tokens.json` in plaats van CSS. De uitleg staat in `docs/tokens.md`.\n",
+          "summary": "Introductie Het standaardthema is `rhc-theme`. De applicatie laadt de token-CSS één keer e..."
+        }
+      }
+    }
+  }
+}

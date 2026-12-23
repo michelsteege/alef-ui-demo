@@ -1,0 +1,162 @@
+{
+  "components": {
+    "atoms-file-input": {
+      "id": "atoms-file-input",
+      "name": "FileInput",
+      "path": "./projects/alef-ui/file-input/src/file-input.stories.ts",
+      "stories": {
+        "atoms-file-input--standard": {
+          "id": "atoms-file-input--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `uploadField( 'bewijs', 'Bewijsstuk', 'Een PDF-bestand van maximaal 10 MB.', 'accept=\".pdf\" [dropzone]=\"dropzone\"', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <p alef-paragraph id=\"bewijs-uitleg\">Een PDF-bestand van maximaal 10 MB.</p> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" accept=\".pdf\" aria-describedby=\"bewijs-uitleg\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--multiple": {
+          "id": "atoms-file-input--multiple",
+          "name": "Meerdere bestanden",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `uploadField( 'fotos', \"Foto's van de schade\", 'JPG of PNG, maximaal 5 MB per foto.', 'multiple accept=\"image/jpeg,image/png\"', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"fotos\">Foto's van de schade</label> <p alef-paragraph id=\"fotos-uitleg\">JPG of PNG, maximaal 5 MB per foto.</p> <input type=\"file\" alef-file-input id=\"fotos\" name=\"fotos\" multiple accept=\"image/jpeg,image/png\" aria-describedby=\"fotos-uitleg\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--dropzone": {
+          "id": "atoms-file-input--dropzone",
+          "name": "Sleepvlak",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `uploadField( 'bijlagen', 'Bijlagen', 'Kies bestanden of sleep ze op het vlak. PDF, maximaal 10 MB per bestand.', 'dropzone multiple accept=\".pdf\"', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bijlagen\">Bijlagen</label> <p alef-paragraph id=\"bijlagen-uitleg\">Kies bestanden of sleep ze op het vlak. PDF, maximaal 10 MB per bestand.</p> <input type=\"file\" alef-file-input dropzone id=\"bijlagen\" name=\"bijlagen\" multiple accept=\".pdf\" aria-describedby=\"bijlagen-uitleg\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--dragging": {
+          "id": "atoms-file-input--dragging",
+          "name": "Slepen boven het vlak (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: Dropzone.render` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <p alef-paragraph id=\"bewijs-uitleg\">Een PDF-bestand van maximaal 10 MB.</p> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" accept=\".pdf\" aria-describedby=\"bewijs-uitleg\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--focus": {
+          "id": "atoms-file-input--focus",
+          "name": "Met focus (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `uploadField( 'bewijs', 'Bewijsstuk', 'Een PDF-bestand van maximaal 10 MB.', 'accept=\".pdf\" [dropzone]=\"dropzone\"', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <p alef-paragraph id=\"bewijs-uitleg\">Een PDF-bestand van maximaal 10 MB.</p> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" accept=\".pdf\" aria-describedby=\"bewijs-uitleg\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--invalid": {
+          "id": "atoms-file-input--invalid",
+          "name": "Ongeldig",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `uploadField( 'bewijs', 'Bewijsstuk', 'Kies een PDF-bestand van maximaal 10 MB.', 'accept=\".pdf\" aria-invalid=\"true\"', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <p alef-paragraph id=\"bewijs-fout\">Kies een PDF-bestand van maximaal 10 MB.</p> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" accept=\".pdf\" aria-invalid=\"true\" aria-describedby=\"bewijs-fout\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--disabled": {
+          "id": "atoms-file-input--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( uploadField( 'bewijs', 'Bewijsstuk', 'U kunt na het versturen niets meer toevoegen.', 'disabled', ), uploadField('bijlagen', 'Bijlagen', 'Ook slepen kan niet meer.', 'dropzone disabled'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" disabled /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--practice": {
+          "id": "atoms-file-input--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-stack gap=\"md\">${uploadField( 'bewijs', 'Bewijsstukken', 'PDF of JPG, maximaal 10 MB per bestand.', 'multiple accept=\".pdf,image/jpeg\" (change)=\"add($event)\"', )} <ul alef-unordered-list aria-label=\"Gekozen bestanden\"> @for (file of files(); track file) { <li> {{ file.name }} <button alef-button appearance=\"subtle\" type=\"button\" [attr.aria-label]=\"'Verwijder ' + file.name\" (click)=\"remove(file)\">Verwijder</button> </li> } </ul></alef-stack>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- In het component: readonly files = signal<File[]>([]); add(event: Event) { const field = event.target as HTMLInputElement; this.files.update((files) => [...files, ...Array.from(field.files ?? [])]); field.value = ''; } remove(file: File) { this.files.update((files) => files.filter((other) => other !== file)); } --> <label alef-form-label for=\"bewijs\">Bewijsstukken</label> <p alef-paragraph id=\"bewijs-uitleg\">PDF of JPG, maximaal 10 MB per bestand.</p> <input type=\"file\" alef-file-input id=\"bewijs\" multiple accept=\".pdf,image/jpeg\" aria-describedby=\"bewijs-uitleg\" (change)=\"add($event)\" /> <ul alef-unordered-list aria-label=\"Gekozen bestanden\"> @for (file of files(); track file) { <li> {{ file.name }} <button alef-button appearance=\"subtle\" type=\"button\" [attr.aria-label]=\"'Verwijder ' + file.name\" (click)=\"remove(file)\">Verwijder</button> </li> } </ul> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--narrow": {
+          "id": "atoms-file-input--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoFields( uploadField('bewijs', 'Bewijsstuk', 'Een PDF-bestand van maximaal 10 MB.', ''), uploadField( 'bijlagen', 'Bijlagen', 'PDF, maximaal 10 MB per bestand.', 'dropzone multiple', ), ), { inlineSize: '320px', caption: '320px breed' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" /> <label alef-form-label for=\"bijlagen\">Bijlagen</label> <input type=\"file\" alef-file-input dropzone id=\"bijlagen\" name=\"bijlagen\" multiple /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-file-input--tokens": {
+          "id": "atoms-file-input--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"false\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(fileInputCss, { caption: 'Tokens die de CSS van de bestandskiezer gebruikt', tokenPrefix, referencedSummary: 'Andere tokens die de bestandskiezer gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"bewijs\">Bewijsstuk</label> <p alef-paragraph id=\"bewijs-uitleg\">Een PDF-bestand van maximaal 10 MB.</p> <input type=\"file\" alef-file-input id=\"bewijs\" name=\"bewijs\" accept=\".pdf\" aria-describedby=\"bewijs-uitleg\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FileInput } from './file-input';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Button } from '../../button/src/button';\nimport { Stack } from '../../stack/src/stack';\nimport { UnorderedList } from '../../unordered-list/src/unordered-list';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FileInput, FormLabel, Paragraph, Button, Stack, UnorderedList],\n  template: `<input type=file alef-file-input [dropzone]=\"",
+            {
+              "kind": "bind",
+              "arg": "dropzone",
+              "text": "false"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

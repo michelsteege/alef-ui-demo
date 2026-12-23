@@ -1,0 +1,535 @@
+{
+  "components": {
+    "molecules-pagination": {
+      "id": "molecules-pagination",
+      "name": "Pagination",
+      "path": "./projects/alef-ui/pagination/src/pagination.stories.ts",
+      "stories": {
+        "molecules-pagination--standard": {
+          "id": "molecules-pagination--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"align\"\n      [label]=\"label\"\n      [(page)]=\"page\"\n      [pageCount]=\"pageCount\"\n      [pageLabel]=\"pageLabel\"\n      [previousLabel]=\"previousLabel\"\n      [nextLabel]=\"nextLabel\"\n    />`,\n})\nexport class DemoComponent {\n  align = 'start';\n  label = 'Pagina\\'s met aanslagen';\n  page = 1;\n  pageCount = 20;\n  pageLabel = 'Pagina';\n  previousLabel = 'Vorige';\n  nextLabel = 'Volgende';\n  pageChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"align\"\n      [label]=\"label\"\n      [(page)]=\"page\"\n      [pageCount]=\"pageCount\"\n      [pageLabel]=\"pageLabel\"\n      [previousLabel]=\"previousLabel\"\n      [nextLabel]=\"nextLabel\"\n    />`,\n})\nexport class DemoComponent {\n  align = ",
+            {
+              "kind": "field",
+              "arg": "align",
+              "text": "'start'"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Pagina\\'s met aanslagen'"
+            },
+            ";\n  page = ",
+            {
+              "kind": "field",
+              "arg": "page",
+              "text": "1"
+            },
+            ";\n  pageCount = ",
+            {
+              "kind": "field",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            ";\n  pageLabel = ",
+            {
+              "kind": "field",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            ";\n  previousLabel = ",
+            {
+              "kind": "field",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            ";\n  nextLabel = ",
+            {
+              "kind": "field",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            ";\n  pageChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--with-links": {
+          "id": "molecules-pagination--with-links",
+          "name": "Met links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      label=\"Pagina's met berichten\"\n      [page]=\"page\"\n      [pageCount]=\"12\"\n      pageLabel=\"Pagina\"\n      previousLabel=\"Vorige\"\n      nextLabel=\"Volgende\"\n      [href]=\"urlOf\"\n      (pageSelect)=\"$event.event.preventDefault(); page = $event.page\"\n    />`,\n})\nexport class DemoComponent {\n  page = 1;\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `urlOf` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <alef-pagination label=\"Pagina's met berichten\" [page]=\"page\" [pageCount]=\"12\" pageLabel=\"Pagina\" previousLabel=\"Vorige\" nextLabel=\"Volgende\" [href]=\"urlOf\" (pageSelect)=\"open($event)\" /> // urlOf = (page: number): string => '/berichten?pagina=' + page; // // open({ page, event }: AlefPageSelect): void { //   event.preventDefault(); //   this.router.navigate(['/berichten'], { queryParams: { pagina: page } }); // } `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      label=\"Pagina's met berichten\"\n      [page]=\"page\"\n      [pageCount]=\"12\"\n      pageLabel=\"Pagina\"\n      previousLabel=\"Vorige\"\n      nextLabel=\"Volgende\"\n      [href]=\"urlOf\"\n      (pageSelect)=\"$event.event.preventDefault(); page = $event.page\"\n    />`,\n})\nexport class DemoComponent {\n  page = ",
+            {
+              "kind": "field",
+              "arg": "page",
+              "text": "1"
+            },
+            ";\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--align": {
+          "id": "molecules-pagination--align",
+          "name": "Plaats in de breedte",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `(['start', 'center', 'end'] as const) .map( (align) => `<alef-pagination align=\"${align}\" label=\"Voorbeeld ${align}\" [page]=\"3\" [pageCount]=\"5\" ${texts} />`, ) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-pagination align=\"center\" label=\"Pagina's met aanslagen\" … />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--few-pages": {
+          "id": "molecules-pagination--few-pages",
+          "name": "Weinig pagina's",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFields( pagination(\"Twee pagina's\", 1, 2), pagination(\"Vijf pagina's\", 3, 5), pagination(\"Zeven pagina's\", 7, 7), pagination('Eén pagina', 1, 1), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-pagination label=\"Pagina's met brieven\" [(page)]=\"page\" [pageCount]=\"3\" pageLabel=\"Pagina\" previousLabel=\"Vorige\" nextLabel=\"Volgende\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--many-pages": {
+          "id": "molecules-pagination--many-pages",
+          "name": "Veel pagina's",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `demoFields( pagination('Gegevens, begin', 1, 1000), pagination('Gegevens, midden', 500, 1000), pagination('Gegevens, eind', 1000, 1000), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-pagination label=\"Pagina's met gegevens\" [(page)]=\"page\" [pageCount]=\"1000\" pageLabel=\"Pagina\" previousLabel=\"Vorige\" nextLabel=\"Volgende\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--keyboard-focus": {
+          "id": "molecules-pagination--keyboard-focus",
+          "name": "Toetsenbord en focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"align\"\n      [label]=\"label\"\n      [(page)]=\"page\"\n      [pageCount]=\"pageCount\"\n      [pageLabel]=\"pageLabel\"\n      [previousLabel]=\"previousLabel\"\n      [nextLabel]=\"nextLabel\"\n    />`,\n})\nexport class DemoComponent {\n  align = 'start';\n  label = 'Pagina\\'s om te testen';\n  page = 1;\n  pageCount = 20;\n  pageLabel = 'Pagina';\n  previousLabel = 'Vorige';\n  nextLabel = 'Volgende';\n  pageChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"align\"\n      [label]=\"label\"\n      [(page)]=\"page\"\n      [pageCount]=\"pageCount\"\n      [pageLabel]=\"pageLabel\"\n      [previousLabel]=\"previousLabel\"\n      [nextLabel]=\"nextLabel\"\n    />`,\n})\nexport class DemoComponent {\n  align = ",
+            {
+              "kind": "field",
+              "arg": "align",
+              "text": "'start'"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Pagina\\'s om te testen'"
+            },
+            ";\n  page = ",
+            {
+              "kind": "field",
+              "arg": "page",
+              "text": "1"
+            },
+            ";\n  pageCount = ",
+            {
+              "kind": "field",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            ";\n  pageLabel = ",
+            {
+              "kind": "field",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            ";\n  previousLabel = ",
+            {
+              "kind": "field",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            ";\n  nextLabel = ",
+            {
+              "kind": "field",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            ";\n  pageChange(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--events": {
+          "id": "molecules-pagination--events",
+          "name": "Meldingen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``<alef-pagination label=\"Met knoppen\" [(page)]=\"buttons\" [pageCount]=\"5\" ${texts} (pageSelect)=\"record($event, buttons)\" />` + `<alef-pagination label=\"Met links\" [(page)]=\"links\" [pageCount]=\"5\" ${texts} [href]=\"urlOf\" (pageSelect)=\"record($event, links)\" />` + pagination('Buiten bereik', 99, 3)` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--practice": {
+          "id": "molecules-pagination--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"md\"> <alef-table-container label=\"Uw aanslagen\"> <table alef-table> <caption>Uw aanslagen</caption> <thead> <tr> <th scope=\"col\">Jaar</th> <th scope=\"col\">Soort belasting</th> <th scope=\"col\" alef-table-cell align=\"end\">Bedrag</th> </tr> </thead> <tbody> @for (row of rows(page); track row.year + row.kind) { <tr> <th scope=\"row\">{{ row.year }}</th> <td>{{ row.kind }}</td> <td alef-table-cell align=\"end\">{{ row.amount }}</td> </tr> } </tbody> </table> </alef-table-container> <p alef-paragraph role=\"status\">Aanslagen {{ (page - 1) * ${pageSize} + 1 }} tot en met {{ page * ${pageSize} }} van ${assessments.length}</p> <alef-pagination label=\"Pagina's met uw aanslagen\" [(page)]=\"page\" [pageCount]=\"${assessments.length / pageSize}\" ${texts} /> </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-stack gap=\"md\"> <alef-table-container label=\"Uw aanslagen\"> <table alef-table>…de rijen van deze pagina…</table> </alef-table-container> <p alef-paragraph role=\"status\">Aanslagen {{ first }} tot en met {{ last }} van 24</p> <alef-pagination label=\"Pagina's met uw aanslagen\" [(page)]=\"page\" [pageCount]=\"8\" pageLabel=\"Pagina\" previousLabel=\"Vorige\" nextLabel=\"Volgende\" /> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--narrow": {
+          "id": "molecules-pagination--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `[ pagination('Aanslagen op een smal scherm', 100, 200), pagination('Gegevens op een smal scherm', 500, 1000), ] .map((content) => demoFrame(content, { inlineSize: '320px', caption: '320 px' })) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        },
+        "molecules-pagination--tokens": {
+          "id": "molecules-pagination--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"'start'\"\n      [label]=\"'Pagina\\\\'s met aanslagen'\"\n      [page]=\"1\"\n      [pageCount]=\"20\"\n      [pageLabel]=\"'Pagina'\"\n      [previousLabel]=\"'Vorige'\"\n      [nextLabel]=\"'Volgende'\"\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(paginationCss, { caption: 'Tokens die de CSS van de paginering gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de paginering gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(usageHtml)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Pagination } from './pagination';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\nimport { Table, TableCell, TableContainer } from '../../table/src/table';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Pagination, Paragraph, Stack, Table, TableCell, TableContainer],\n  template: `\n    <alef-pagination\n      [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'start'"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Pagina\\\\'s met aanslagen'"
+            },
+            "\"\n      [page]=\"",
+            {
+              "kind": "bind",
+              "arg": "page",
+              "text": "1"
+            },
+            "\"\n      [pageCount]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageCount",
+              "text": "20"
+            },
+            "\"\n      [pageLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "pageLabel",
+              "text": "'Pagina'"
+            },
+            "\"\n      [previousLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "previousLabel",
+              "text": "'Vorige'"
+            },
+            "\"\n      [nextLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "nextLabel",
+              "text": "'Volgende'"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "href",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (pageChange)=\"pageChange($event)\"\n      (pageSelect)=\"pageSelect($event)\"\n    />`,\n})\nexport class DemoComponent {\n  pageChange(event: unknown) {}\n  pageSelect(event: unknown) {}\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

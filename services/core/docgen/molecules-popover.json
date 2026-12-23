@@ -1,0 +1,55 @@
+{
+  "components": {
+    "molecules-popover": {
+      "id": "molecules-popover",
+      "path": "./projects/alef-ui/popover/src/popover.stories.ts",
+      "name": "Popover",
+      "description": "A small panel next to its button, for content of any kind. The rest of the page stays usable. Put it\nright after the button, so the focus moves on to what follows the button.",
+      "jsDocTags": {},
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the panel, such as \"Bronnen\". The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "close": {
+          "name": "close",
+          "description": "Closes the panel. The focus goes back to the button, unless it is somewhere else by now.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type PopoverInputs = {\n  /** The accessible name of the panel, such as \"Bronnen\". The text comes from the app. */\n  label: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Popover",
+        "selector": "alef-popover",
+        "standalone": true,
+        "inputs": [
+          "label"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

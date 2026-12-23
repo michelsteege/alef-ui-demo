@@ -1,0 +1,18 @@
+{
+  "components": {
+    "tokens-kleur": {
+      "id": "tokens-kleur",
+      "name": "tokens-kleur",
+      "docs": {
+        "tokens-kleur--docs": {
+          "id": "tokens-kleur--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/tokens/src/color.mdx",
+          "title": "Tokens/Kleur",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as ColorStories from './color.stories';\n\n<Meta of={ColorStories} />\n\n<Title />\n\nKleur loopt in drie lagen: **palet** → **rollen** → **component**. Het palet zijn de ruwe kleuren van de Rijkshuisstijl (`--rhc-color-*`). Een rol geeft zo'n kleur een betekenis (`--basis-color-<rol>-*`). Een component gebruikt alleen rollen, nooit het palet. Daarom zie je dezelfde kleur vaak meerdere keren: als paletkleur en als een of meer rollen.\n\nElke waarde is gemeten in de browser, in licht en in donker. Met de knop naast een tokennaam zet je die naam op het klembord.\n\n## Hoofdkleuren\n\nDe kleuren die het thema uitmaken, met het token dat een component ervoor gebruikt.\n\n<Canvas of={ColorStories.MainColors} sourceState=\"none\" />\n\n## Rollen\n\nEen rol is een betekenis, zoals Actie of Waarschuwing, met een achtergrond (`bg`), een rand (`border`) en een tekstkleur (`color`) in vijf stappen. Rollen bestaan apart, ook als ze in dit thema dezelfde kleuren hebben: zo kan een ander thema ze wel onderscheiden. Kies de rol op betekenis, niet op de kleur die je nu ziet.\n\n<Canvas of={ColorStories.Roles} sourceState=\"none\" />\n\n## Rollen op donkere vlakken (inverse)\n\nElke rol heeft een inverse variant, voor een donker vlak in een licht thema of andersom, zoals een donkere balk of voettekst. Gebruik tekst, rand en achtergrond uit dezelfde inverse rol.\n\n<Canvas of={ColorStories.Inverse} />\n\n## Contrast\n\nPer rol staan twee paren: `color-document` op `bg-document`, en `color-default` op `bg-default`. De verhouding volgt de WCAG 2.x-formule. Gewone tekst heeft minstens 4,5:1 nodig. Staat er \"onvoldoende\", gebruik dat paar dan niet voor tekst.\n\n<Canvas of={ColorStories.Contrast} sourceState=\"none\" />\n\n## Focus\n\nComponent-tokens voor focus zijn in dit thema leeg. Een component gebruikt daarom deze basis-tokens voor de focusring.\n\n<Canvas of={ColorStories.Focus} />\n\n## Licht en donker\n\nElk blok kiest zijn eigen schema, ook binnen een pagina met een andere keuze. Een blok zonder keuze volgt het blok erboven.\n\n<Canvas of={ColorStories.Scheme} />\n\n## Palet\n\nEen component gebruikt nooit direct een paletkleur, maar een rol. Het palet is de bron achter de rollen: de families zijn de kleuren van de Rijkshuisstijl, per stap. Wit, zwart en transparent staan bij de basiskleuren. Welke families gebruikt worden, rekent deze pagina uit `tokens.json` uit.\n\n<Canvas of={ColorStories.Palette} sourceState=\"none\" />\n",
+          "summary": "Kleur loopt in drie lagen: **palet** → **rollen** → **component**. Het palet zijn de ruwe ..."
+        }
+      }
+    }
+  }
+}

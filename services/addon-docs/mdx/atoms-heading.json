@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-heading": {
+      "id": "atoms-heading",
+      "name": "atoms-heading",
+      "docs": {
+        "atoms-heading--docs": {
+          "id": "atoms-heading--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/heading/src/heading.mdx",
+          "title": "Atoms/Heading",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as HeadingStories from './heading.stories';\n\n<Meta of={HeadingStories} />\n\n<Title />\n\n## Wat het doet\n\nEen kop geeft een pagina of een sectie een titel. De aanroeper kiest het niveau met de tag, van `h1` tot en met `h6`. Het component versterkt dat native element met de kleur, het lettertype, de grootte en de regelhoogte uit het thema, voor elk niveau.\n\n## Gebruik\n\n```ts\nimport { Heading } from 'alef-ui/heading';\n```\n\n```html\n<h2 alef-heading>Uw aangifte</h2>\n<h2 alef-heading appearance=\"level-4\">Een kop van niveau 2, kleiner getoond</h2>\n```\n\n## Wanneer gebruik je het\n\n- Voor elke kop op een pagina, op elk niveau.\n- Met `appearance` als de koppenstructuur een ander niveau vraagt dan het uiterlijk dat past, bijvoorbeeld een `h2` die er als een kleinere kop uitziet.\n\n## Wanneer niet\n\n- Voor tekst die groot moet zijn maar geen kop is, zoals een inleiding: gebruik een alinea met `lead` (zie Paragraph).\n- Om een niveau te kiezen voor het uiterlijk: kies het niveau met de tag voor de structuur en gebruik `appearance` voor het uiterlijk.\n\n## Voorbeeld\n\n<Canvas of={HeadingStories.Standard} />\n<Controls of={HeadingStories.Standard} />\n\n## Opties\n\n### Niveaus\n\nZonder `appearance` volgt het uiterlijk de tag. Elk niveau heeft zijn eigen grootte uit het thema.\n\n<Canvas of={HeadingStories.Levels} />\n\n### Uiterlijk los van niveau\n\n`appearance` verandert alleen hoe de kop eruitziet. Deze kop blijft een `h2` in de koppenstructuur, met het uiterlijk van niveau 4. Er is bewust geen input die de tag kiest: dat zou de structuur van de pagina verbergen.\n\n<Canvas of={HeadingStories.Appearance} />\n\n## In de praktijk\n\nEen paginakop met een inleiding en een sectie. De afstand tussen de blokken komt van de stack, niet van de kop.\n\n<Canvas of={HeadingStories.Practice} />\n\n## Toegankelijkheid\n\n- Het element is een native `h1` tot en met `h6`. De rol is heading en het niveau is de tag.\n- Sla geen niveau over: na een `h2` komt een `h3`, geen `h4`. Eén `h1` per pagina.\n- `appearance` verandert de koppenstructuur niet. Een schermlezer leest het niveau van de tag.\n- De kleur van de kop houdt contrast in licht en in donker.\n- De kop heeft geen eigen marge. De themawaarden voor `margin-block-start` en `margin-block-end` zijn nul en vervangen de marge van de browser. De afstand tussen blokken regelt de layout, bijvoorbeeld de stack.\n\n## Smal en zoom\n\nEen lange kop wikkelt over meer regels. Bij 320 px en bij 200% zoom loopt er niets over en komt er geen horizontale scrollbalk.\n\n<Canvas of={HeadingStories.Narrow} />\n\n## Tokens\n\nDe kop gebruikt deze tokens. De lijst komt uit de CSS van de kop. Zet zo'n variabele op een ouder of op de kop om die eigenschap te wijzigen.\n\n<Canvas of={HeadingStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een kop geeft een pagina of een sectie een titel. De aanroeper kiest het n..."
+        }
+      }
+    }
+  }
+}

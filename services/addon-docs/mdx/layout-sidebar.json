@@ -1,0 +1,18 @@
+{
+  "components": {
+    "layout-sidebar": {
+      "id": "layout-sidebar",
+      "name": "layout-sidebar",
+      "docs": {
+        "layout-sidebar--docs": {
+          "id": "layout-sidebar--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/sidebar/src/sidebar.mdx",
+          "title": "Layout/Sidebar",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as SidebarStories from './sidebar.stories';\n\n<Meta of={SidebarStories} />\n\n<Title />\n\n## Wat het doet\n\nSidebar zet een kolom links, rechts of aan beide kanten van de inhoud. De pagina zelf scrolt. Met `sticky` blijven de kolommen in beeld.\n\n## Gebruik\n\n```ts\nimport { Sidebar } from 'alef-ui/sidebar';\n```\n\n```html\n<alef-sidebar sticky>\n  <nav alef-sidebar-start aria-label=\"Onderdelen\">…</nav>\n  <article>…</article>\n  <alef-table-of-contents alef-sidebar-end label=\"Op deze pagina\" [items]=\"parts\" />\n</alef-sidebar>\n```\n\nBeide kolommen zijn niet verplicht. Alles zonder attribuut is de inhoud.\n\n## Wanneer gebruik je het\n\n- Een boom, menu of inhoudsopgave hoort bij een lange pagina en moet bereikbaar blijven.\n\n## Wanneer niet\n\n- De bezoeker moet de breedte zelf verschuiven, zoals in een editor: gebruik [Split panel](?path=/docs/layout-split-panel--docs).\n- Een menu voor de hele app: gebruik [Shell](?path=/docs/templates-shell--docs).\n\n## Voorbeeld\n\n<Canvas of={SidebarStories.Standard} />\n\n## Opties\n\n### Eén kolom\n\n<Canvas of={SidebarStories.OneColumn} />\n\n### Ingeklapt op een smal scherm\n\nMet `startLabel` en `endLabel` staat een kolom die niet naast de inhoud past achter een knop met die tekst. Hij begint dicht, zodat de inhoud meteen in beeld is. Naast de inhoud is er geen knop en is de kolom altijd open. Zonder deze teksten staat de kolom open boven de inhoud.\n\n<Canvas of={SidebarStories.Collapsed} />\n\n### In beeld blijven\n\nMet `sticky` blijft een kolom staan die naast de inhoud staat. Is hij hoger dan het venster, dan scrolt hij zelf. Heeft de app een vaste balk bovenaan, zet dan de hoogte daarvan in `--alef-sticky-offset`.\n\n## Toegankelijkheid\n\n- De leesvolgorde is: links, rechts, inhoud. Zo komt een inhoudsopgave voor de tekst, ook als hij rechts staat.\n- De knop van een ingeklapte kolom vertelt met `aria-expanded` of hij open is. Een dichte kolom is ook voor een schermlezer weg.\n- Sidebar zet geen rol. Gebruik zelf `nav` of `aside` met een naam.\n\n## Smal en zoom\n\nHet component kijkt naar zijn eigen breedte. Vanaf 68rem staan beide kolommen naast de inhoud, vanaf 48rem alleen de linker, en daaronder staat alles onder elkaar. Dan plakt er niets, want dat zou de tekst bedekken.\n\n<Canvas of={SidebarStories.Narrow} />\n\n## Tokens\n\n<Canvas of={SidebarStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Sidebar zet een kolom links, rechts of aan beide kanten van de inhoud. De ..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "components": {
+    "atoms-textbox": {
+      "id": "atoms-textbox",
+      "path": "./projects/alef-ui/textbox/src/textbox.stories.ts",
+      "name": "Textbox",
+      "jsDocTags": {},
+      "argTypes": {
+        "chars": {
+          "name": "chars",
+          "description": "The width in characters. It shows the length that is expected, such as 4 for a house number. Without it the field is as wide as the theme allows.",
+          "type": {
+            "name": "enum",
+            "value": [
+              2,
+              3,
+              4,
+              5,
+              10,
+              20
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefTextboxChars"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TextboxInputs = {\n  /** The width in characters. It shows the length that is expected, such as 4 for a house number. Without it the field is as wide as the theme allows. */\n  chars?: AlefTextboxChars;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Textbox",
+        "selector": "input[alef-textbox]",
+        "standalone": true,
+        "inputs": [
+          "chars"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

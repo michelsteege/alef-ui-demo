@@ -1,0 +1,47 @@
+{
+  "components": {
+    "atoms-status-badge": {
+      "id": "atoms-status-badge",
+      "path": "./projects/alef-ui/status-badge/src/status-badge.stories.ts",
+      "name": "StatusBadge",
+      "jsDocTags": {},
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "The kind of status. The text inside the badge must name the status too, color is never enough.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "neutral",
+              "positive",
+              "negative",
+              "warning",
+              "informative"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "StatusBadgeStatus"
+            },
+            "defaultValue": {
+              "summary": "neutral"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type StatusBadgeInputs = {\n  /**\n   * The kind of status. The text inside the badge must name the status too, color is never enough.\n   *\n   * @default neutral\n   */\n  status?: StatusBadgeStatus;\n}\n```",
+      "angularComponentMeta": {
+        "name": "StatusBadge",
+        "selector": "alef-status-badge",
+        "standalone": true,
+        "inputs": [
+          "status"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

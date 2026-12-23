@@ -1,0 +1,426 @@
+{
+  "components": {
+    "molecules-card": {
+      "id": "molecules-card",
+      "name": "Card",
+      "path": "./projects/alef-ui/card/src/card.stories.ts",
+      "stories": {
+        "molecules-card--standard": {
+          "id": "molecules-card--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <article\n      alef-card\n      [appearance]=\"appearance\"\n      [padding]=\"padding\"\n      [mediaPosition]=\"mediaPosition\"\n      [dividers]=\"dividers\"\n    >\n      <header alef-card-header>\n        <h3 alef-heading appearance=\"level-4\">Aanslag 2025</h3>\n        <button alef-button appearance=\"subtle\" type=\"button\">Bewaren</button>\n      </header>\n      <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p>\n      <footer alef-card-footer>\n        <a alef-link href=\"#aanslag\">Bekijk de aanslag</a>\n      </footer>\n    </article>`,\n})\nexport class DemoComponent {\n  appearance = 'outlined';\n  padding = 'md';\n  mediaPosition = 'top';\n  dividers = false;\n}",
+          "warning": "Incomplete snippet: `...usage(` <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\">Aanslag 2025</h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer> <a alef-link href=\"/aanslag/2025\">Bekijk de aanslag</a> </footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <article\n      alef-card\n      [appearance]=\"appearance\"\n      [padding]=\"padding\"\n      [mediaPosition]=\"mediaPosition\"\n      [dividers]=\"dividers\"\n    >\n      <header alef-card-header>\n        <h3 alef-heading appearance=\"level-4\">Aanslag 2025</h3>\n        <button alef-button appearance=\"subtle\" type=\"button\">Bewaren</button>\n      </header>\n      <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p>\n      <footer alef-card-footer>\n        <a alef-link href=\"#aanslag\">Bekijk de aanslag</a>\n      </footer>\n    </article>`,\n})\nexport class DemoComponent {\n  appearance = ",
+            {
+              "kind": "field",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            ";\n  padding = ",
+            {
+              "kind": "field",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            ";\n  mediaPosition = ",
+            {
+              "kind": "field",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            ";\n  dividers = ",
+            {
+              "kind": "field",
+              "arg": "dividers",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "molecules-card--appearance": {
+          "id": "molecules-card--appearance",
+          "name": "Uiterlijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `['light', 'dark'] .map( (scheme) => ` <div class=\"rhc-theme--${scheme}\" data-scheme=\"${scheme}\" style=\"background: var(--basis-color-default-bg-document); color: var(--basis-color-default-color-document); padding: 1rem\"> <alef-grid>${appearances.map(appearanceCard).join('')}</alef-grid> </div>`, ) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card appearance=\"outlined\">…</article> <article alef-card appearance=\"filled\">…</article> <article alef-card appearance=\"plain\">…</article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--with-media": {
+          "id": "molecules-card--with-media",
+          "name": "Met afbeelding",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <alef-grid>\n      <article alef-card>\n        <img alef-card-media [src]=\"drawing\" alt=\"\" />\n        <header alef-card-header>\n          <h3 alef-heading appearance=\"level-4\">Hulp bij uw aangifte</h3>\n        </header>\n        <p alef-paragraph>Maak een afspraak en neem uw jaaropgaven mee.</p>\n      </article>\n      <article alef-card>\n        <figure alef-card-media>\n          <img [src]=\"drawing\" alt=\"Tekening van heuvels met een zon\" />\n          <figcaption>Een figure met bijschrift</figcaption>\n        </figure>\n        <header alef-card-header>\n          <h3 alef-heading appearance=\"level-4\">Contact</h3>\n        </header>\n        <p alef-paragraph>Bel ons op werkdagen van 8.00 tot 20.00 uur.</p>\n      </article>\n      <article alef-card>\n        <picture alef-card-media>\n          <img [src]=\"drawing\" alt=\"\" />\n        </picture>\n      </article>\n    </alef-grid>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `drawing` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <article alef-card> <img alef-card-media src=\"/img/kantoor.svg\" alt=\"\" /> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Hulp bij uw aangifte</h3></header> <p alef-paragraph>…</p> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <alef-grid>\n      <article alef-card>\n        <img alef-card-media [src]=\"drawing\" alt=\"\" />\n        <header alef-card-header>\n          <h3 alef-heading appearance=\"level-4\">Hulp bij uw aangifte</h3>\n        </header>\n        <p alef-paragraph>Maak een afspraak en neem uw jaaropgaven mee.</p>\n      </article>\n      <article alef-card>\n        <figure alef-card-media>\n          <img [src]=\"drawing\" alt=\"Tekening van heuvels met een zon\" />\n          <figcaption>Een figure met bijschrift</figcaption>\n        </figure>\n        <header alef-card-header>\n          <h3 alef-heading appearance=\"level-4\">Contact</h3>\n        </header>\n        <p alef-paragraph>Bel ons op werkdagen van 8.00 tot 20.00 uur.</p>\n      </article>\n      <article alef-card>\n        <picture alef-card-media>\n          <img [src]=\"drawing\" alt=\"\" />\n        </picture>\n      </article>\n    </alef-grid>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--media-start": {
+          "id": "molecules-card--media-start",
+          "name": "Afbeelding ernaast",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<alef-stack gap=\"lg\"> <div data-wide>${sideCard}</div> ${demoFrame(sideCard, { inlineSize: '320px', caption: '320 px' })} </alef-stack>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card mediaPosition=\"start\"> <img alef-card-media src=\"/img/kantoor.svg\" alt=\"\" /> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Hulp bij uw aangifte</h3></header> <p alef-paragraph>…</p> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--clickable": {
+          "id": "molecules-card--clickable",
+          "name": "Klikbare kaart",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-grid> ${appearances .map( (appearance, index) => ` <article alef-card appearance=\"${appearance}\"> <header alef-card-header> <h3 alef-heading appearance=\"level-4\"><a alef-link alef-card-link href=\"#aanslag-${index}\">Aanslag ${2025 - index}</a></h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer><button alef-button appearance=\"secondary\" type=\"button\">Bewaren</button></footer> </article>`, ) .join('')} </alef-grid> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\"> <a alef-link alef-card-link href=\"/aanslag/2025\">Aanslag 2025</a> </h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer> <button alef-button appearance=\"secondary\" type=\"button\" (click)=\"save()\">Bewaren</button> </footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--clickable-test": {
+          "id": "molecules-card--clickable-test",
+          "name": "Klikbare kaart (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-grid> ${appearances .map( (appearance, index) => ` <article alef-card appearance=\"${appearance}\"> <header alef-card-header> <h3 alef-heading appearance=\"level-4\"><a alef-link alef-card-link href=\"#aanslag-${index}\">Aanslag ${2025 - index}</a></h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer><button alef-button appearance=\"secondary\" type=\"button\">Bewaren</button></footer> </article>`, ) .join('')} </alef-grid> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\"> <a alef-link alef-card-link href=\"/aanslag/2025\">Aanslag 2025</a> </h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer> <button alef-button appearance=\"secondary\" type=\"button\" (click)=\"save()\">Bewaren</button> </footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--in-grid": {
+          "id": "molecules-card--in-grid",
+          "name": "In een Grid",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-grid [columns]=\"3\" minColumn=\"sm\"> ${gridTexts .map( (text, index) => ` <article alef-card> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Aanslag ${2025 - index}</h3></header> <p alef-paragraph>${text}</p> <footer alef-card-footer><a alef-link href=\"#jaar-${index}\">Bekijk ${2025 - index}</a></footer> </article>`, ) .join('')} </alef-grid> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-grid> <article alef-card>…<footer alef-card-footer>…</footer></article> <article alef-card>…<footer alef-card-footer>…</footer></article> </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--in-dialog": {
+          "id": "molecules-card--in-dialog",
+          "name": "In een Dialog",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <button alef-button type=\"button\" (click)=\"open = true\">Kies een aanslag</button> <alef-dialog [(open)]=\"open\" heading=\"Kies een aanslag\" closeLabel=\"Sluiten\"> <alef-stack gap=\"md\"> ${taxYears .map( (year) => ` <article alef-card padding=\"sm\"> <header alef-card-header><h3 alef-heading appearance=\"level-5\"><a alef-link alef-card-link href=\"#dialog-${year}\">Aanslag ${year}</a></h3></header> <p alef-paragraph>Vastgesteld op 3 maart.</p> </article>`, ) .join('')} </alef-stack> </alef-dialog> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Kies een aanslag\" closeLabel=\"Sluiten\"> <article alef-card padding=\"sm\">…</article> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--in-dialog-test": {
+          "id": "molecules-card--in-dialog-test",
+          "name": "In een Dialog (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <button alef-button type=\"button\" (click)=\"open = true\">Kies een aanslag</button> <alef-dialog [(open)]=\"open\" heading=\"Kies een aanslag\" closeLabel=\"Sluiten\"> <alef-stack gap=\"md\"> ${taxYears .map( (year) => ` <article alef-card padding=\"sm\"> <header alef-card-header><h3 alef-heading appearance=\"level-5\"><a alef-link alef-card-link href=\"#dialog-${year}\">Aanslag ${year}</a></h3></header> <p alef-paragraph>Vastgesteld op 3 maart.</p> </article>`, ) .join('')} </alef-stack> </alef-dialog> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-dialog [(open)]=\"open\" heading=\"Kies een aanslag\" closeLabel=\"Sluiten\"> <article alef-card padding=\"sm\">…</article> </alef-dialog> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--compact-and-lines": {
+          "id": "molecules-card--compact-and-lines",
+          "name": "Compact en met lijnen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-grid> ${paddings .map( (padding) => ` <article alef-card padding=\"${padding}\" dividers> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Padding ${padding}</h3></header> <p alef-paragraph>Uw rekeningnummer is gewijzigd.</p> <footer alef-card-footer><button alef-button appearance=\"secondary\" type=\"button\">Wijzig ${padding}</button></footer> </article>`, ) .join('')} <article alef-card dividers data-only-header> <header alef-card-header><h3 alef-heading appearance=\"level-4\">Alleen een titel</h3></header> <footer alef-card-footer></footer> </article> </alef-grid> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card padding=\"sm\" dividers> <header alef-card-header>…</header> <p alef-paragraph>…</p> <footer alef-card-footer>…</footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--nesting": {
+          "id": "molecules-card--nesting",
+          "name": "Kaart in een kaart (test)",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <section alef-card appearance=\"filled\" dividers>\n      <header alef-card-header>\n        <h2 alef-heading appearance=\"level-4\">Uw gegevens</h2>\n      </header>\n      <article alef-card padding=\"sm\">\n        <header alef-card-header>\n          <h3 alef-heading appearance=\"level-5\">Termijnen</h3>\n        </header>\n        <alef-table-container label=\"Betalingen\">\n          <table alef-table>\n            <caption>Betalingen</caption>\n            <thead>\n              <tr>\n                <th scope=\"col\">Datum</th>\n                <th scope=\"col\">Bedrag</th>\n              </tr>\n            </thead>\n            <tbody>\n              <tr>\n                <th scope=\"row\">1 juli</th>\n                <td>€ 312</td>\n              </tr>\n            </tbody>\n          </table>\n        </alef-table-container>\n      </article>\n      <article alef-card padding=\"sm\" appearance=\"plain\">\n        <alef-form-field label=\"Kenmerk\">\n          <input alef-textbox />\n        </alef-form-field>\n      </article>\n    </section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\">Aanslag 2025</h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer> <a alef-link href=\"/aanslag/2025\">Bekijk de aanslag</a> </footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <section alef-card appearance=\"filled\" dividers>\n      <header alef-card-header>\n        <h2 alef-heading appearance=\"level-4\">Uw gegevens</h2>\n      </header>\n      <article alef-card padding=\"sm\">\n        <header alef-card-header>\n          <h3 alef-heading appearance=\"level-5\">Termijnen</h3>\n        </header>\n        <alef-table-container label=\"Betalingen\">\n          <table alef-table>\n            <caption>Betalingen</caption>\n            <thead>\n              <tr>\n                <th scope=\"col\">Datum</th>\n                <th scope=\"col\">Bedrag</th>\n              </tr>\n            </thead>\n            <tbody>\n              <tr>\n                <th scope=\"row\">1 juli</th>\n                <td>€ 312</td>\n              </tr>\n            </tbody>\n          </table>\n        </alef-table-container>\n      </article>\n      <article alef-card padding=\"sm\" appearance=\"plain\">\n        <alef-form-field label=\"Kenmerk\">\n          <input alef-textbox />\n        </alef-form-field>\n      </article>\n    </section>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--practice": {
+          "id": "molecules-card--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"lg\"> <h2 alef-heading>Uw aanslagen</h2> <alef-grid> ${assessments .map( ({ year, status, label, text }) => ` <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\"><a alef-link alef-card-link href=\"#praktijk-${year}\">Aanslag ${year}</a></h3> <alef-status-badge status=\"${status}\">${label}</alef-status-badge> </header> <p alef-paragraph>${text}</p> </article>`, ) .join('')} </alef-grid> </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <h2 alef-heading>Uw aanslagen</h2> <alef-grid> @for (aanslag of aanslagen; track aanslag.jaar) { <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\"> <a alef-link alef-card-link [href]=\"aanslag.url\">Aanslag {{ aanslag.jaar }}</a> </h3> <alef-status-badge [status]=\"aanslag.status\">{{ aanslag.statusTekst }}</alef-status-badge> </header> <p alef-paragraph>{{ aanslag.toelichting }}</p> </article> } </alef-grid> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--narrow": {
+          "id": "molecules-card--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<article alef-card mediaPosition=\"start\" dividers> <img alef-card-media [src]=\"drawing\" alt=\"\" /> <header alef-card-header> <h3 alef-heading appearance=\"level-4\">Voorlopigeaanslaginkomstenbelasting</h3> <button alef-button appearance=\"subtle\" type=\"button\">Bewaren</button> </header> <p alef-paragraph>Controleer het kenmerk ${longWord}.</p> <footer alef-card-footer> <button alef-button type=\"button\">Betalen</button> <button alef-button appearance=\"secondary\" type=\"button\">Uitstel aanvragen</button> <a alef-link href=\"#smal\">https://www.example.org/${longWord}</a> </footer> </article>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card mediaPosition=\"start\" dividers> <img alef-card-media src=\"/img/kantoor.svg\" alt=\"\" /> <header alef-card-header>…</header> <p alef-paragraph>…</p> <footer alef-card-footer>…</footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-card--tokens": {
+          "id": "molecules-card--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"'outlined'\"\n      [padding]=\"'md'\"\n      [mediaPosition]=\"'top'\"\n      [dividers]=\"false\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(cardCss, { caption: 'Tokens die de CSS van de card gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de card gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <article alef-card> <header alef-card-header> <h3 alef-heading appearance=\"level-4\">Aanslag 2025</h3> </header> <p alef-paragraph>U moet € 312 betalen vóór 1 juli.</p> <footer alef-card-footer> <a alef-link href=\"/aanslag/2025\">Bekijk de aanslag</a> </footer> </article> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card],\n  template: `\n    <div alef-card\n      [appearance]=\"",
+            {
+              "kind": "bind",
+              "arg": "appearance",
+              "text": "'outlined'"
+            },
+            "\"\n      [padding]=\"",
+            {
+              "kind": "bind",
+              "arg": "padding",
+              "text": "'md'"
+            },
+            "\"\n      [mediaPosition]=\"",
+            {
+              "kind": "bind",
+              "arg": "mediaPosition",
+              "text": "'top'"
+            },
+            "\"\n      [dividers]=\"",
+            {
+              "kind": "bind",
+              "arg": "dividers",
+              "text": "false"
+            },
+            "\"\n    >\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

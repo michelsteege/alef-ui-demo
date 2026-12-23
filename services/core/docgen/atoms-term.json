@@ -1,0 +1,74 @@
+{
+  "components": {
+    "atoms-term": {
+      "id": "atoms-term",
+      "path": "./projects/alef-ui/term/src/term.stories.ts",
+      "name": "Term",
+      "description": "A name with a meaning of its own, coloured by its kind. For a link, put it inside `a[alef-link]`.\nWithout a color the kind is always written out: then nothing else tells it.",
+      "jsDocTags": {},
+      "argTypes": {
+        "color": {
+          "name": "color",
+          "description": "The colour of the kind: 1 to 6. Without it the term is neutral.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefTermColor | `${AlefTermColor}` | null | undefined"
+            },
+            "defaultValue": {}
+          }
+        },
+        "kind": {
+          "name": "kind",
+          "description": "The name of the kind, such as \"Persoon\". The text comes from the app.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "showKind": {
+          "name": "showKind",
+          "description": "Shows the kind next to the term. A term without a colour always shows it.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TermInputs = {\n  /** The colour of the kind: 1 to 6. Without it the term is neutral. */\n  color?: AlefTermColor | `${AlefTermColor}` | null | undefined;\n  /**\n   * The name of the kind, such as \"Persoon\". The text comes from the app.\n   *\n   * @default ''\n   */\n  kind?: string;\n  /**\n   * Shows the kind next to the term. A term without a colour always shows it.\n   *\n   * @default false\n   */\n  showKind?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Term",
+        "selector": "span[alef-term]",
+        "standalone": true,
+        "inputs": [
+          "color",
+          "kind",
+          "showKind"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

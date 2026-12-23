@@ -1,0 +1,57 @@
+{
+  "components": {
+    "molecules-term-legend": {
+      "id": "molecules-term-legend",
+      "path": "./projects/alef-ui/term-legend/src/term-legend.stories.ts",
+      "name": "TermLegend",
+      "description": "Tells which colour belongs to which kind of term. Give it only the kinds that are on the page.",
+      "jsDocTags": {},
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "The kinds, in the order in which they are shown. Each `kind` is unique.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly AlefTermKind[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the list, such as \"Soorten\". The text comes from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TermLegendInputs = {\n  /** The kinds, in the order in which they are shown. Each `kind` is unique. */\n  items: readonly AlefTermKind[];\n  /** The accessible name of the list, such as \"Soorten\". The text comes from the app. */\n  label: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "TermLegend",
+        "selector": "alef-term-legend",
+        "standalone": true,
+        "inputs": [
+          "items",
+          "label"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

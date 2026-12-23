@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-link": {
+      "id": "atoms-link",
+      "name": "atoms-link",
+      "docs": {
+        "atoms-link--docs": {
+          "id": "atoms-link--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/link/src/link.mdx",
+          "title": "Atoms/Link",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as LinkStories from './link.stories';\n\n<Meta of={LinkStories} />\n\n<Title />\n\n## Wat het doet\n\nEen link brengt de bezoeker naar een andere pagina of een andere plek op de pagina. Het component versterkt het native `a`-element met de kleur, de onderstreping en de stijlen voor hover en actief uit het thema.\n\n## Gebruik\n\n```ts\nimport { Link } from 'alef-ui/link';\n```\n\n```html\n<a alef-link href=\"/voorwaarden\">Lees de voorwaarden</a>\n<a alef-link href=\"/aangifte\" aria-current=\"page\">Uw aangifte</a>\n```\n\n## Wanneer gebruik je het\n\n- Om naar een andere pagina, een ander onderdeel van de pagina of een bestand te gaan.\n- In lopende tekst, in een menu of in een lijst met verwijzingen.\n\n## Wanneer niet\n\n- Voor een actie die iets doet, zoals versturen, opslaan of openen van een venster: gebruik een knop. Een link gaat ergens heen, een knop voert iets uit.\n- Zonder `href`. Zonder `href` is het element geen link, en dan is het ook niet met het toetsenbord te bereiken. Er is bewust geen uitgeschakelde link: een uitgeschakelde link is niet toegankelijk. Gebruik gewone tekst als er niets is om naartoe te gaan.\n\n## Voorbeeld\n\n<Canvas of={LinkStories.Standard} />\n\n## Opties\n\n### Huidige pagina\n\nMet `aria-current=\"page\"` krijgt de link de stijl van de huidige pagina. Een schermlezer meldt dat het de huidige pagina is.\n\n<Canvas of={LinkStories.Current} />\n\n### Focus\n\nBij focus met het toetsenbord krijgt de link de focusring uit de basis-tokens, dezelfde als de knop.\n\n<Canvas of={LinkStories.Focus} />\n\n## In de praktijk\n\nEen link in een alinea. De linktekst zegt waar de link heen gaat. Een link die een nieuw venster opent, zegt dat in de tekst.\n\n<Canvas of={LinkStories.InText} />\n\n## Toegankelijkheid\n\n- Het element is een native `a` met `href`. De rol is link en de toegankelijke naam is de linktekst.\n- Laat de linktekst de bestemming zeggen: \"Lees de voorwaarden\", niet \"klik hier\" of \"meer\".\n- Opent een link een nieuw venster, zeg dat dan in de tekst: \"DigiD (opent in een nieuw venster)\".\n- De link heeft een onderstreping en is dus niet alleen aan de kleur te herkennen. Het contrast klopt in licht en in donker.\n- De focus is zichtbaar. De ring komt van de basis-tokens voor focus.\n- Met `aria-current=\"page\"` markeer je de huidige pagina, ook voor schermlezers.\n\n## Smal en zoom\n\nEen lange linktekst of webadres breekt af. Bij 320 px en bij 200% zoom loopt er niets over en komt er geen horizontale scrollbalk.\n\n<Canvas of={LinkStories.Narrow} />\n\n## Tokens\n\nDe link gebruikt deze tokens. De lijst komt uit de CSS van de link. Zet zo'n variabele op een ouder of op de link om die eigenschap te wijzigen.\n\n<Canvas of={LinkStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een link brengt de bezoeker naar een andere pagina of een andere plek op d..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "components": {
+    "molecules-filter-bar": {
+      "id": "molecules-filter-bar",
+      "name": "FilterBar",
+      "path": "./projects/alef-ui/filter-bar/src/filter-bar.stories.ts",
+      "stories": {
+        "molecules-filter-bar--standard": {
+          "id": "molecules-filter-bar--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { FilterBar } from './filter-bar';\nimport { Button } from '../../button/src/button';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Select } from '../../select/src/select';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FilterBar, Button, FormField, Select, Textbox],\n  template: `<div alef-filter-bar></div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `bar` could not be resolved statically.\nIncomplete snippet: `...usage(` <form alef-filter-bar role=\"search\" aria-label=\"Uitleningen\"> <alef-form-field label=\"Zoek op titel\"> <input alef-textbox type=\"search\" /> </alef-form-field> <div alef-filter-bar-actions> <button alef-button type=\"button\" appearance=\"secondary\">Wissen</button> </div> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FilterBar } from './filter-bar';\nimport { Button } from '../../button/src/button';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Select } from '../../select/src/select';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FilterBar, Button, FormField, Select, Textbox],\n  template: `<div alef-filter-bar></div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-filter-bar--narrow": {
+          "id": "molecules-filter-bar--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { FilterBar } from './filter-bar';\nimport { Button } from '../../button/src/button';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Select } from '../../select/src/select';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FilterBar, Button, FormField, Select, Textbox],\n  template: `<div alef-filter-bar></div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(bar, { inlineSize: '320px', caption: '320 px' })` could not be resolved statically.\nIncomplete snippet: `...usage(` <form alef-filter-bar role=\"search\" aria-label=\"Uitleningen\"> <alef-form-field label=\"Zoek op titel\"> <input alef-textbox type=\"search\" /> </alef-form-field> <div alef-filter-bar-actions> <button alef-button type=\"button\" appearance=\"secondary\">Wissen</button> </div> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FilterBar } from './filter-bar';\nimport { Button } from '../../button/src/button';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Select } from '../../select/src/select';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FilterBar, Button, FormField, Select, Textbox],\n  template: `<div alef-filter-bar></div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-filter-bar--tokens": {
+          "id": "molecules-filter-bar--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { FilterBar } from './filter-bar';\nimport { Button } from '../../button/src/button';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Select } from '../../select/src/select';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FilterBar, Button, FormField, Select, Textbox],\n  template: `<div alef-filter-bar></div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(css, { caption: 'Tokens die de CSS van Filter bar gebruikt' }))` could not be resolved statically.\nIncomplete snippet: `...usage(` <form alef-filter-bar role=\"search\" aria-label=\"Uitleningen\"> <alef-form-field label=\"Zoek op titel\"> <input alef-textbox type=\"search\" /> </alef-form-field> <div alef-filter-bar-actions> <button alef-button type=\"button\" appearance=\"secondary\">Wissen</button> </div> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { FilterBar } from './filter-bar';\nimport { Button } from '../../button/src/button';\nimport { FormField } from '../../form-field/src/form-field';\nimport { Select } from '../../select/src/select';\nimport { Textbox } from '../../textbox/src/textbox';\n\n@Component({\n  selector: 'app-demo',\n  imports: [FilterBar, Button, FormField, Select, Textbox],\n  template: `<div alef-filter-bar></div>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

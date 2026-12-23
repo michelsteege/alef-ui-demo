@@ -1,0 +1,120 @@
+{
+  "components": {
+    "atoms-textarea": {
+      "id": "atoms-textarea",
+      "name": "Textarea",
+      "path": "./projects/alef-ui/textarea/src/textarea.stories.ts",
+      "stories": {
+        "atoms-textarea--standard": {
+          "id": "atoms-textarea--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"toelichting\">Toelichting</label>', '<textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Toelichting</label> <textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--border-contrast": {
+          "id": "atoms-textarea--border-contrast",
+          "name": "Contrast van de rand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"toelichting\">Toelichting</label>', '<textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Toelichting</label> <textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--focus": {
+          "id": "atoms-textarea--focus",
+          "name": "Focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"toelichting\">Toelichting</label>', '<textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Toelichting</label> <textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--rows": {
+          "id": "atoms-textarea--rows",
+          "name": "Aantal regels",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( demoField( '<label alef-form-label for=\"kort\">Korte toelichting</label>', '<textarea alef-textarea id=\"kort\" name=\"kort\" rows=\"3\"></textarea>', ), demoField( '<label alef-form-label for=\"lang\">Lange toelichting</label>', '<textarea alef-textarea id=\"lang\" name=\"lang\" rows=\"10\"></textarea>', ), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"kort\">Korte toelichting</label> <textarea alef-textarea id=\"kort\" name=\"kort\" rows=\"3\"></textarea> <label alef-form-label for=\"lang\">Lange toelichting</label> <textarea alef-textarea id=\"lang\" name=\"lang\" rows=\"10\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--placeholder": {
+          "id": "atoms-textarea--placeholder",
+          "name": "Placeholder",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"vraag\">Uw vraag</label>', '<textarea alef-textarea id=\"vraag\" name=\"vraag\" rows=\"4\" placeholder=\"Bijvoorbeeld: ik heb een brief gekregen over mijn aanslag.\"></textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"vraag\">Uw vraag</label> <textarea alef-textarea id=\"vraag\" name=\"vraag\" rows=\"4\" placeholder=\"Bijvoorbeeld: ik heb een brief gekregen over mijn aanslag.\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--read-only": {
+          "id": "atoms-textarea--read-only",
+          "name": "Alleen-lezen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"besluit\">Besluit</label>', '<textarea alef-textarea id=\"besluit\" name=\"besluit\" rows=\"3\" readonly>Uw bezwaar is ontvangen.</textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"besluit\">Besluit</label> <textarea alef-textarea id=\"besluit\" name=\"besluit\" rows=\"3\" readonly>Uw bezwaar is ontvangen.</textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--disabled": {
+          "id": "atoms-textarea--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"opmerking\">Opmerking</label>', '<textarea alef-textarea id=\"opmerking\" name=\"opmerking\" rows=\"3\" disabled>Niet meer te wijzigen.</textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"opmerking\">Opmerking</label> <textarea alef-textarea id=\"opmerking\" name=\"opmerking\" rows=\"3\" disabled></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--invalid": {
+          "id": "atoms-textarea--invalid",
+          "name": "Ongeldig",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"reden\">Reden</label>', '<textarea alef-textarea id=\"reden\" name=\"reden\" rows=\"4\" aria-invalid=\"true\" aria-describedby=\"reden-fout\"></textarea>', { error: '<p id=\"reden-fout\" style=\"margin: 0\">Vul een reden in.</p>' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"reden\">Reden</label> <textarea alef-textarea id=\"reden\" name=\"reden\" rows=\"4\" aria-invalid=\"true\" aria-describedby=\"reden-fout\"></textarea> <p id=\"reden-fout\">Vul een reden in.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--with-angular-forms": {
+          "id": "atoms-textarea--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack, ReactiveFormsModule],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( '<label alef-form-label for=\"toelichting\">Toelichting</label>', '<textarea alef-textarea id=\"toelichting\" [formControl]=\"toelichting\" rows=\"5\"></textarea>', )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Toelichting</label> <textarea alef-textarea id=\"toelichting\" [formControl]=\"toelichting\" rows=\"5\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack, ReactiveFormsModule],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--practice": {
+          "id": "atoms-textarea--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<form style=\"margin: 0\">${demoFields( demoField( '<label alef-form-label for=\"onderwerp\">Onderwerp</label>', '<input alef-textbox id=\"onderwerp\" name=\"onderwerp\" />', ), demoField( '<label alef-form-label for=\"bericht\">Uw bericht</label>', '<textarea alef-textarea id=\"bericht\" name=\"bericht\" rows=\"6\"></textarea>', ), )}</form>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <form> <label alef-form-label for=\"onderwerp\">Onderwerp</label> <input alef-textbox id=\"onderwerp\" name=\"onderwerp\" /> <label alef-form-label for=\"bericht\">Uw bericht</label> <textarea alef-textarea id=\"bericht\" name=\"bericht\" rows=\"6\"></textarea> </form> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--narrow": {
+          "id": "atoms-textarea--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\">${demoField( '<label alef-form-label for=\"toelichting\">Toelichting</label>', '<textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea>', )}</div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Toelichting</label> <textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-textarea--tokens": {
+          "id": "atoms-textarea--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(textareaCss, { caption: 'Tokens die de CSS van het tekstvlak gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het tekstvlak gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <label alef-form-label for=\"toelichting\">Toelichting</label> <textarea alef-textarea id=\"toelichting\" name=\"toelichting\" rows=\"5\"></textarea> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Textarea } from './textarea';\nimport { Textbox } from '../../textbox/src/textbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Textarea, Textbox, FormLabel, Stack],\n  template: `<textarea alef-textarea></textarea>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

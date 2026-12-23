@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-empty-state": {
+      "id": "molecules-empty-state",
+      "name": "molecules-empty-state",
+      "docs": {
+        "molecules-empty-state--docs": {
+          "id": "molecules-empty-state--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/empty-state/src/empty-state.mdx",
+          "title": "Molecules/Empty state",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as EmptyStateStories from './empty-state.stories';\n\n<Meta of={EmptyStateStories} />\n\n<Title />\n\n## Wat het doet\n\nEen empty state vertelt dat er niets te tonen is, waarom, en wat de bezoeker nu kan doen. Hij heeft plekken voor een icoon, een kop, tekst en acties, gecentreerd in de ruimte die hij krijgt. Alle tekst komt van de app.\n\n## Gebruik\n\n```ts\nimport { EmptyState, EmptyStateActions, EmptyStateIcon } from 'alef-ui/empty-state';\n```\n\n```html\n<alef-empty-state>\n  <span alef-empty-state-icon><svg>…</svg></span>\n  <h2 alef-heading appearance=\"level-4\">Geen aanslagen gevonden</h2>\n  <p alef-paragraph>Er is geen aanslag die past bij uw zoekopdracht.</p>\n  <div alef-empty-state-actions>\n    <button alef-button type=\"button\">Filters wissen</button>\n  </div>\n</alef-empty-state>\n```\n\nDe volgorde ligt vast: icoon, kop en tekst, acties. Kies het niveau van de kop dat in de pagina past en het uiterlijk met `appearance`. Icoon en acties zijn niet verplicht.\n\n## Wanneer gebruik je het\n\n- Nog niets: \"U hebt nog geen berichten. Nieuwe berichten over uw belastingzaken verschijnen hier.\"\n- Niets gevonden: \"Geen aanslagen gevonden. Controleer het jaar of wis de filters.\"\n- Geen toegang: \"U hebt geen toegang tot dit dossier. Vraag de eigenaar om u te machtigen.\"\n\n## Wanneer niet\n\n- Is er iets misgegaan, zoals gegevens die niet laden: gebruik een [Alert](?path=/docs/molecules-alert--docs).\n- Is de inhoud nog onderweg: gebruik [Skeleton](?path=/docs/atoms-skeleton--docs) of de [Loading indicator](?path=/docs/atoms-loading-indicator--docs).\n- Voor een lege waarde in een tabel of gegevenslijst: zet daar korte tekst.\n\n## Voorbeeld\n\n<Canvas of={EmptyStateStories.Standard} />\n\n## Opties\n\n### Nog niets\n\nZeg wat hier komt te staan.\n\n<Canvas of={EmptyStateStories.NothingYet} />\n\n### Niets gevonden\n\nZeg wat de bezoeker kan aanpassen en geef daar een actie voor.\n\n<Canvas of={EmptyStateStories.NothingFound} />\n\n### Geen toegang\n\nZeg hoe de bezoeker wel toegang krijgt, en geef een weg terug.\n\n<Canvas of={EmptyStateStories.NoAccess} />\n\n### In een Card\n\nIn een smal vlak, onder de 30rem, is de ruimte binnenin kleiner.\n\n<Canvas of={EmptyStateStories.InCard} />\n\n## In de praktijk\n\nNa een zoekopdracht. De statusregel met het aantal resultaten staat al in de pagina en meldt de uitkomst.\n\n<Canvas of={EmptyStateStories.Practice} />\n\n## Toegankelijkheid\n\n- De empty state zet geen `role` en is geen live region. Verschijnt hij na een actie, dan meldt de app de uitkomst in een `role=\"status\"` dat al in de pagina staat.\n- Het icoon is versiering en heeft `aria-hidden=\"true\"`. De kop en de tekst zeggen wat er aan de hand is.\n- De app kiest het kopniveau, zodat de koppen van de pagina blijven kloppen.\n\n## Smal en zoom\n\nDe empty state volgt de breedte van zijn container. Tekst loopt door, lange woorden breken af en de acties gaan onder elkaar. Bij 320 px en bij 200% zoom loopt er niets over.\n\n<Canvas of={EmptyStateStories.Narrow} />\n\n## Tokens\n\n<Canvas of={EmptyStateStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een empty state vertelt dat er niets te tonen is, waarom, en wat de bezoek..."
+        }
+      }
+    }
+  }
+}

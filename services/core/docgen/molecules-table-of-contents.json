@@ -1,0 +1,74 @@
+{
+  "components": {
+    "molecules-table-of-contents": {
+      "id": "molecules-table-of-contents",
+      "path": "./projects/alef-ui/table-of-contents/src/table-of-contents.stories.ts",
+      "name": "TableOfContents",
+      "description": "Links to the parts of this page. The part that is being read is marked, also while scrolling.",
+      "jsDocTags": {},
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "The parts of the page, in the order of the page.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly AlefContentsItem[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The visible title, which is also the name of the navigation. Such as \"Op deze pagina\".",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "sticky": {
+          "name": "sticky",
+          "description": "Keeps the list in view while the page scrolls, at `--alef-sticky-offset` from the top.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TableOfContentsInputs = {\n  /** The parts of the page, in the order of the page. */\n  items: readonly AlefContentsItem[];\n  /** The visible title, which is also the name of the navigation. Such as \"Op deze pagina\". */\n  label: string;\n  /**\n   * Keeps the list in view while the page scrolls, at `--alef-sticky-offset` from the top.\n   *\n   * @default false\n   */\n  sticky?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "TableOfContents",
+        "selector": "alef-table-of-contents",
+        "standalone": true,
+        "inputs": [
+          "items",
+          "label",
+          "sticky"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

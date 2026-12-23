@@ -1,0 +1,20 @@
+{
+  "components": {
+    "tokens-alle-tokens": {
+      "id": "tokens-alle-tokens",
+      "name": "Alletokens",
+      "path": "./projects/alef-ui/tokens/src/tokens.stories.ts",
+      "stories": {
+        "tokens-alle-tokens--table": {
+          "id": "tokens-alle-tokens--table",
+          "name": "Tabel"
+        },
+        "tokens-alle-tokens--component-css": {
+          "id": "tokens-alle-tokens--component-css",
+          "name": "Component-css gebruikt bestaande tokens"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

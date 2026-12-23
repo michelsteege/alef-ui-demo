@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Cn6zMrT5.js";var t;function init_space(){return(init_space=e((()=>{t=[`2xs`,`xs`,`sm`,`md`,`lg`,`xl`,`2xl`,`3xl`,`4xl`,`5xl`,`6xl`]})))()}export{init_space as n,t};

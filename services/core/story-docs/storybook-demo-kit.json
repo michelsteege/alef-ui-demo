@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-demo-kit": {
+      "id": "storybook-demo-kit",
+      "name": "Demo-kit",
+      "path": "./projects/alef-ui/docs-kit/src/demo.stories.ts",
+      "stories": {
+        "storybook-demo-kit--overzicht": {
+          "id": "storybook-demo-kit--overzicht",
+          "name": "Overzicht"
+        },
+        "storybook-demo-kit--bijschrift": {
+          "id": "storybook-demo-kit--bijschrift",
+          "name": "Los bijschrift"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

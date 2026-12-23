@@ -1,0 +1,93 @@
+{
+  "components": {
+    "atoms-loading-indicator": {
+      "id": "atoms-loading-indicator",
+      "path": "./projects/alef-ui/loading-indicator/src/loading-indicator.stories.ts",
+      "name": "LoadingIndicator",
+      "jsDocTags": {},
+      "argTypes": {
+        "delayed": {
+          "name": "delayed",
+          "description": "Shows the indicator after a short time, so a fast action does not flash.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "What is busy, such as \"Gegevens laden\". Without a label the indicator is decoration.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "showLabel": {
+          "name": "showLabel",
+          "description": "Shows the label next to the spinner, or below it for `lg`. Otherwise only a screen reader has it.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "type": {
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefLoadingIndicatorSize"
+            },
+            "defaultValue": {
+              "summary": "sm"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LoadingIndicatorInputs = {\n  /**\n   * Shows the indicator after a short time, so a fast action does not flash.\n   *\n   * @default false\n   */\n  delayed?: boolean;\n  /** What is busy, such as \"Gegevens laden\". Without a label the indicator is decoration. */\n  label?: string;\n  /**\n   * Shows the label next to the spinner, or below it for `lg`. Otherwise only a screen reader has it.\n   *\n   * @default false\n   */\n  showLabel?: boolean;\n  /** @default sm */\n  size?: AlefLoadingIndicatorSize;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LoadingIndicator",
+        "selector": "alef-loading-indicator",
+        "standalone": true,
+        "inputs": [
+          "delayed",
+          "label",
+          "showLabel",
+          "size"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

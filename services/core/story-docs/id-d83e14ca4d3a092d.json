@@ -1,0 +1,24 @@
+{
+  "components": {
+    "hulpmiddelen-kopiëren": {
+      "id": "hulpmiddelen-kopiëren",
+      "name": "Kopiëren",
+      "path": "./projects/alef-ui/copy/src/copy.stories.ts",
+      "stories": {
+        "hulpmiddelen-kopiëren--standard": {
+          "id": "hulpmiddelen-kopiëren--standard",
+          "name": "Met tekst"
+        },
+        "hulpmiddelen-kopiëren--icon-only": {
+          "id": "hulpmiddelen-kopiëren--icon-only",
+          "name": "Alleen een icoon"
+        },
+        "hulpmiddelen-kopiëren--copy-test": {
+          "id": "hulpmiddelen-kopiëren--copy-test",
+          "name": "Test: gelukt en niet gelukt"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

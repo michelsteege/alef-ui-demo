@@ -1,0 +1,309 @@
+{
+  "components": {
+    "layout-row": {
+      "id": "layout-row",
+      "name": "Row",
+      "path": "./projects/alef-ui/row/src/row.stories.ts",
+      "stories": {
+        "layout-row--standard": {
+          "id": "layout-row--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface( `<alef-row [gap]=\"gap\" [align]=\"align\" [justify]=\"justify\">${demoItems(3)}</alef-row>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row gap=\"md\"> <button alef-button appearance=\"primary\">Opslaan</button> <button alef-button appearance=\"secondary\">Annuleren</button> <button alef-button appearance=\"subtle\">Wissen</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--gap": {
+          "id": "layout-row--gap",
+          "name": "Afstand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( alefSpaceSteps, (gap) => demoSurface(`<alef-row gap=\"${gap}\">${demoItems(3)}</alef-row>`), (gap) => `gap=\"${gap}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row gap=\"lg\"> <button alef-button>Eerste</button> <button alef-button>Tweede</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--align": {
+          "id": "layout-row--align",
+          "name": "Uitlijning",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( aligns, (align) => demoSurface( `<alef-row align=\"${align}\">` + `<div class=\"alef-demo__item\">Kort</div>` + `<div class=\"alef-demo__item\" style=\"min-block-size: 5rem\">Hoog</div>` + `<div class=\"alef-demo__item\">Kort</div></alef-row>`, ), (align) => `align=\"${align}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row align=\"center\"> <button alef-button>Kort</button> <p>Een tekst van meerdere regels naast de knop.</p> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--justify": {
+          "id": "layout-row--justify",
+          "name": "Verdeling",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( justifies, (justify) => demoSurface(`<alef-row justify=\"${justify}\">${demoItems(3, { sizes: ['sm'] })}</alef-row>`), (justify) => `justify=\"${justify}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row justify=\"space-between\"> <button alef-button appearance=\"secondary\">Terug</button> <button alef-button appearance=\"primary\">Verder</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--practice": {
+          "id": "layout-row--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"display: grid; gap: var(--basis-space-block-xl)\"> <alef-row gap=\"sm\"> <button alef-button appearance=\"primary\">Opslaan</button> <button alef-button appearance=\"secondary\">Annuleren</button> </alef-row> <div style=\"max-inline-size: 24rem\"> <alef-row gap=\"xs\"> ${demoItems(6, { label: (index) => ['Inkomstenbelasting', 'Toeslagen', 'Box 3', 'Aangifte', 'Betalen', 'Bezwaar'][ index ], })} </alef-row> </div> </div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row gap=\"sm\"> <button alef-button appearance=\"primary\">Opslaan</button> <button alef-button appearance=\"secondary\">Annuleren</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--narrow": {
+          "id": "layout-row--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(demoSurface(`<alef-row>${demoItems(3, { sizes: ['lg'] })}</alef-row>`), { inlineSize: '320px', caption: 'Vlak van 320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row> <button alef-button>Eerste</button> <button alef-button>Tweede</button> <button alef-button>Derde</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--item-grow": {
+          "id": "layout-row--item-grow",
+          "name": "Blok vult de rest",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface( `<alef-row>` + `<input alef-row-item grow type=\"search\" aria-label=\"Zoeken\" class=\"alef-demo__item\" />` + `<button alef-button>Zoeken</button></alef-row>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row> <input alef-row-item grow type=\"search\" aria-label=\"Zoeken\" /> <button alef-button>Zoeken</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--item-columns": {
+          "id": "layout-row--item-columns",
+          "name": "Kolommen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div style=\"display: grid; gap: var(--basis-space-block-xl)\">` + [ ['54rem', 'Vlak van 54rem'], ['320px', 'Vlak van 320 px'], ] .map(([inlineSize, caption]) => demoFrame( demoSurface( `<alef-row>${[1, 2, 3].map((n) => item('basis=\"md\" grow', `Blok ${n}`)).join('')}</alef-row>`, ), { inlineSize, caption }, ), ) .join('') + `</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row> <div alef-row-item basis=\"md\" grow>Eerste</div> <div alef-row-item basis=\"md\" grow>Tweede</div> <div alef-row-item basis=\"md\" grow>Derde</div> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--item-no-shrink": {
+          "id": "layout-row--item-no-shrink",
+          "name": "Niet krimpen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoSurface( `<alef-row>` + item( '', 'Een lange tekst die mag krimpen en daarom over meerdere regels loopt als er te weinig ruimte is.', ) + item('[shrink]=\"false\"', 'Houdt zijn breedte') + `</alef-row>`, ), { inlineSize: '24rem', caption: 'Vlak van 24rem' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row> <p alef-row-item>Een lange tekst die mag krimpen.</p> <div alef-row-item [shrink]=\"false\">Houdt zijn breedte</div> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--item-push": {
+          "id": "layout-row--item-push",
+          "name": "Naar het einde",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface( `<alef-row>` + `<button alef-button alef-row-item appearance=\"secondary\">Annuleren</button>` + `<button alef-button alef-row-item push appearance=\"primary\">Opslaan</button>` + `</alef-row>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row> <button alef-button alef-row-item appearance=\"secondary\">Annuleren</button> <button alef-button alef-row-item push appearance=\"primary\">Opslaan</button> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "layout-row--item-align": {
+          "id": "layout-row--item-align",
+          "name": "Uitlijnen per blok",
+          "snippet": "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"'md'\" [align]=\"'stretch'\" [justify]=\"'start'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoSurface( `<alef-row>` + `<div class=\"alef-demo__item\" style=\"min-block-size: 5rem\">Hoog</div>` + item('align=\"end\"', 'Onderaan') + `</alef-row>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-row> <div alef-row-item>Hoog blok met meer tekst</div> <div alef-row-item align=\"end\">Onderaan</div> </alef-row> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Row } from './row';\nimport { RowItem } from './row-item';\nimport { Button } from '../../button/src/button';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Row, RowItem, Button],\n  template: `<alef-row [gap]=\"",
+            {
+              "kind": "bind",
+              "arg": "gap",
+              "text": "'md'"
+            },
+            "\" [align]=\"",
+            {
+              "kind": "bind",
+              "arg": "align",
+              "text": "'stretch'"
+            },
+            "\" [justify]=\"",
+            {
+              "kind": "bind",
+              "arg": "justify",
+              "text": "'start'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

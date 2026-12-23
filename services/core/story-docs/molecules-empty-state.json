@@ -1,0 +1,84 @@
+{
+  "components": {
+    "molecules-empty-state": {
+      "id": "molecules-empty-state",
+      "name": "EmptyState",
+      "path": "./projects/alef-ui/empty-state/src/empty-state.stories.ts",
+      "stories": {
+        "molecules-empty-state--standard": {
+          "id": "molecules-empty-state--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `nothingYet()` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--nothing-yet": {
+          "id": "molecules-empty-state--nothing-yet",
+          "name": "Nog niets",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `nothingYet()` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-empty-state> <h2 alef-heading appearance=\"level-4\">U hebt nog geen berichten</h2> <p alef-paragraph>Nieuwe berichten over uw belastingzaken verschijnen hier.</p> </alef-empty-state> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--nothing-found": {
+          "id": "molecules-empty-state--nothing-found",
+          "name": "Niets gevonden",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `nothingFound` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-empty-state> <h2 alef-heading appearance=\"level-4\">Geen aanslagen gevonden</h2> <p alef-paragraph>Er is geen aanslag die past bij uw zoekopdracht.</p> <div alef-empty-state-actions> <button alef-button type=\"button\" (click)=\"clear()\">Filters wissen</button> </div> </alef-empty-state> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--no-access": {
+          "id": "molecules-empty-state--no-access",
+          "name": "Geen toegang",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `noAccess` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-empty-state> <h2 alef-heading appearance=\"level-4\">U hebt geen toegang tot dit dossier</h2> <p alef-paragraph>Vraag de eigenaar van het dossier om u te machtigen.</p> <div alef-empty-state-actions> <button alef-button type=\"button\">Toegang aanvragen</button> <a alef-link href=\"/overzicht\">Terug naar het overzicht</a> </div> </alef-empty-state> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--in-card": {
+          "id": "molecules-empty-state--in-card",
+          "name": "In een Card",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<div alef-card> <div alef-card-header><h2 alef-heading appearance=\"level-4\">Berichten</h2></div> ${nothingYet(3)} </div>`, { inlineSize: '24rem', caption: 'In een Card: compact' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <section alef-card aria-labelledby=\"berichten\"> <div alef-card-header><h2 alef-heading appearance=\"level-4\" id=\"berichten\">Berichten</h2></div> <alef-empty-state> <h3 alef-heading appearance=\"level-5\">U hebt nog geen berichten</h3> <p alef-paragraph>Nieuwe berichten verschijnen hier.</p> </alef-empty-state> </section> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--practice": {
+          "id": "molecules-empty-state--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"md\"> <h1 alef-heading>Uw aanslagen</h1> <p alef-paragraph role=\"status\">0 resultaten voor 2019</p> ${nothingFound} </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <h1 alef-heading>Uw aanslagen</h1> <p alef-paragraph role=\"status\">0 resultaten voor 2019</p> <alef-empty-state>…</alef-empty-state> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--narrow": {
+          "id": "molecules-empty-state--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( demoFields( noAccess, state( 'search', 'Voorlopigeaanslaginkomstenbelasting niet gevonden', 'Er is niets met kenmerk inkomstenbelastingvoorlopigeaanslagherinneringsbericht.', ), ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-empty-state>…</alef-empty-state>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-empty-state--tokens": {
+          "id": "molecules-empty-state--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(emptyStateCss, { caption: 'Tokens die de CSS van de empty state gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { EmptyState } from './empty-state';\nimport { EmptyStateIcon, EmptyStateActions } from './empty-state';\nimport { Button } from '../../button/src/button';\nimport { Card, CardHeader } from '../../card/src/card';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [EmptyState, EmptyStateIcon, EmptyStateActions, Button, Card, CardHeader, Heading, Link, Paragraph, Stack],\n  template: `<alef-empty-state />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "molecules-breadcrumb": {
+      "id": "molecules-breadcrumb",
+      "path": "./projects/alef-ui/breadcrumb/src/breadcrumb.stories.ts",
+      "name": "Breadcrumb",
+      "description": "Enhances a real `<nav>`. The app gives the `aria-label` and an `<ol>` with the path.\nThe last crumb is the current page: a link or a `<span>` with `aria-current=\"page\"`.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Breadcrumb",
+        "selector": "nav[alef-breadcrumb]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

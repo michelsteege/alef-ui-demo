@@ -1,0 +1,48 @@
+{
+  "components": {
+    "atoms-code": {
+      "id": "atoms-code",
+      "name": "Code",
+      "path": "./projects/alef-ui/code/src/code.stories.ts",
+      "stories": {
+        "atoms-code--standard": {
+          "id": "atoms-code--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `<code alef-code>1.0.0</code>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<code alef-code>1.0.0</code>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `<code alef-code>1.0.0</code>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-code--in-text": {
+          "id": "atoms-code--in-text",
+          "name": "In een tekst",
+          "snippet": "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-stack>\n      <h2 alef-heading>\n        Versie\n        <code alef-code>1.0.0</code>\n      </h2>\n      <p alef-paragraph>\n        De dienst\n        <code alef-code>uitleen</code>\n        gebruikt\n        <a alef-link href=\"#schema\">\n          <code alef-code>schema.xsd</code>\n        </a>\n        .\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <h2 alef-heading>Versie <code alef-code>1.0.0</code></h2> <p alef-paragraph>De dienst <code alef-code>uitleen</code> gebruikt <a alef-link href=\"/schema\"><code alef-code>schema.xsd</code></a>.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `\n    <alef-stack>\n      <h2 alef-heading>\n        Versie\n        <code alef-code>1.0.0</code>\n      </h2>\n      <p alef-paragraph>\n        De dienst\n        <code alef-code>uitleen</code>\n        gebruikt\n        <a alef-link href=\"#schema\">\n          <code alef-code>schema.xsd</code>\n        </a>\n        .\n      </p>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-code--narrow": {
+          "id": "atoms-code--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `<code alef-code></code>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<p alef-paragraph>Adres: <code alef-code>https://voorbeeld.nl/schema/uitleen/berichten/versie-1/uitleen-aanvraag</code></p>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(`<code alef-code>https://voorbeeld.nl/schema/uitleen/versie-1</code>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `<code alef-code></code>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-code--tokens": {
+          "id": "atoms-code--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `<code alef-code></code>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(codeCss, { caption: 'Tokens die de CSS van Code gebruikt' }))` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Code } from './code';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Code, Heading, Link, Paragraph, Stack],\n  template: `<code alef-code></code>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

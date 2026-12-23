@@ -1,0 +1,46 @@
+{
+  "components": {
+    "molecules-alert": {
+      "id": "molecules-alert",
+      "path": "./projects/alef-ui/alert/src/alert.stories.ts",
+      "name": "Alert",
+      "jsDocTags": {},
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "The kind of message. The text inside the alert must make the kind clear too: icon and color are not read aloud.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "informative",
+              "positive",
+              "warning",
+              "negative"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefAlertStatus"
+            },
+            "defaultValue": {
+              "summary": "informative"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type AlertInputs = {\n  /**\n   * The kind of message. The text inside the alert must make the kind clear too: icon and color are not read aloud.\n   *\n   * @default informative\n   */\n  status?: AlefAlertStatus;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Alert",
+        "selector": "alef-alert",
+        "standalone": true,
+        "inputs": [
+          "status"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

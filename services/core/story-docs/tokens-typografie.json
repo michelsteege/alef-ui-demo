@@ -1,0 +1,24 @@
+{
+  "components": {
+    "tokens-typografie": {
+      "id": "tokens-typografie",
+      "name": "Typografie",
+      "path": "./projects/alef-ui/tokens/src/typography.stories.ts",
+      "stories": {
+        "tokens-typografie--typeface": {
+          "id": "tokens-typografie--typeface",
+          "name": "Lettertype"
+        },
+        "tokens-typografie--size": {
+          "id": "tokens-typografie--size",
+          "name": "Grootte"
+        },
+        "tokens-typografie--weight": {
+          "id": "tokens-typografie--weight",
+          "name": "Gewicht"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,40 @@
+{
+  "components": {
+    "atoms-paragraph": {
+      "id": "atoms-paragraph",
+      "path": "./projects/alef-ui/paragraph/src/paragraph.stories.ts",
+      "name": "Paragraph",
+      "jsDocTags": {},
+      "argTypes": {
+        "lead": {
+          "name": "lead",
+          "description": "A larger introduction paragraph at the start of a page or section.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ParagraphInputs = {\n  /**\n   * A larger introduction paragraph at the start of a page or section.\n   *\n   * @default false\n   */\n  lead?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Paragraph",
+        "selector": "p[alef-paragraph]",
+        "standalone": true,
+        "inputs": [
+          "lead"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

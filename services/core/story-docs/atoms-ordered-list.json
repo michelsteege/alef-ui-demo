@@ -1,0 +1,57 @@
+{
+  "components": {
+    "atoms-ordered-list": {
+      "id": "atoms-ordered-list",
+      "name": "OrderedList",
+      "path": "./projects/alef-ui/ordered-list/src/ordered-list.stories.ts",
+      "stories": {
+        "atoms-ordered-list--standard": {
+          "id": "atoms-ordered-list--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <ol alef-ordered-list>\n      <li>Uw DigiD</li>\n      <li>Uw jaaropgaaf</li>\n      <li>Uw bankrekeningnummer</li>\n    </ol>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <ol alef-ordered-list> <li>Uw DigiD</li> <li>Uw jaaropgaaf</li> <li>Uw bankrekeningnummer</li> </ol> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <ol alef-ordered-list>\n      <li>Uw DigiD</li>\n      <li>Uw jaaropgaaf</li>\n      <li>Uw bankrekeningnummer</li>\n    </ol>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-ordered-list--nested": {
+          "id": "atoms-ordered-list--nested",
+          "name": "Geneste lijst",
+          "snippet": "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <ol alef-ordered-list>\n      <li>\n        Inkomsten\n        <ol alef-ordered-list>\n          <li>Loon</li>\n          <li>Uitkering</li>\n        </ol>\n      </li>\n      <li>Aftrekposten</li>\n    </ol>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <ol alef-ordered-list> <li> Inkomsten <ol alef-ordered-list> <li>Loon</li> <li>Uitkering</li> </ol> </li> <li>Aftrekposten</li> </ol> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <ol alef-ordered-list>\n      <li>\n        Inkomsten\n        <ol alef-ordered-list>\n          <li>Loon</li>\n          <li>Uitkering</li>\n        </ol>\n      </li>\n      <li>Aftrekposten</li>\n    </ol>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-ordered-list--practice": {
+          "id": "atoms-ordered-list--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <h2 alef-heading>Wat hebt u nodig</h2>\n      <p alef-paragraph>\n        Houd deze gegevens bij de hand voordat u begint met de aangifte.\n      </p>\n      <ol alef-ordered-list>\n        <li>Uw DigiD</li>\n        <li>Uw jaaropgaaf</li>\n        <li>Uw bankrekeningnummer</li>\n      </ol>\n    </alef-stack>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <alef-stack gap=\"sm\"> <h2 alef-heading>Wat hebt u nodig</h2> <p alef-paragraph>Houd deze gegevens bij de hand voordat u begint met de aangifte.</p> <ol alef-ordered-list> <li>Uw DigiD</li> <li>Uw jaaropgaaf</li> <li>Uw bankrekeningnummer</li> </ol> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <alef-stack gap=\"sm\">\n      <h2 alef-heading>Wat hebt u nodig</h2>\n      <p alef-paragraph>\n        Houd deze gegevens bij de hand voordat u begint met de aangifte.\n      </p>\n      <ol alef-ordered-list>\n        <li>Uw DigiD</li>\n        <li>Uw jaaropgaaf</li>\n        <li>Uw bankrekeningnummer</li>\n      </ol>\n    </alef-stack>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-ordered-list--narrow": {
+          "id": "atoms-ordered-list--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <div style=\"inline-size: 320px; border: 1px dashed currentColor\">\n      <ol alef-ordered-list>\n        <li>\n          Een lange regel met https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/aangifte erin\n        </li>\n      </ol>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(`<ol alef-ordered-list><li>Uw gegevens</li></ol>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `\n    <div style=\"inline-size: 320px; border: 1px dashed currentColor\">\n      <ol alef-ordered-list>\n        <li>\n          Een lange regel met https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/aangifte erin\n        </li>\n      </ol>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-ordered-list--tokens": {
+          "id": "atoms-ordered-list--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `<ol alef-ordered-list></ol>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(listCss, { caption: 'Tokens die de CSS van de lijst gebruikt', tokenPrefix: listTokenPrefix, referencedSummary: 'Basis-tokens die de lijst gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <ol alef-ordered-list> <li>Uw DigiD</li> <li>Uw jaaropgaaf</li> <li>Uw bankrekeningnummer</li> </ol> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { OrderedList } from './ordered-list';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [OrderedList, Heading, Paragraph, Stack],\n  template: `<ol alef-ordered-list></ol>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

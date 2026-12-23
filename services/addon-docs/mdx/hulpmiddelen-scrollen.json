@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hulpmiddelen-scrollen": {
+      "id": "hulpmiddelen-scrollen",
+      "name": "hulpmiddelen-scrollen",
+      "docs": {
+        "hulpmiddelen-scrollen--docs": {
+          "id": "hulpmiddelen-scrollen--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/scroll/src/scroll.mdx",
+          "title": "Hulpmiddelen/Scrollen",
+          "content": "import { Meta, Title, Canvas } from '@storybook/addon-docs/blocks';\nimport * as ScrollStories from './scroll.stories';\n\n<Meta of={ScrollStories} />\n\n<Title />\n\n## Wat het doet\n\nMet `alef-scroll-to` scrolt een link rustig naar een plek op dezelfde pagina, in plaats van te springen. De functie `scrollToElement()` doet hetzelfde vanuit de code.\n\n## Gebruik\n\n```ts\nimport { ScrollTo, scrollToElement } from 'alef-ui/scroll';\n```\n\n```html\n<a alef-link alef-scroll-to href=\"#voorwaarden\">Naar de voorwaarden</a>\n<a alef-link alef-scroll-to href=\"#top\">Naar boven</a>\n```\n\n`#top` is de bovenkant van de pagina. Bestaat de plek niet, of leidt de link naar een andere pagina, dan doet de browser wat hij altijd doet.\n\n## Wanneer gebruik je het\n\n- Een link \"Naar boven\" onderaan een lange pagina.\n- Een link naar een onderdeel verderop op dezelfde pagina.\n- `scrollToElement(element)` na een actie, bijvoorbeeld naar een nieuw onderdeel. Het adres en de focus veranderen dan niet.\n\n## Wanneer niet\n\n- Voor een lijst met alle onderdelen: gebruik [Table of contents](?path=/docs/molecules-table-of-contents--docs). Die scrolt al zo.\n- Voor de [Skip link](?path=/docs/atoms-skip-link--docs): die moet meteen springen.\n- In een app die het deel na `#` zelf gebruikt om te navigeren. De link verandert dat deel.\n\n## Voorbeeld\n\n<Canvas of={ScrollStories.Standard} />\n\n## Toegankelijkheid\n\n- Het blijft een gewone link: Enter werkt, openen in een nieuw tabblad werkt, en de terugknop gaat terug.\n- Tab gaat verder vanaf de nieuwe plek. Na `#top` begint Tab weer bovenaan.\n- Wie in het systeem om minder beweging vraagt, gaat zonder animatie naar de plek.\n- Staat de plek in een dichte `details`, dan gaat die open.\n\n## Smal en zoom\n\nEen [Page header](?path=/docs/organisms-page-header--docs) met `sticky` houdt vanzelf ruimte vrij, zodat de plek er niet onder verdwijnt. Heeft de app een eigen vaste balk, zet dan `scroll-padding-top` op het element dat scrolt.\n",
+          "summary": "## Wat het doet Met `alef-scroll-to` scrolt een link rustig naar een plek op dezelfde pagi..."
+        }
+      }
+    }
+  }
+}

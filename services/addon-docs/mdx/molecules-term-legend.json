@@ -1,0 +1,18 @@
+{
+  "components": {
+    "molecules-term-legend": {
+      "id": "molecules-term-legend",
+      "name": "molecules-term-legend",
+      "docs": {
+        "molecules-term-legend--docs": {
+          "id": "molecules-term-legend--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/term-legend/src/term-legend.mdx",
+          "title": "Molecules/Term legend",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as LegendStories from './term-legend.stories';\n\n<Meta of={LegendStories} />\n\n<Title />\n\n## Wat het doet\n\nDe legenda vertelt welke kleur bij welke soort [Term](?path=/docs/atoms-term--docs) hoort. De app geeft de soorten en hun kleuren.\n\n## Gebruik\n\n```ts\nimport { TermLegend, type AlefTermKind } from 'alef-ui/term-legend';\n```\n\n```html\n<alef-term-legend label=\"Soorten\" [items]=\"kinds\" />\n```\n\n## Wanneer gebruik je het\n\n- Bij een tekst of tabel met termen in verschillende kleuren.\n\n## Wanneer niet\n\n- Als elke term zijn soort al toont.\n- Voor een grafiek. De kleuren horen bij Term.\n\n## Voorbeeld\n\n<Canvas of={LegendStories.Standard} />\n<Controls of={LegendStories.Standard} />\n\n## In de praktijk\n\nZet de legenda boven de tekst en geef alleen de soorten die op de pagina staan. Een soort zonder kleur hoeft er niet in: die toont zijn naam al bij de term.\n\n<Canvas of={LegendStories.Practice} />\n\n## Toegankelijkheid\n\n- De legenda is een lijst met de naam uit `label`. Het kleurvlak is versiering.\n- Een legenda helpt niet wie de kleuren niet onderscheidt. Bied ook een manier om de soorten in tekst te tonen, zie [Term](?path=/docs/atoms-term--docs).\n\n## Smal en zoom\n\nDe soorten vouwen om naar de volgende regel.\n\n<Canvas of={LegendStories.Narrow} />\n\n## Tokens\n\nDe kleuren komen van Term.\n\n<Canvas of={LegendStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet De legenda vertelt welke kleur bij welke soort [Term](?path=/docs/atoms-te..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "atoms-unordered-list": {
+      "id": "atoms-unordered-list",
+      "name": "atoms-unordered-list",
+      "docs": {
+        "atoms-unordered-list--docs": {
+          "id": "atoms-unordered-list--docs",
+          "name": "Docs",
+          "path": "./projects/alef-ui/unordered-list/src/unordered-list.mdx",
+          "title": "Atoms/Unordered list",
+          "content": "import { Meta, Title, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as ListStories from './unordered-list.stories';\n\n<Meta of={ListStories} />\n\n<Title />\n\n## Wat het doet\n\nEen lijst met opsommingstekens toont punten waarvan de volgorde er niet toe doet. Het component versterkt het native `ul`-element met de lettergrootte, de regelhoogte, de inspringing en de afstanden uit het thema.\n\n## Gebruik\n\n```ts\nimport { UnorderedList } from 'alef-ui/unordered-list';\n```\n\n```html\n<ul alef-unordered-list>\n  <li>Uw DigiD</li>\n  <li>Uw jaaropgaaf</li>\n</ul>\n```\n\n## Wanneer gebruik je het\n\n- Voor losse punten die bij elkaar horen, zoals documenten die u nodig hebt.\n- Wanneer de volgorde niet uitmaakt.\n\n## Wanneer niet\n\n- Voor een menu of navigatie: die heeft eigen semantiek (`nav`), los van een opsomming.\n- Om de inspringing van gewone tekst te regelen. Een lijst is er voor losse punten die bij elkaar horen.\n\n## Voorbeeld\n\n<Canvas of={ListStories.Standard} />\n<Controls of={ListStories.Standard} />\n\n## Opties\n\n### Geneste lijst\n\nEen lijst in een lijstitem. Zet de binnenste lijst in de `li` van het bovenliggende punt.\n\n<Canvas of={ListStories.Nested} />\n\n## In de praktijk\n\nGebruik de lijst in een tekstblok, met koppen en alinea's. De afstand tussen blokken regelt de layout, hier de stack.\n\n<Canvas of={ListStories.Practice} />\n\n## Toegankelijkheid\n\n- Het element is een native `ul` met `li`-kinderen. De rol is list en elk punt is een listitem, met het aantal punten voor schermlezers.\n- De markering blijft staan. Een lijst met `list-style: none` verliest in Safari zijn rol, daarom laat het component de markering staan.\n- Het contrast van de markering klopt in licht en in donker.\n\n## Smal en zoom\n\nEen lang lijstitem wikkelt over meer regels. Bij 320 px en bij 200% zoom loopt er niets over.\n\n<Canvas of={ListStories.Narrow} />\n\n## Tokens\n\nDe lijst gebruikt deze tokens. De lijst komt uit de CSS van de lijst. Zet zo'n variabele op een ouder of op de lijst om die eigenschap te wijzigen.\n\n<Canvas of={ListStories.Tokens} sourceState=\"none\" />\n",
+          "summary": "## Wat het doet Een lijst met opsommingstekens toont punten waarvan de volgorde er niet to..."
+        }
+      }
+    }
+  }
+}

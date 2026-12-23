@@ -1,0 +1,126 @@
+{
+  "components": {
+    "organisms-toast": {
+      "id": "organisms-toast",
+      "name": "ToastRegion",
+      "path": "./projects/alef-ui/toast/src/toast.stories.ts",
+      "stories": {
+        "organisms-toast--standard": {
+          "id": "organisms-toast--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `\n    <alef-toast-demo\n      [label]=\"label\"\n      [closeLabel]=\"closeLabel\"\n      [buttons]=\"buttons\"\n    />`,\n})\nexport class DemoComponent {\n  label = 'Meldingen';\n  closeLabel = 'Sluiten';\n}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <!-- Eén keer, onder in de app. In TypeScript: toasts.show({ text: 'Uw keuze is opgeslagen.' }) --> <alef-toast-region label=\"Meldingen\" closeLabel=\"Sluiten\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `\n    <alef-toast-demo\n      [label]=\"label\"\n      [closeLabel]=\"closeLabel\"\n      [buttons]=\"buttons\"\n    />`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Meldingen'"
+            },
+            ";\n  closeLabel = ",
+            {
+              "kind": "field",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            ";\n}"
+          ]
+        },
+        "organisms-toast--variants": {
+          "id": "organisms-toast--variants",
+          "name": "Soorten",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Meldingen per soort\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` this.toasts.show({ text: 'Er staat een nieuw bericht voor u klaar.' }); this.toasts.show({ text: 'Uw keuze is opgeslagen.', status: 'positive' }); this.toasts.show({ text: 'Let op: uw gegevens zijn nog niet verzonden.', status: 'warning' }); `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Meldingen per soort\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--action": {
+          "id": "organisms-toast--action",
+          "name": "Met actie",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Meldingen met een actie\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` this.toasts.show({ text: 'Het bericht is verwijderd.', action: { label: 'Zet terug', run: () => this.restore() }, }); `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Meldingen met een actie\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--several": {
+          "id": "organisms-toast--several",
+          "name": "Meer tegelijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Meer meldingen\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` this.toasts.show({ text: 'Aanslag 2024 is opgeslagen.' }); this.toasts.clear(); `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Meer meldingen\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--narrow": {
+          "id": "organisms-toast--narrow",
+          "name": "Lang en smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Lange meldingen\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` this.toasts.show({ text: 'Uw wijziging van het rekeningnummer voor de teruggave is ontvangen …', status: 'warning', }); `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Lange meldingen\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--in-dialog": {
+          "id": "organisms-toast--in-dialog",
+          "name": "In een Dialog",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-dialog-demo />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <!-- De region staat onder in de app. Hij verhuist zelf naar een open modale dialog. --> <alef-dialog [(open)]=\"open\" heading=\"Contactgegevens\" closeLabel=\"Venster sluiten\"> <button alef-button alef-dialog-actions (click)=\"save()\">Opslaan</button> </alef-dialog> <alef-toast-region label=\"Meldingen\" closeLabel=\"Sluiten\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-dialog-demo />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--practice": {
+          "id": "organisms-toast--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-practice-demo />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <input type=\"checkbox\" alef-switch id=\"email\" (change)=\"save($event)\" /> <label alef-form-label type=\"checkbox\" for=\"email\">E-mail bij een nieuw bericht</label> <alef-toast-region label=\"Meldingen\" closeLabel=\"Sluiten\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-practice-demo />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--timing": {
+          "id": "organisms-toast--timing",
+          "name": "Test: tijd",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Test van de tijd\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <!-- Eén keer, onder in de app. In TypeScript: toasts.show({ text: 'Uw keuze is opgeslagen.' }) --> <alef-toast-region label=\"Meldingen\" closeLabel=\"Sluiten\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Test van de tijd\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--keyboard": {
+          "id": "organisms-toast--keyboard",
+          "name": "Test: toetsenbord",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Test van het toetsenbord\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `buttons` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <!-- Eén keer, onder in de app. In TypeScript: toasts.show({ text: 'Uw keuze is opgeslagen.' }) --> <alef-toast-region label=\"Meldingen\" closeLabel=\"Sluiten\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-demo label=\"Test van het toetsenbord\" [buttons]=\"buttons\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "organisms-toast--tokens": {
+          "id": "organisms-toast--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-region [label]=\"'Meldingen'\" [closeLabel]=\"'Sluiten'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory(componentTokenTable(toastCss, { caption: 'Tokens van de toast' }))` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-toast-region label=\"Meldingen\" closeLabel=\"Sluiten\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { ToastRegion } from './toast';\n\n@Component({\n  selector: 'app-demo',\n  imports: [ToastRegion],\n  template: `<alef-toast-region [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Meldingen'"
+            },
+            "\" [closeLabel]=\"",
+            {
+              "kind": "bind",
+              "arg": "closeLabel",
+              "text": "'Sluiten'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

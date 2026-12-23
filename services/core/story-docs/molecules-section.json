@@ -1,0 +1,75 @@
+{
+  "components": {
+    "molecules-section": {
+      "id": "molecules-section",
+      "name": "Section",
+      "path": "./projects/alef-ui/section/src/section.stories.ts",
+      "stories": {
+        "molecules-section--standard": {
+          "id": "molecules-section--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `\n    <section alef-section>\n      <h2 alef-heading appearance=\"level-4\">Uitleen</h2>\n      <p alef-paragraph>Een lezer leent een boek voor drie weken.</p>\n    </section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <section alef-section> <h2 alef-heading appearance=\"level-4\">Uitleen</h2> <p alef-paragraph>Een lezer leent een boek voor drie weken.</p> </section> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `\n    <section alef-section>\n      <h2 alef-heading appearance=\"level-4\">Uitleen</h2>\n      <p alef-paragraph>Een lezer leent een boek voor drie weken.</p>\n    </section>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-section--nested": {
+          "id": "molecules-section--nested",
+          "name": "Genest",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `\n    <section alef-section>\n      <h2 alef-heading appearance=\"level-4\">Berichten</h2>\n      <section alef-section>\n        <h3 alef-heading appearance=\"level-5\">Aanvraag</h3>\n        <p alef-paragraph>De lezer vraagt een boek aan.</p>\n      </section>\n      <section alef-section>\n        <h3 alef-heading appearance=\"level-5\">Bevestiging</h3>\n        <p alef-paragraph>De bibliotheek legt het boek klaar.</p>\n      </section>\n    </section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <section alef-section> <h2 alef-heading appearance=\"level-4\">Berichten</h2> <section alef-section> <h3 alef-heading appearance=\"level-5\">Aanvraag</h3> <p alef-paragraph>De lezer vraagt een boek aan.</p> </section> </section> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `\n    <section alef-section>\n      <h2 alef-heading appearance=\"level-4\">Berichten</h2>\n      <section alef-section>\n        <h3 alef-heading appearance=\"level-5\">Aanvraag</h3>\n        <p alef-paragraph>De lezer vraagt een boek aan.</p>\n      </section>\n      <section alef-section>\n        <h3 alef-heading appearance=\"level-5\">Bevestiging</h3>\n        <p alef-paragraph>De bibliotheek legt het boek klaar.</p>\n      </section>\n    </section>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-section--collapsible": {
+          "id": "molecules-section--collapsible",
+          "name": "Inklapbaar",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `collapsible(' open')` could not be resolved statically.\nIncomplete snippet: `...usage(` <details alef-section open> <summary><h2 alef-heading appearance=\"level-4\">Techniek</h2></summary> <p alef-paragraph>De dienst heet <code alef-code>uitleen</code>.</p> </details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-section--practice": {
+          "id": "molecules-section--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `\n    <details alef-section open>\n      <summary>\n        <h2 alef-heading appearance=\"level-4\">Berichten</h2>\n      </summary>\n      <section alef-section>\n        <h3 alef-heading appearance=\"level-5\">Aanvraag</h3>\n        <dl alef-data-summary density=\"compact\">\n          <div alef-data-summary-item>\n            <dt>Naam</dt>\n            <dd>\n              <code alef-code>uitleenAanvraag</code>\n            </dd>\n          </div>\n          <div alef-data-summary-item>\n            <dt>Versie</dt>\n            <dd>\n              <code alef-code>1.0.0</code>\n            </dd>\n          </div>\n        </dl>\n      </section>\n    </details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <details alef-section open> <summary><h2 alef-heading appearance=\"level-4\">Berichten</h2></summary> <section alef-section> <h3 alef-heading appearance=\"level-5\">Aanvraag</h3> <dl alef-data-summary density=\"compact\">…</dl> </section> </details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `\n    <details alef-section open>\n      <summary>\n        <h2 alef-heading appearance=\"level-4\">Berichten</h2>\n      </summary>\n      <section alef-section>\n        <h3 alef-heading appearance=\"level-5\">Aanvraag</h3>\n        <dl alef-data-summary density=\"compact\">\n          <div alef-data-summary-item>\n            <dt>Naam</dt>\n            <dd>\n              <code alef-code>uitleenAanvraag</code>\n            </dd>\n          </div>\n          <div alef-data-summary-item>\n            <dt>Versie</dt>\n            <dd>\n              <code alef-code>1.0.0</code>\n            </dd>\n          </div>\n        </dl>\n      </section>\n    </details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-section--narrow": {
+          "id": "molecules-section--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(deep(2), { inlineSize: '320px', caption: '320 px, vier niveaus' })` could not be resolved statically.\nIncomplete snippet: `...usage(`<section alef-section>…</section>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-section--tokens": {
+          "id": "molecules-section--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(sectionCss, { caption: 'Tokens die de CSS van de sectie gebruikt' }), )` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-section--collapsible-test": {
+          "id": "molecules-section--collapsible-test",
+          "name": "Test: inklappen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `collapsible('')` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Section } from './section';\nimport { Code } from '../../code/src/code';\nimport { DataSummary, DataSummaryItem } from '../../data-summary/src/data-summary';\nimport { Heading } from '../../heading/src/heading';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Section, Code, DataSummary, DataSummaryItem, Heading, Paragraph],\n  template: `<section alef-section></section>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

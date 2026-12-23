@@ -1,0 +1,324 @@
+{
+  "components": {
+    "molecules-date-input": {
+      "id": "molecules-date-input",
+      "path": "./projects/alef-ui/date-input/src/date-input.stories.ts",
+      "name": "DateInput",
+      "jsDocTags": {},
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "What the fields hold now, so the app can choose the error message.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<AlefDateInputState>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "autocomplete": {
+          "name": "autocomplete",
+          "description": "`bday` for the date of birth of the visitor.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "",
+              "bday"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "AlefDateInputAutocomplete"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "dateDisabled": {
+          "name": "dateDisabled",
+          "description": "Whether a date (`YYYY-MM-DD`) is not available, such as a weekend. The picker of the browser cannot show this.",
+          "type": {
+            "name": "function"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "(date: string) => boolean"
+            },
+            "defaultValue": {}
+          }
+        },
+        "dayLabel": {
+          "name": "dayLabel",
+          "description": "The label of the day field.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "The error message. While it is filled in, the fields that are not right get `aria-invalid`, or all three when the date itself is fine.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "A short help text that is read with the group, such as an example date.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "idPrefix": {
+          "name": "idPrefix",
+          "description": "The start of the ids of the fields: `<idPrefix>-day`, `-month` and `-year`. For a link from an error summary.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "legend": {
+          "name": "legend",
+          "description": "The question of the group. It is the accessible name of the group. The text is from the app.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "The last date that is allowed, as `YYYY-MM-DD`. The picker shows it, and a typed date after it is `unavailable`.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "The first date that is allowed, as `YYYY-MM-DD`. The picker shows it, and a typed date before it is `unavailable`.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "monthLabel": {
+          "name": "monthLabel",
+          "description": "The label of the month field.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickerLabel": {
+          "name": "pickerLabel",
+          "description": "The name of the calendar button. Without it there is no button.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "required": {
+          "name": "required",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The date as `YYYY-MM-DD`, or `''` when the fields do not hold a complete, existing date.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "yearLabel": {
+          "name": "yearLabel",
+          "description": "The label of the year field.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The date as `YYYY-MM-DD`, or `''` when the fields do not hold a complete, existing date.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string) => void"
+            }
+          }
+        },
+        "clear": {
+          "name": "clear",
+          "description": "Empties the three fields. Setting `value` to `''` does not do that when it already is `''`.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Puts the focus on the first field that is not right, and on the day field when all are.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type DateInputInputs = {\n  /**\n   * `bday` for the date of birth of the visitor.\n   *\n   * @default ''\n   */\n  autocomplete?: AlefDateInputAutocomplete;\n  /** Whether a date (`YYYY-MM-DD`) is not available, such as a weekend. The picker of the browser cannot show this. */\n  dateDisabled?: (date: string) => boolean;\n  /** The label of the day field. */\n  dayLabel: string;\n  /** @default false */\n  disabled?: boolean;\n  /** The error message. While it is filled in, the fields that are not right get `aria-invalid`, or all three when the date itself is fine. */\n  error?: string;\n  /** A short help text that is read with the group, such as an example date. */\n  hint?: string;\n  /** The start of the ids of the fields: `<idPrefix>-day`, `-month` and `-year`. For a link from an error summary. */\n  idPrefix?: string;\n  /** The question of the group. It is the accessible name of the group. The text is from the app. */\n  legend: string;\n  /** The last date that is allowed, as `YYYY-MM-DD`. The picker shows it, and a typed date after it is `unavailable`. */\n  max?: string;\n  /** The first date that is allowed, as `YYYY-MM-DD`. The picker shows it, and a typed date before it is `unavailable`. */\n  min?: string;\n  /** The label of the month field. */\n  monthLabel: string;\n  /** The name of the calendar button. Without it there is no button. */\n  pickerLabel?: string;\n  /** @default false */\n  required?: boolean;\n  /**\n   * The date as `YYYY-MM-DD`, or `''` when the fields do not hold a complete, existing date.\n   *\n   * @default ''\n   */\n  value?: string; // two-way: [(value)]\n  /** The label of the year field. */\n  yearLabel: string;\n}\n```\n\n## Outputs\n\n```\nexport type DateInputOutputs = {\n  /** The date as `YYYY-MM-DD`, or `''` when the fields do not hold a complete, existing date. */\n  valueChange: (e: string) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "DateInput",
+        "selector": "alef-date-input",
+        "standalone": true,
+        "inputs": [
+          "autocomplete",
+          "dateDisabled",
+          "dayLabel",
+          "disabled",
+          "error",
+          "hint",
+          "idPrefix",
+          "legend",
+          "max",
+          "min",
+          "monthLabel",
+          "pickerLabel",
+          "required",
+          "value",
+          "yearLabel"
+        ],
+        "outputs": [
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

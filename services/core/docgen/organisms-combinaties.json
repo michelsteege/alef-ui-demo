@@ -1,0 +1,104 @@
+{
+  "components": {
+    "organisms-combinaties": {
+      "id": "organisms-combinaties",
+      "path": "./projects/alef-ui/src/combinations.stories.ts",
+      "name": "DemoCombinations",
+      "jsDocTags": {},
+      "argTypes": {
+        "files": {
+          "name": "files",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<readonly AlefFileItem[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "open": {
+          "name": "open",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "picture": {
+          "name": "picture",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "add": {
+          "name": "add",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "focusField": {
+          "name": "focusField",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "remove": {
+          "name": "remove",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(file: AlefFileItem) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "angularComponentMeta": {
+        "name": "DemoCombinations",
+        "selector": "alef-demo-combinations",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

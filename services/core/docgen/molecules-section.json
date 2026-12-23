@@ -1,0 +1,21 @@
+{
+  "components": {
+    "molecules-section": {
+      "id": "molecules-section",
+      "path": "./projects/alef-ui/section/src/section.stories.ts",
+      "name": "Section",
+      "description": "A heading with indented content. Sections go inside each other, so the depth shows the structure.\nOn `details` the section opens and closes: that behaviour is native.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Section",
+        "selector": "section[alef-section], details[alef-section]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

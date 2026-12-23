@@ -1,0 +1,188 @@
+{
+  "components": {
+    "molecules-navigation-bar": {
+      "id": "molecules-navigation-bar",
+      "name": "NavigationBar",
+      "path": "./projects/alef-ui/navigation-bar/src/navigation-bar.stories.ts",
+      "stories": {
+        "molecules-navigation-bar--standard": {
+          "id": "molecules-navigation-bar--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `bar('Hoofdmenu', list(items))` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--current-page": {
+          "id": "molecules-navigation-bar--current-page",
+          "name": "Huidige pagina",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `bar('Menu met huidige pagina', list(items, 'Aangifte'))` could not be resolved statically.\nIncomplete snippet: `...usage(` <a alef-navigation-link routerLink=\"/aangifte\" routerLinkActive ariaCurrentWhenActive=\"page\"> Aangifte </a> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--focused": {
+          "id": "molecules-navigation-bar--focused",
+          "name": "Met focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `bar('Menu met focus', list(items, 'Start'))` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--with-end-group": {
+          "id": "molecules-navigation-bar--with-end-group",
+          "name": "Met groep aan het einde",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `bar('Menu met inloggen', list(['Start', 'Aangifte']) + list(['Inloggen']))` could not be resolved statically.\nIncomplete snippet: `...usage(` <nav alef-navigation-bar aria-label=\"Hoofdmenu\"> <ul> <li><a alef-navigation-link href=\"/\">Start</a></li> <li><a alef-navigation-link href=\"/aangifte\">Aangifte</a></li> </ul> <ul> <li><a alef-navigation-link href=\"/inloggen\">Inloggen</a></li> </ul> </nav> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--practice": {
+          "id": "molecules-navigation-bar--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `bar( 'Menu Mijn gegevens', list(['Overzicht', 'Inkomstenbelasting', 'Toeslagen', 'Berichten'], 'Toeslagen') + list(['Uitloggen']), )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--narrow": {
+          "id": "molecules-navigation-bar--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( bar( 'Smal menu', list( [ 'Start', 'Voorlopigeaanslaginkomstenbelastingherinneringsbericht', 'Toeslagen', 'Betalen en ontvangen', 'Contact', ], 'Start', ) + list(['Inloggen']), ), { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--collapsible": {
+          "id": "molecules-navigation-bar--collapsible",
+          "name": "Inklapbaar",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(collapsible('Inklapbaar menu'), { inlineSize: '320px', caption: '320 px', })` could not be resolved statically.\nIncomplete snippet: `...usage(collapsibleCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--motion-test": {
+          "id": "molecules-navigation-bar--motion-test",
+          "name": "Test: beweging",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: Collapsible.render` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--collapsible-wide": {
+          "id": "molecules-navigation-bar--collapsible-wide",
+          "name": "Inklapbaar op breed",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame(collapsible('Inklapbaar menu op breed'), { inlineSize: '48rem', caption: '48rem', })` could not be resolved statically.\nIncomplete snippet: `...usage(collapsibleCode)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--in-page-header": {
+          "id": "molecules-navigation-bar--in-page-header",
+          "name": "Inklapbaar in de page header",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `['48rem', '320px'] .map((inlineSize) => demoFrame( `<section><header alef-page-header> <a alef-page-header-logo href=\"#start\">Voorbeelddienst</a> ${collapsible(`Menu in de header van ${inlineSize}`)} </header></section>`, { inlineSize, caption: inlineSize }, ), ) .join('')` could not be resolved statically.\nIncomplete snippet: `...usage(` <header alef-page-header> <a alef-page-header-logo href=\"/\">…</a> <nav alef-navigation-bar aria-label=\"Hoofdmenu\" menuLabel=\"Menu\">…</nav> </header> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-navigation-bar--tokens": {
+          "id": "molecules-navigation-bar--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar></nav>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(navigationBarCss, { caption: 'Tokens die de CSS van het component gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het component gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<nav alef-navigation-bar aria-label=\"Hoofdmenu\">…</nav>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { NavigationBar } from './navigation-bar';\nimport { NavigationLink } from './navigation-bar';\nimport { PageHeader } from '../../page-header/src/page-header';\n\n@Component({\n  selector: 'app-demo',\n  imports: [NavigationBar, NavigationLink, PageHeader],\n  template: `<nav alef-navigation-bar",
+            {
+              "kind": "prop",
+              "arg": "menuLabel",
+              "text": "",
+              "space": " "
+            },
+            "></nav>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

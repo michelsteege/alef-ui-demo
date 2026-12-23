@@ -1,0 +1,21 @@
+{
+  "components": {
+    "atoms-code": {
+      "id": "atoms-code",
+      "path": "./projects/alef-ui/code/src/code.stories.ts",
+      "name": "Code",
+      "description": "A short piece of technical text, such as a name in a system, a version or an address.",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Code",
+        "selector": "code[alef-code]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-select": {
+      "id": "atoms-select",
+      "path": "./projects/alef-ui/select/src/select.stories.ts",
+      "name": "Select",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Select",
+        "selector": "select[alef-select]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

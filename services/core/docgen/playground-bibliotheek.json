@@ -1,0 +1,111 @@
+{
+  "components": {
+    "playground-bibliotheek": {
+      "id": "playground-bibliotheek",
+      "path": "./projects/alef-ui/src/playground.stories.ts",
+      "name": "Playground",
+      "description": "Een kleine app van een verzonnen bibliotheek, om het hele design system samen te zien.",
+      "jsDocTags": {},
+      "argTypes": {
+        "scheme": {
+          "name": "scheme",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<Scheme>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "schemeOptions": {
+          "name": "schemeOptions",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ id: Scheme; label: string }[]"
+            },
+            "defaultValue": {
+              "summary": "[\n    { id: 'system', label: 'Zoals de omgeving' },\n    { id: 'light', label: 'Licht' },\n    { id: 'dark', label: 'Donker' },\n  ]"
+            }
+          }
+        },
+        "view": {
+          "name": "view",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<PlaygroundView>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "views": {
+          "name": "views",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ id: PlaygroundView; label: string }[]"
+            },
+            "defaultValue": {
+              "summary": "[\n    { id: 'overview', label: 'Overzicht' },\n    { id: 'loans', label: 'Uitleningen' },\n    { id: 'model', label: 'Model' },\n    { id: 'request', label: 'Aanvragen' },\n  ]"
+            }
+          }
+        },
+        "go": {
+          "name": "go",
+          "description": "Zoals een router: het nieuwe scherm begint bovenaan, met de focus op de titel.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(view: PlaygroundView) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "open": {
+          "name": "open",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event, view: PlaygroundView) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "angularComponentMeta": {
+        "name": "Playground",
+        "selector": "alef-playground",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

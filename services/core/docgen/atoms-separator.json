@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-separator": {
+      "id": "atoms-separator",
+      "path": "./projects/alef-ui/separator/src/separator.stories.ts",
+      "name": "Separator",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "Separator",
+        "selector": "hr[alef-separator]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

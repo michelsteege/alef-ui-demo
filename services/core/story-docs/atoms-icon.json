@@ -1,0 +1,264 @@
+{
+  "components": {
+    "atoms-icon": {
+      "id": "atoms-icon",
+      "name": "Icon",
+      "path": "./projects/alef-ui/icon/src/icon.stories.ts",
+      "stories": {
+        "atoms-icon--standard": {
+          "id": "atoms-icon--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row(`<alef-icon [name]=\"name\" [size]=\"size\" [label]=\"label\" />`)` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-icon name=\"close\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--built-in": {
+          "id": "atoms-icon--built-in",
+          "name": "Ingebouwde iconen",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row( names .map((name) => `<span><alef-icon name=\"${name}\" /> <code>${name}</code></span>`) .join(''), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-icon name=\"close\" /> <alef-icon name=\"menu\" /> <alef-icon name=\"chevron-down\" /> <alef-icon name=\"chevron-up\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--sizes": {
+          "id": "atoms-icon--sizes",
+          "name": "Maten",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoScale( sizes, (size) => row(`<alef-icon name=\"menu\" size=\"${size}\" />`), (size) => `size=\"${size}\"`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-icon name=\"menu\" size=\"sm\" /> <alef-icon name=\"menu\" size=\"xl\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--own-svg": {
+          "id": "atoms-icon--own-svg",
+          "name": "Eigen svg",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row(sizes.map((size) => `<alef-icon size=\"${size}\">${ownSvg}</alef-icon>`).join(''))` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-icon size=\"lg\"> <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" focusable=\"false\"> <path d=\"M12 3l9 8h-3v10H6V11H3z\" /> </svg> </alef-icon> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--icon-font": {
+          "id": "atoms-icon--icon-font",
+          "name": "Icon font",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row( `<span><alef-icon size=\"xl\"><i class=\"alef-demo-font alef-demo-font--house\"></i></alef-icon> class-font</span> <span><alef-icon size=\"xl\"><span class=\"alef-demo-font\">home</span></alef-icon> ligatuurfont</span> <span><alef-icon size=\"xl\"><span style=\"font-family: serif\">notifications</span></alef-icon> ligatuurnaam zonder geladen font</span>`, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <!-- Een font met een class per icoon, zoals Font Awesome --> <alef-icon><i class=\"fa-solid fa-house\"></i></alef-icon> <!-- Een font met ligaturen, zoals Material Symbols --> <alef-icon><span class=\"material-symbols-outlined\">home</span></alef-icon> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--with-label": {
+          "id": "atoms-icon--with-label",
+          "name": "Met label",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `row(`<alef-icon name=\"close\" size=\"lg\" label=\"Niet ingevuld\" />`)` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-icon name=\"close\" label=\"Niet ingevuld\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--with-text": {
+          "id": "atoms-icon--with-text",
+          "name": "Bij tekst en in een knop",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <p alef-paragraph>Lees de toelichting <alef-icon name=\"chevron-down\" size=\"sm\" /></p> ${row(` <button alef-button><alef-icon name=\"menu\" />Menu</button> <button alef-button appearance=\"secondary\"><alef-icon name=\"close\" />Sluiten</button> `)} `` could not be resolved statically.\nIncomplete snippet: `...usage(` <p alef-paragraph>Lees de toelichting <alef-icon name=\"chevron-down\" size=\"sm\" /></p> <button alef-button appearance=\"secondary\"> <alef-icon name=\"menu\" /> Menu </button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--practice": {
+          "id": "atoms-icon--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `\n    <div style=\"display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--basis-space-inline-md); max-inline-size: 30rem; color: var(--basis-color-default-color-document); font-family: var(--basis-text-font-family-default)\">\n      <ul style=\"margin: 0; padding: 0; list-style: none\">\n        <li>\n          <alef-icon name=\"close\" label=\"Ontbreekt\" />\n          Jaaropgave van uw werkgever\n        </li>\n        <li>\n          <alef-icon name=\"close\" label=\"Ontbreekt\" />\n          WOZ-waarde van uw woning\n        </li>\n      </ul>\n      <button alef-button iconOnly appearance=\"subtle\" aria-label=\"Lijst sluiten\">\n        <alef-icon name=\"close\" />\n      </button>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `...usage(` <ul> <li><alef-icon name=\"close\" label=\"Ontbreekt\" /> Jaaropgave van uw werkgever</li> </ul> <button alef-button iconOnly appearance=\"subtle\" aria-label=\"Sluiten\"> <alef-icon name=\"close\" /> </button> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `\n    <div style=\"display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--basis-space-inline-md); max-inline-size: 30rem; color: var(--basis-color-default-color-document); font-family: var(--basis-text-font-family-default)\">\n      <ul style=\"margin: 0; padding: 0; list-style: none\">\n        <li>\n          <alef-icon name=\"close\" label=\"Ontbreekt\" />\n          Jaaropgave van uw werkgever\n        </li>\n        <li>\n          <alef-icon name=\"close\" label=\"Ontbreekt\" />\n          WOZ-waarde van uw woning\n        </li>\n      </ul>\n      <button alef-button iconOnly appearance=\"subtle\" aria-label=\"Lijst sluiten\">\n        <alef-icon name=\"close\" />\n      </button>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--narrow": {
+          "id": "atoms-icon--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<p alef-paragraph><alef-icon name=\"menu\" size=\"xl\" /> Overzicht van uw voorlopige aanslagen inkomstenbelasting en premie volksverzekeringen</p> ${row(Array.from({ length: 12 }, () => `<alef-icon name=\"menu\" size=\"xl\" />`).join(''))}`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(`<p alef-paragraph><alef-icon name=\"menu\" /> Overzicht van uw aanslagen</p>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-icon--tokens": {
+          "id": "atoms-icon--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"'close'\" [size]=\"'md'\" [label]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(iconCss, { caption: 'Tokens die de CSS van het icoon gebruikt' }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<alef-icon name=\"close\" />`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Icon } from './icon';\nimport { Button } from '../../button/src/button';\nimport { Paragraph } from '../../paragraph/src/paragraph';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Icon, Button, Paragraph],\n  template: `<alef-icon [name]=\"",
+            {
+              "kind": "bind",
+              "arg": "name",
+              "text": "'close'"
+            },
+            "\" [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\" [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,120 @@
+{
+  "components": {
+    "atoms-checkbox": {
+      "id": "atoms-checkbox",
+      "name": "Checkbox",
+      "path": "./projects/alef-ui/checkbox/src/checkbox.stories.ts",
+      "stories": {
+        "atoms-checkbox--standard": {
+          "id": "atoms-checkbox--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('nieuwsbrief', 'Ik wil de nieuwsbrief ontvangen')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--border-contrast": {
+          "id": "atoms-checkbox--border-contrast",
+          "name": "Contrast van de rand",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('nieuwsbrief', 'Ik wil de nieuwsbrief ontvangen')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" aria-label=\"Meting\" /> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--checked": {
+          "id": "atoms-checkbox--checked",
+          "name": "Aangevinkt",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('nieuwsbrief', 'Ik wil de nieuwsbrief ontvangen', 'checked')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" checked /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--indeterminate": {
+          "id": "atoms-checkbox--indeterminate",
+          "name": "Gedeeltelijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('alles', 'Alle meldingen', '[indeterminate]=\"true\"')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"alles\" name=\"alles\" /> <label alef-form-label type=\"checkbox\" for=\"alles\">Alle meldingen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--focus": {
+          "id": "atoms-checkbox--focus",
+          "name": "Focus",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('nieuwsbrief', 'Ik wil de nieuwsbrief ontvangen')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--keyboard": {
+          "id": "atoms-checkbox--keyboard",
+          "name": "Toetsenbord",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `choice('nieuwsbrief', 'Ik wil de nieuwsbrief ontvangen')` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--disabled": {
+          "id": "atoms-checkbox--disabled",
+          "name": "Uitgeschakeld",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFields( choice('uit', 'Uitgeschakeld', 'disabled'), choice('uit-aan', 'Uitgeschakeld en aangevinkt', 'disabled checked'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" disabled /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--invalid": {
+          "id": "atoms-checkbox--invalid",
+          "name": "Ongeldig",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoField( choice( 'voorwaarden', 'Ik ga akkoord met de voorwaarden', 'aria-invalid=\"true\" aria-describedby=\"voorwaarden-fout\"', ), '', { error: '<p id=\"voorwaarden-fout\" style=\"margin: 0\">U moet akkoord gaan met de voorwaarden.</p>', }, )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"voorwaarden\" name=\"voorwaarden\" aria-invalid=\"true\" aria-describedby=\"voorwaarden-fout\" /> <label alef-form-label type=\"checkbox\" for=\"voorwaarden\">Ik ga akkoord met de voorwaarden</label> <p id=\"voorwaarden-fout\">U moet akkoord gaan met de voorwaarden.</p> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--with-angular-forms": {
+          "id": "atoms-checkbox--with-angular-forms",
+          "name": "Met Angular forms",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack, ReactiveFormsModule],\n  template: `\n    <div style=\"display: flex; align-items: center\">\n      <input\n        type=\"checkbox\"\n        alef-checkbox\n        id=\"nieuwsbrief\"\n        [formControl]=\"nieuwsbrief\"\n      />\n      <label\n        alef-form-label\n        type=\"checkbox\"\n        for=\"nieuwsbrief\"\n      >\n        Ik wil de nieuwsbrief ontvangen\n      </label>\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `nieuwsbrief` could not be provided, since the story declares no such arg.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" [formControl]=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\nimport { ReactiveFormsModule } from '@angular/forms';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack, ReactiveFormsModule],\n  template: `\n    <div style=\"display: flex; align-items: center\">\n      <input\n        type=\"checkbox\"\n        alef-checkbox\n        id=\"nieuwsbrief\"\n        [formControl]=\"nieuwsbrief\"\n      />\n      <label\n        alef-form-label\n        type=\"checkbox\"\n        for=\"nieuwsbrief\"\n      >\n        Ik wil de nieuwsbrief ontvangen\n      </label>\n    </div>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--practice": {
+          "id": "atoms-checkbox--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <fieldset style=\"border: 0; margin: 0; padding: 0\"> <legend style=\"padding: 0; margin-block-end: var(--basis-space-block-md)\">Waarover wilt u bericht ontvangen?</legend> <alef-stack gap=\"sm\"> ${choice('aangifte', 'Mijn aangifte', 'value=\"aangifte\"')} ${choice('toeslagen', 'Mijn toeslagen', 'value=\"toeslagen\"')} ${choice('nieuwsbrief', 'De nieuwsbrief', 'value=\"nieuwsbrief\"')} </alef-stack> </fieldset> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <fieldset> <legend>Waarover wilt u bericht ontvangen?</legend> <input type=\"checkbox\" alef-checkbox id=\"aangifte\" name=\"bericht\" value=\"aangifte\" /> <label alef-form-label type=\"checkbox\" for=\"aangifte\">Mijn aangifte</label> <input type=\"checkbox\" alef-checkbox id=\"toeslagen\" name=\"bericht\" value=\"toeslagen\" /> <label alef-form-label type=\"checkbox\" for=\"toeslagen\">Mijn toeslagen</label> <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"bericht\" value=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">De nieuwsbrief</label> </fieldset> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--narrow": {
+          "id": "atoms-checkbox--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div style=\"inline-size: 200px; border: 1px dashed currentColor\">${choice('akkoord', 'Ik verklaar dat ik de aangifte naar waarheid heb ingevuld en ga akkoord')}</div> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"akkoord\" name=\"akkoord\" /> <label alef-form-label type=\"checkbox\" for=\"akkoord\">Ik verklaar dat ik de aangifte naar waarheid heb ingevuld en ga akkoord</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "atoms-checkbox--tokens": {
+          "id": "atoms-checkbox--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(checkboxCss, { caption: 'Tokens die de CSS van de checkbox gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die de checkbox gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <input type=\"checkbox\" alef-checkbox id=\"nieuwsbrief\" name=\"nieuwsbrief\" /> <label alef-form-label type=\"checkbox\" for=\"nieuwsbrief\">Ik wil de nieuwsbrief ontvangen</label> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Checkbox } from './checkbox';\nimport { FormLabel } from '../../form-label/src/form-label';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Checkbox, FormLabel, Stack],\n  template: `<input type=checkbox alef-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,102 @@
+{
+  "components": {
+    "molecules-accordion": {
+      "id": "molecules-accordion",
+      "name": "Accordion",
+      "path": "./projects/alef-ui/accordion/src/accordion.stories.ts",
+      "stories": {
+        "molecules-accordion--standard": {
+          "id": "molecules-accordion--standard",
+          "name": "Standaard",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `accordion('Wanneer moet ik aangifte doen?', paragraph('Vóór 1 mei.'))` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--open": {
+          "id": "molecules-accordion--open",
+          "name": "Vooraf open",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `accordion('Wanneer moet ik aangifte doen?', paragraph('Vóór 1 mei.'), 'open')` could not be resolved statically.\nIncomplete snippet: `...usage(` <details alef-accordion open> <summary>Wanneer moet ik aangifte doen?</summary> <p alef-paragraph>Vóór 1 mei.</p> </details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--with-heading": {
+          "id": "molecules-accordion--with-heading",
+          "name": "Met kop",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `accordion( '<h3 alef-heading appearance=\"level-4\">Uw inkomen</h3>', paragraph('Vul hier uw loon en uitkeringen in.'), )` could not be resolved statically.\nIncomplete snippet: `...usage(` <details alef-accordion> <summary><h3 alef-heading appearance=\"level-4\">Uw inkomen</h3></summary> <p alef-paragraph>…</p> </details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--multiple": {
+          "id": "molecules-accordion--multiple",
+          "name": "Meerdere onder elkaar",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div>${questions()}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <details alef-accordion>…</details> <details alef-accordion>…</details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--one-at-a-time": {
+          "id": "molecules-accordion--one-at-a-time",
+          "name": "Eén tegelijk open",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div>${questions('name=\"alef-accordion-vragen\"')}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(` <details alef-accordion name=\"vragen\">…</details> <details alef-accordion name=\"vragen\">…</details> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--links-in-panel": {
+          "id": "molecules-accordion--links-in-panel",
+          "name": "Links in het paneel",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div>${questions()}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--practice": {
+          "id": "molecules-accordion--practice",
+          "name": "In de praktijk",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <alef-stack gap=\"md\"> <h2 alef-heading>Veelgestelde vragen</h2> <div> ${accordion( '<h3 alef-heading appearance=\"level-4\">Wanneer moet ik aangifte doen?</h3>', paragraph( 'Vóór 1 mei. Lukt dat niet, <a alef-link href=\"#uitstel\">vraag dan uitstel aan</a>.', ), 'open', )} ${accordion( '<h3 alef-heading appearance=\"level-4\">Welke gegevens heb ik nodig?</h3>', paragraph('Uw jaaropgaven en de gegevens van uw bank.'), )} ${accordion( '<h3 alef-heading appearance=\"level-4\">Kan ik mijn aangifte nog wijzigen?</h3>', paragraph('Ja, u verstuurt dan een nieuwe aangifte.'), )} </div> </alef-stack> `` could not be resolved statically.\nIncomplete snippet: `...usage(` <alef-stack gap=\"md\"> <h2 alef-heading>Veelgestelde vragen</h2> <div> <details alef-accordion> <summary><h3 alef-heading appearance=\"level-4\">Wanneer moet ik aangifte doen?</h3></summary> <p alef-paragraph>Vóór 1 mei.</p> </details> <details alef-accordion>…</details> </div> </alef-stack> `)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--motion-test": {
+          "id": "molecules-accordion--motion-test",
+          "name": "Test: beweging",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: ``<div>${questions()}</div>`` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--narrow": {
+          "id": "molecules-accordion--narrow",
+          "name": "Smal",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `demoFrame( `<div>${accordion( '<h3 alef-heading appearance=\"level-4\">Voorlopigeaanslaginkomstenbelasting</h3>', paragraph(`Controleer het kenmerk ${longWord} voordat u betaalt.`), 'open', )}${accordion(`Waar vind ik het ${longWord}?`, paragraph('In uw berichtenbox.'))}</div>`, { inlineSize: '320px', caption: '320 px' }, )` could not be resolved statically.\nIncomplete snippet: `...usage(code)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "molecules-accordion--tokens": {
+          "id": "molecules-accordion--tokens",
+          "name": "Tokens",
+          "snippet": "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `render: () => htmlStory( componentTokenTable(accordionCss, { caption: 'Tokens die de CSS van het component gebruikt', tokenPrefix, referencedSummary: 'Basis-tokens die het component gebruikt', }), )` could not be resolved statically.\nIncomplete snippet: `...usage(`<details alef-accordion>…</details>`)` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Accordion } from './accordion';\nimport { Heading } from '../../heading/src/heading';\nimport { Link } from '../../link/src/link';\nimport { Paragraph } from '../../paragraph/src/paragraph';\nimport { Stack } from '../../stack/src/stack';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Accordion, Heading, Link, Paragraph, Stack],\n  template: `<details alef-accordion></details>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

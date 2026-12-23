@@ -1,0 +1,20 @@
+{
+  "components": {
+    "atoms-ordered-list": {
+      "id": "atoms-ordered-list",
+      "path": "./projects/alef-ui/ordered-list/src/ordered-list.stories.ts",
+      "name": "OrderedList",
+      "jsDocTags": {},
+      "argTypes": {},
+      "angularComponentMeta": {
+        "name": "OrderedList",
+        "selector": "ol[alef-ordered-list]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

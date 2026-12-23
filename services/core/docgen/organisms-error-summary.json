@@ -1,0 +1,55 @@
+{
+  "components": {
+    "organisms-error-summary": {
+      "id": "organisms-error-summary",
+      "path": "./projects/alef-ui/error-summary/src/error-summary.stories.ts",
+      "name": "ErrorSummary",
+      "jsDocTags": {},
+      "argTypes": {
+        "errors": {
+          "name": "errors",
+          "description": "The errors, in the order of the fields in the form. An empty list shows nothing.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly AlefFormError[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Moves the focus to the summary. Call it after a failed submit, once the errors are rendered:\na summary without errors is hidden and cannot get the focus.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ErrorSummaryInputs = {\n  /** The errors, in the order of the fields in the form. An empty list shows nothing. */\n  errors: readonly AlefFormError[];\n}\n```",
+      "angularComponentMeta": {
+        "name": "ErrorSummary",
+        "selector": "alef-error-summary",
+        "standalone": true,
+        "inputs": [
+          "errors"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}
